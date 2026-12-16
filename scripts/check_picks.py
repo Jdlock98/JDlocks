@@ -160,6 +160,57 @@ for i, x in enumerate(edges):
 if edges:
     check_sources((data.get("edges") or {}).get("sources"), "edges")
 
+# Hands-free
+hf = data.get("handsfree")
+if not isinstance(hf, dict):
+    bad("handsfree section is missing")
+    hf = {}
+singles = {str(x.get("target", "")).replace("\u2212", "-"): x for x in hf.get("singles") or []}
+for t in ("-110", "+100", "+150", "+200", "+300"):
+    x = singles.get(t)
+    if not x:
+        bad(f"handsfree.singles: missing target {t}")
+        continue
+    total = check_legs((x.get("pick") or {}).get("legs"), f"handsfree single {t}", 1)
+    if total is not None and abs(dec(total) / dec(odds(t)) - 1) > 0.12:
+        bad(f"handsfree single {t}: odds {total:+d} are too far from the target")
+    if not str((x.get("pick") or {}).get("reasoning", "")).strip():
+        bad(f"handsfree single {t}: missing reasoning")
+parl = {str(x.get("legs_count")): x for x in hf.get("parlays") or []}
+for n in ("2", "3", "4"):
+    x = parl.get(n)
+    if not x:
+        bad(f"handsfree.parlays: missing {n}-leg parlay")
+        continue
+    check_legs((x.get("pick") or {}).get("legs"), f"handsfree {n}-leg parlay", int(n))
+plans = {(str(x.get("amount")), str(x.get("mix", "")).lower()): x for x in hf.get("plans") or []}
+for amt in ("25", "50", "100"):
+    for mix in ("safe", "balanced", "aggressive"):
+        w = f"handsfree plan ${amt} {mix}"
+        x = plans.get((amt, mix))
+        if not x:
+            bad(f"{w}: missing")
+            continue
+        bets = x.get("bets") or []
+        if not 3 <= len(bets) <= 6:
+            bad(f"{w}: needs 3 to 6 bets, has {len(bets)}")
+        try:
+            stakes = [float(b.get("stake")) for b in bets]
+        except (TypeError, ValueError):
+            bad(f"{w}: every bet needs a numeric stake")
+            continue
+        if abs(sum(stakes) - float(amt)) > 0.01:
+            bad(f"{w}: stakes add up to {sum(stakes):.2f}, must be exactly {amt}")
+        cap = 0.40 if mix == "safe" else 0.35
+        if stakes and max(stakes) > float(amt) * cap + 0.001:
+            bad(f"{w}: one bet is over {int(cap * 100)}% of the amount")
+        for k, b in enumerate(bets):
+            check_legs(b.get("legs"), f"{w} bet {k + 1}")
+            if b.get("risk") not in ("Low", "Medium", "High"):
+                bad(f"{w} bet {k + 1}: risk must be Low, Medium or High")
+if hf:
+    check_sources(hf.get("sources"), "handsfree")
+
 if problems:
     print(f"FAIL: {len(problems)} problem(s) in {path}")
     for p in problems:

@@ -19,6 +19,10 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
 - **drop.homerun** (Home Run): a bet whose odds land from +500 to +1000. It can be one long shot or a small parlay. Pick the one with the best real chance at those odds.
 - **drop.lay** (Lay of the Day): your favorite 3-leg parlay, with legs from at least two different sports and different games.
 - **locks**: up to 20 player props priced from -200 to -600 whose exact line (same stat, number and side) hit in at least 90% of the player's last 10 or last 20 games, checked against game logs. Leave out anyone out, doubtful or questionable. Sort by hit rate, highest first.
+- **handsfree**: ready-made picks for the Hands-free tab. Reuse your research above; every leg still needs real current odds and a book.
+  - `singles`: one entry for each target price `-110`, `+100`, `+150`, `+200`, `+300`. Each is the best single bet (exactly 1 leg) whose odds are within about 12% of the target in decimal terms (for example +150 means roughly +130 to +180).
+  - `parlays`: one entry for each size 2, 3 and 4 legs. Each is your best parlay of exactly that many legs, legs from different games.
+  - `plans`: nine bankroll plans, one for each amount ($25, $50, $100) and style (Safe, Balanced, Aggressive). Each plan has 3 to 6 bets (straight bets or parlays of 2 to 4 legs) whose stakes add up exactly to the amount, with no single bet over 35% of it (over 40% for Safe). Safe plans put most money on bets you estimate win about 65% or more; Balanced mixes; Aggressive adds parlays and long shots but still sizes the biggest stakes on the best-value bets. Give every bet a risk of Low, Medium or High and a one-sentence reason.
 - **edges**: the 10 to 20 single legs across all sports, any odds and any market, where your estimated probability beats the probability implied by the odds by the most. Sort from biggest edge to smallest, using different games where possible.
 
 ## Format
@@ -48,6 +52,12 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
     "edges": [{"selection": "", "sport": "", "game": "", "start_time": "", "market": "Moneyline", "odds": "-115", "book": "", "estimated_probability": 0.58, "reason": "One short sentence."}],
     "sources": [{"title": "", "url": "https://..."}],
     "note": ""
+  },
+  "handsfree": {
+    "singles": [{"target": "+150", "pick": {"legs": [1 leg], "book": "", "risk": "Medium", "reasoning": ""}}],
+    "parlays": [{"legs_count": 3, "pick": {"legs": [3 legs], "book": "", "risk": "High", "reasoning": ""}}],
+    "plans": [{"amount": 50, "mix": "Balanced", "bets": [{"stake": 20, "legs": [...], "book": "", "risk": "Low", "reason": ""}], "note": "One short line about the plan."}],
+    "sources": [{"title": "", "url": "https://..."}]
   }
 }
 ```

@@ -1,326 +1,1562 @@
 {
-  "day": "2026-12-16",
-  "updated": "12:15 AM",
-  "drop": {
-    "play": {
-      "legs": [
-        {
-          "selection": "Memphis Grizzlies ML",
-          "sport": "NBA",
-          "game": "Heat at Grizzlies",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "+114",
-          "estimated_probability": 0.51
-        }
-      ],
-      "book": "FanDuel",
-      "reasoning": "Memphis is a home underdog even though numberFire's model makes the Grizzlies the 55% favorite. They're coming off a win over Golden State, and Miami is laying points on the road. We have it closer to a coin flip than the +114 price implies."
-    },
-    "homerun": {
-      "legs": [
-        {
-          "selection": "Sacramento Kings ML",
-          "sport": "NBA",
-          "game": "Kings at Thunder",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "+610",
-          "estimated_probability": 0.16
-        }
-      ],
-      "book": "FanDuel",
-      "reasoning": "Oklahoma City is very short-handed: Jalen Williams, Chet Holmgren, Cason Wallace and Thomas Sorber are all out, and Isaiah Hartenstein is day-to-day. The price still assumes something close to a full-strength Thunder. Shai Gilgeous-Alexander makes OKC the right favorite, but at +610 the upset is a live long shot."
-    },
-    "lay": {
-      "legs": [
-        {
-          "selection": "New York Knicks ML",
-          "sport": "NBA",
-          "game": "Knicks at Pelicans",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-245",
-          "estimated_probability": 0.73
-        },
-        {
-          "selection": "Anaheim Ducks ML",
-          "sport": "NHL",
-          "game": "Canucks at Ducks",
-          "start_time": "9:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-222",
-          "estimated_probability": 0.72
-        },
-        {
-          "selection": "Napoli ML",
-          "sport": "Soccer",
-          "game": "Fiorentina at Napoli (Coppa Italia R16)",
-          "start_time": "Afternoon ET",
-          "market": "Moneyline",
-          "odds": "-137",
-          "estimated_probability": 0.61
-        }
-      ],
-      "book": "FanDuel (Knicks), Crypto.com via Covers (Ducks), 1xBet (Napoli)",
-      "reasoning": "Three favorites in three different sports. The Knicks visit an 8-19 Pelicans team that is missing Mathurin. The Ducks host a Vancouver side that is 7-27-2 and scored only twice in its last loss. Napoli are unbeaten in five against a Fiorentina team that has scored once in its last four Serie A games."
-    },
-    "sources": [
-      {
-        "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
-        "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
-      },
-      {
-        "title": "ESPN NBA Injuries",
-        "url": "https://www.espn.com/nba/injuries"
-      },
-      {
-        "title": "NBA.com: Pelicans vs Knicks injury report and preview",
-        "url": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026"
-      },
-      {
-        "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
-        "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
-      },
-      {
-        "title": "Covers NHL Odds",
-        "url": "https://www.covers.com/sport/hockey/nhl/odds"
-      },
-      {
-        "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
-        "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
-      }
-    ]
+ "day": "2026-12-16",
+ "updated": "12:15 AM",
+ "drop": {
+  "play": {
+   "legs": [
+    {
+     "selection": "Memphis Grizzlies ML",
+     "sport": "NBA",
+     "game": "Heat at Grizzlies",
+     "start_time": "8:00 PM ET",
+     "market": "Moneyline",
+     "odds": "+114",
+     "estimated_probability": 0.51
+    }
+   ],
+   "book": "FanDuel",
+   "reasoning": "Memphis is a home underdog even though numberFire's model makes the Grizzlies the 55% favorite. They're coming off a win over Golden State, and Miami is laying points on the road. We have it closer to a coin flip than the +114 price implies."
   },
-  "locks": {
-    "locks": [],
-    "sources": [
-      {
-        "title": "Covers NBA Player Props",
-        "url": "https://www.covers.com/sport/basketball/nba/player-props"
-      },
-      {
-        "title": "DataStreak NBA Prop Hit Rates",
-        "url": "https://datastreak.com/nba/props"
-      }
-    ],
-    "note": "No props for Dec 16 were posted at midnight (prop boards still showed Dec 15 games), so no lock could be checked against both a posted price and game logs. None are listed rather than guessed."
+  "homerun": {
+   "legs": [
+    {
+     "selection": "Sacramento Kings ML",
+     "sport": "NBA",
+     "game": "Kings at Thunder",
+     "start_time": "8:00 PM ET",
+     "market": "Moneyline",
+     "odds": "+610",
+     "estimated_probability": 0.16
+    }
+   ],
+   "book": "FanDuel",
+   "reasoning": "Oklahoma City is very short-handed: Jalen Williams, Chet Holmgren, Cason Wallace and Thomas Sorber are all out, and Isaiah Hartenstein is day-to-day. The price still assumes something close to a full-strength Thunder. Shai Gilgeous-Alexander makes OKC the right favorite, but at +610 the upset is a live long shot."
   },
-  "edges": {
-    "edges": [
+  "lay": {
+   "legs": [
+    {
+     "selection": "New York Knicks ML",
+     "sport": "NBA",
+     "game": "Knicks at Pelicans",
+     "start_time": "8:00 PM ET",
+     "market": "Moneyline",
+     "odds": "-245",
+     "estimated_probability": 0.73
+    },
+    {
+     "selection": "Anaheim Ducks ML",
+     "sport": "NHL",
+     "game": "Canucks at Ducks",
+     "start_time": "9:00 PM ET",
+     "market": "Moneyline",
+     "odds": "-222",
+     "estimated_probability": 0.72
+    },
+    {
+     "selection": "Napoli ML",
+     "sport": "Soccer",
+     "game": "Fiorentina at Napoli (Coppa Italia R16)",
+     "start_time": "Afternoon ET",
+     "market": "Moneyline",
+     "odds": "-137",
+     "estimated_probability": 0.61
+    }
+   ],
+   "book": "FanDuel (Knicks), Crypto.com via Covers (Ducks), 1xBet (Napoli)",
+   "reasoning": "Three favorites in three different sports. The Knicks visit an 8-19 Pelicans team that is missing Mathurin. The Ducks host a Vancouver side that is 7-27-2 and scored only twice in its last loss. Napoli are unbeaten in five against a Fiorentina team that has scored once in its last four Serie A games."
+  },
+  "sources": [
+   {
+    "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
+    "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
+   },
+   {
+    "title": "ESPN NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "NBA.com: Pelicans vs Knicks injury report and preview",
+    "url": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026"
+   },
+   {
+    "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
+    "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Covers NHL Odds",
+    "url": "https://www.covers.com/sport/hockey/nhl/odds"
+   },
+   {
+    "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
+    "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
+   }
+  ]
+ },
+ "locks": {
+  "locks": [],
+  "sources": [
+   {
+    "title": "Covers NBA Player Props",
+    "url": "https://www.covers.com/sport/basketball/nba/player-props"
+   },
+   {
+    "title": "DataStreak NBA Prop Hit Rates",
+    "url": "https://datastreak.com/nba/props"
+   }
+  ],
+  "note": "No props for Dec 16 were posted at midnight (prop boards still showed Dec 15 games), so no lock could be checked against both a posted price and game logs. None are listed rather than guessed."
+ },
+ "edges": {
+  "edges": [
+   {
+    "selection": "Napoli vs Fiorentina: Both Teams to Score - No",
+    "sport": "Soccer",
+    "game": "Fiorentina at Napoli (Coppa Italia R16)",
+    "start_time": "Afternoon ET",
+    "market": "BTTS",
+    "odds": "+127",
+    "book": "Paripesa",
+    "estimated_probability": 0.49,
+    "reason": "Fiorentina have scored once in their last four Serie A games and not at all away in December."
+   },
+   {
+    "selection": "Clemson/South Carolina Over 135.5",
+    "sport": "College basketball",
+    "game": "Clemson at South Carolina",
+    "start_time": "9:00 PM ET",
+    "market": "Total",
+    "odds": "-110",
+    "book": "DraftKings",
+    "estimated_probability": 0.57,
+    "reason": "Computer model projects about 141 total points, five above the DraftKings number."
+   },
+   {
+    "selection": "Cal Poly/Colorado Under 156.5",
+    "sport": "College basketball",
+    "game": "Cal Poly at Colorado",
+    "start_time": "9:00 PM ET",
+    "market": "Total",
+    "odds": "-110",
+    "book": "DraftKings",
+    "estimated_probability": 0.57,
+    "reason": "Model projects 150 total points, six under the DraftKings total."
+   },
+   {
+    "selection": "Memphis Grizzlies ML",
+    "sport": "NBA",
+    "game": "Heat at Grizzlies",
+    "start_time": "8:00 PM ET",
+    "market": "Moneyline",
+    "odds": "+114",
+    "book": "FanDuel",
+    "estimated_probability": 0.51,
+    "reason": "Home underdog that numberFire's model rates as the 55% favorite."
+   },
+   {
+    "selection": "Middle Tennessee +22.5",
+    "sport": "College basketball",
+    "game": "Middle Tennessee at Auburn",
+    "start_time": "8:00 PM ET",
+    "market": "Spread",
+    "odds": "-110",
+    "book": "DraftKings",
+    "estimated_probability": 0.56,
+    "reason": "Model has Auburn winning by about 18, four points inside the spread."
+   },
+   {
+    "selection": "Gardner-Webb +28.5",
+    "sport": "College basketball",
+    "game": "Gardner-Webb at Wake Forest",
+    "start_time": "9:00 PM ET",
+    "market": "Spread",
+    "odds": "-110",
+    "book": "DraftKings",
+    "estimated_probability": 0.56,
+    "reason": "Model margin is about 23 points, almost six below the posted spread."
+   },
+   {
+    "selection": "Sporting CP vs Atletico CP Over 3.5 goals",
+    "sport": "Soccer",
+    "game": "Atletico CP at Sporting CP (Taca de Portugal)",
+    "start_time": "9:45 AM ET",
+    "market": "Total",
+    "odds": "-120",
+    "book": "Melbet",
+    "estimated_probability": 0.58,
+    "reason": "Sporting have been beating lower-tier sides 4-0, and Atletico CP play in Liga 3."
+   },
+   {
+    "selection": "Anaheim Ducks ML",
+    "sport": "NHL",
+    "game": "Canucks at Ducks",
+    "start_time": "9:00 PM ET",
+    "market": "Moneyline",
+    "odds": "-222",
+    "book": "Crypto.com",
+    "estimated_probability": 0.72,
+    "reason": "Vancouver are 7-27-2 and scored two goals on 31 shots in their last game."
+   },
+   {
+    "selection": "Boston Celtics -11.5",
+    "sport": "NBA",
+    "game": "Wizards at Celtics",
+    "start_time": "7:00 PM ET",
+    "market": "Spread",
+    "odds": "-110",
+    "book": "FanDuel",
+    "estimated_probability": 0.55,
+    "reason": "Boston have won seven straight and beat Washington by 31 on Monday; Sarr is questionable."
+   },
+   {
+    "selection": "Man City Over 1.5 first-half team goals",
+    "sport": "Soccer",
+    "game": "Austria Wien at Manchester City (Women's Champions League)",
+    "start_time": "3:00 PM ET",
+    "market": "Team total",
+    "odds": "-115",
+    "book": "BetMGM",
+    "estimated_probability": 0.56,
+    "reason": "A big mismatch, and City usually take control early at home."
+   },
+   {
+    "selection": "Lyon vs Hacken Over 4.5 goals",
+    "sport": "Soccer",
+    "game": "Hacken at OL Lyonnes (Women's Champions League)",
+    "start_time": "3:00 PM ET",
+    "market": "Total",
+    "odds": "-141",
+    "book": "BetMGM",
+    "estimated_probability": 0.61,
+    "reason": "Lyon put up lopsided scores at home against weaker group opponents."
+   },
+   {
+    "selection": "Sacramento Kings ML",
+    "sport": "NBA",
+    "game": "Kings at Thunder",
+    "start_time": "8:00 PM ET",
+    "market": "Moneyline",
+    "odds": "+610",
+    "book": "FanDuel",
+    "estimated_probability": 0.16,
+    "reason": "OKC are missing Jalen Williams, Holmgren, Wallace and Sorber."
+   },
+   {
+    "selection": "Houston Rockets -14.5",
+    "sport": "NBA",
+    "game": "Bucks at Rockets",
+    "start_time": "8:30 PM ET",
+    "market": "Spread",
+    "odds": "-114",
+    "book": "FanDuel",
+    "estimated_probability": 0.55,
+    "reason": "Milwaukee are without Myles Turner; one handicapper makes the fair line Rockets -20.5."
+   },
+   {
+    "selection": "Dallas Mavericks ML",
+    "sport": "NBA",
+    "game": "Mavericks at Nets",
+    "start_time": "7:30 PM ET",
+    "market": "Moneyline",
+    "odds": "-152",
+    "book": "FanDuel",
+    "estimated_probability": 0.62,
+    "reason": "Brooklyn are 2-8 at home, though Kyrie Irving and P.J. Washington are day-to-day."
+   }
+  ],
+  "sources": [
+   {
+    "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
+    "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
+   },
+   {
+    "title": "Bleacher Nation: SEC Basketball Predictions, Dec 16",
+    "url": "https://www.bleachernation.com/picks/2026/12/14/sec-basketball-predictions-computer-picks-and-best-bets-december-16/"
+   },
+   {
+    "title": "Bleacher Nation: ACC Basketball Predictions, Dec 16",
+    "url": "https://www.bleachernation.com/picks/2026/12/15/acc-basketball-predictions-computer-picks-and-best-bets-december-16-2/"
+   },
+   {
+    "title": "Bleacher Nation: Big 12 Basketball Predictions, Dec 16",
+    "url": "https://www.bleachernation.com/picks/2026/12/15/big-12-basketball-predictions-computer-picks-and-best-bets-december-16/"
+   },
+   {
+    "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
+    "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
+   },
+   {
+    "title": "Sporting CP vs Atletico prediction, 16 December 2026",
+    "url": "https://dailysports.net/predictions/can-atletico-trouble-sporting-prediction-for-the-portuguese-cup-match-on-december-16"
+   },
+   {
+    "title": "Covers: Women's Champions League Predictions & Picks, Dec. 16",
+    "url": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
+   },
+   {
+    "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
+    "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
+   },
+   {
+    "title": "Covers NHL Odds",
+    "url": "https://www.covers.com/sport/hockey/nhl/odds"
+   },
+   {
+    "title": "Athlon: Wizards vs. Celtics Injury Report, Dec 16",
+    "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
+   },
+   {
+    "title": "BangTheBook: Mavericks vs Nets Prediction",
+    "url": "https://bangthebook.com/dallas-mavericks-vs-brooklyn-nets-prediction-2026-12-16/"
+   },
+   {
+    "title": "Sports Gambling Podcast: NBA Picks for Wednesday, Dec 16",
+    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/nba-picks-preview-predictions-for-wednesday-dec-16th/"
+   },
+   {
+    "title": "ESPN NBA Injuries",
+    "url": "https://www.espn.com/nba/injuries"
+   },
+   {
+    "title": "FantasyData NHL schedule, December 16, 2026",
+    "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-16"
+   }
+  ],
+  "note": "Lines are early-morning prices and may move. Women's Champions League matches kick off at 3 PM ET. Check injury news (Draymond Green, Luka Doncic, Kyrie Irving, Hartenstein) before tip-off."
+ },
+ "handsfree": {
+  "updated": "1:50 PM",
+  "singles": [
+   {
+    "target": "-110",
+    "pick": {
+     "legs": [
       {
-        "selection": "Napoli vs Fiorentina: Both Teams to Score - No",
-        "sport": "Soccer",
-        "game": "Fiorentina at Napoli (Coppa Italia R16)",
-        "start_time": "Afternoon ET",
-        "market": "BTTS",
-        "odds": "+127",
-        "book": "Paripesa",
-        "estimated_probability": 0.49,
-        "reason": "Fiorentina have scored once in their last four Serie A games and not at all away in December."
+       "selection": "Mavericks -4.5",
+       "sport": "NBA",
+       "game": "Mavericks at Nets",
+       "date": "2026-12-16",
+       "start_time": "7:30 PM ET",
+       "market": "Spread",
+       "odds": "-110",
+       "estimated_probability": 0.54
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "Medium",
+     "reasoning": "Dallas (14-10) visits a 9-16 Brooklyn team, and the line has moved from 3.5 to 4.5 toward the Mavericks since it opened."
+    }
+   },
+   {
+    "target": "+100",
+    "pick": {
+     "legs": [
+      {
+       "selection": "Grizzlies ML",
+       "sport": "NBA",
+       "game": "Heat at Grizzlies",
+       "date": "2026-12-16",
+       "start_time": "8:00 PM ET",
+       "market": "Moneyline",
+       "odds": "+105",
+       "estimated_probability": 0.51
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "Medium",
+     "reasoning": "Memphis (18-9) is at home and getting plus money against Miami (17-8). The two records are close, so the home team at +105 is slightly better than a coin flip."
+    }
+   },
+   {
+    "target": "+150",
+    "pick": {
+     "legs": [
+      {
+       "selection": "Lakers ML",
+       "sport": "NBA",
+       "game": "Lakers at Timberwolves",
+       "date": "2026-12-16",
+       "start_time": "9:30 PM ET",
+       "market": "Moneyline",
+       "odds": "+130",
+       "estimated_probability": 0.46
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "Medium",
+     "reasoning": "The 19-6 Lakers are only +130 underdogs at Minnesota in a game between two of the West's best teams. The price looks a little long for a team this good."
+    }
+   },
+   {
+    "target": "+200",
+    "pick": {
+     "legs": [
+      {
+       "selection": "Islanders ML",
+       "sport": "NHL",
+       "game": "Islanders at Avalanche",
+       "date": "2026-12-16",
+       "start_time": "9:00 PM ET",
+       "market": "Moneyline",
+       "odds": "+215",
+       "estimated_probability": 0.33
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "High",
+     "reasoning": "The Islanders are 9-3 on the road this season. Colorado is strong at home, so this is a long shot, but +215 slightly overrates the gap."
+    }
+   },
+   {
+    "target": "+300",
+    "pick": {
+     "legs": [
+      {
+       "selection": "UT Martin ML",
+       "sport": "College basketball",
+       "game": "UT Martin at Penn State",
+       "date": "2026-12-16",
+       "start_time": "6:30 PM ET",
+       "market": "Moneyline",
+       "odds": "+347",
+       "estimated_probability": 0.23
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "High",
+     "reasoning": "UT Martin (8-5) is a +347 underdog at Penn State. It's a pure long shot, priced about where it should be, with a big payout if the upset lands."
+    }
+   }
+  ],
+  "parlays": [
+   {
+    "legs_count": 2,
+    "pick": {
+     "legs": [
+      {
+       "selection": "Pistons ML",
+       "sport": "NBA",
+       "game": "Suns at Pistons",
+       "date": "2026-12-16",
+       "start_time": "7:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-202",
+       "estimated_probability": 0.69
       },
       {
-        "selection": "Clemson/South Carolina Over 135.5",
-        "sport": "College basketball",
-        "game": "Clemson at South Carolina",
-        "start_time": "9:00 PM ET",
-        "market": "Total",
-        "odds": "-110",
-        "book": "DraftKings",
-        "estimated_probability": 0.57,
-        "reason": "Computer model projects about 141 total points, five above the DraftKings number."
+       "selection": "Magic ML",
+       "sport": "NBA",
+       "game": "Cavaliers at Magic",
+       "date": "2026-12-16",
+       "start_time": "7:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-147",
+       "estimated_probability": 0.61
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "Medium",
+     "reasoning": "Two home favorites against weaker opponents: Detroit (15-10) hosts Phoenix (11-14), and Orlando (13-11) hosts Cleveland (10-16)."
+    }
+   },
+   {
+    "legs_count": 3,
+    "pick": {
+     "legs": [
+      {
+       "selection": "Pistons ML",
+       "sport": "NBA",
+       "game": "Suns at Pistons",
+       "date": "2026-12-16",
+       "start_time": "7:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-202",
+       "estimated_probability": 0.69
       },
       {
-        "selection": "Cal Poly/Colorado Under 156.5",
-        "sport": "College basketball",
-        "game": "Cal Poly at Colorado",
-        "start_time": "9:00 PM ET",
-        "market": "Total",
-        "odds": "-110",
-        "book": "DraftKings",
-        "estimated_probability": 0.57,
-        "reason": "Model projects 150 total points, six under the DraftKings total."
+       "selection": "Avalanche ML",
+       "sport": "NHL",
+       "game": "Islanders at Avalanche",
+       "date": "2026-12-16",
+       "start_time": "9:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-265",
+       "estimated_probability": 0.75
       },
       {
-        "selection": "Memphis Grizzlies ML",
-        "sport": "NBA",
-        "game": "Heat at Grizzlies",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+114",
-        "book": "FanDuel",
-        "estimated_probability": 0.51,
-        "reason": "Home underdog that numberFire's model rates as the 55% favorite."
+       "selection": "Ducks ML",
+       "sport": "NHL",
+       "game": "Canucks at Ducks",
+       "date": "2026-12-16",
+       "start_time": "9:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-278",
+       "estimated_probability": 0.76
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "Medium",
+     "reasoning": "Three home favorites across the NBA and NHL. Anaheim hosts a 7-27 Vancouver team, and Colorado is 10-2 at home."
+    }
+   },
+   {
+    "legs_count": 4,
+    "pick": {
+     "legs": [
+      {
+       "selection": "Mavericks -4.5",
+       "sport": "NBA",
+       "game": "Mavericks at Nets",
+       "date": "2026-12-16",
+       "start_time": "7:30 PM ET",
+       "market": "Spread",
+       "odds": "-110",
+       "estimated_probability": 0.54
       },
       {
-        "selection": "Middle Tennessee +22.5",
-        "sport": "College basketball",
-        "game": "Middle Tennessee at Auburn",
-        "start_time": "8:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "DraftKings",
-        "estimated_probability": 0.56,
-        "reason": "Model has Auburn winning by about 18, four points inside the spread."
+       "selection": "Grizzlies ML",
+       "sport": "NBA",
+       "game": "Heat at Grizzlies",
+       "date": "2026-12-16",
+       "start_time": "8:00 PM ET",
+       "market": "Moneyline",
+       "odds": "+105",
+       "estimated_probability": 0.51
       },
       {
-        "selection": "Gardner-Webb +28.5",
-        "sport": "College basketball",
-        "game": "Gardner-Webb at Wake Forest",
-        "start_time": "9:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "DraftKings",
-        "estimated_probability": 0.56,
-        "reason": "Model margin is about 23 points, almost six below the posted spread."
+       "selection": "Magic -3.5",
+       "sport": "NBA",
+       "game": "Cavaliers at Magic",
+       "date": "2026-12-16",
+       "start_time": "7:00 PM ET",
+       "market": "Spread",
+       "odds": "-105",
+       "estimated_probability": 0.52
       },
       {
-        "selection": "Sporting CP vs Atletico CP Over 3.5 goals",
-        "sport": "Soccer",
-        "game": "Atletico CP at Sporting CP (Taca de Portugal)",
-        "start_time": "9:45 AM ET",
-        "market": "Total",
-        "odds": "-120",
-        "book": "Melbet",
-        "estimated_probability": 0.58,
-        "reason": "Sporting have been beating lower-tier sides 4-0, and Atletico CP play in Liga 3."
-      },
-      {
-        "selection": "Anaheim Ducks ML",
-        "sport": "NHL",
-        "game": "Canucks at Ducks",
-        "start_time": "9:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-222",
-        "book": "Crypto.com",
-        "estimated_probability": 0.72,
-        "reason": "Vancouver are 7-27-2 and scored two goals on 31 shots in their last game."
-      },
-      {
-        "selection": "Boston Celtics -11.5",
-        "sport": "NBA",
-        "game": "Wizards at Celtics",
-        "start_time": "7:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "FanDuel",
-        "estimated_probability": 0.55,
-        "reason": "Boston have won seven straight and beat Washington by 31 on Monday; Sarr is questionable."
-      },
-      {
-        "selection": "Man City Over 1.5 first-half team goals",
-        "sport": "Soccer",
-        "game": "Austria Wien at Manchester City (Women's Champions League)",
-        "start_time": "3:00 PM ET",
-        "market": "Team total",
-        "odds": "-115",
-        "book": "BetMGM",
-        "estimated_probability": 0.56,
-        "reason": "A big mismatch, and City usually take control early at home."
-      },
-      {
-        "selection": "Lyon vs Hacken Over 4.5 goals",
-        "sport": "Soccer",
-        "game": "Hacken at OL Lyonnes (Women's Champions League)",
-        "start_time": "3:00 PM ET",
-        "market": "Total",
-        "odds": "-141",
-        "book": "BetMGM",
-        "estimated_probability": 0.61,
-        "reason": "Lyon put up lopsided scores at home against weaker group opponents."
-      },
-      {
-        "selection": "Sacramento Kings ML",
+       "selection": "Golden Knights ML",
+       "sport": "NHL",
+       "game": "Sharks at Golden Knights",
+       "date": "2026-12-16",
+       "start_time": "10:00 PM ET",
+       "market": "Moneyline",
+       "odds": "-238",
+       "estimated_probability": 0.72
+      }
+     ],
+     "book": "DraftKings",
+     "risk": "High",
+     "reasoning": "Four lean plays from different games for close to a 10-to-1 payout. Every leg has to hit, so stake small."
+    }
+   }
+  ],
+  "plans": [
+   {
+    "amount": 25,
+    "mix": "Safe",
+    "bets": [
+     {
+      "stake": 7.5,
+      "legs": [
+       {
+        "selection": "Thunder ML",
         "sport": "NBA",
         "game": "Kings at Thunder",
+        "date": "2026-12-16",
         "start_time": "8:00 PM ET",
         "market": "Moneyline",
-        "odds": "+610",
-        "book": "FanDuel",
-        "estimated_probability": 0.16,
-        "reason": "OKC are missing Jalen Williams, Holmgren, Wallace and Sorber."
-      },
-      {
-        "selection": "Houston Rockets -14.5",
+        "odds": "-700",
+        "estimated_probability": 0.89
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Oklahoma City hosts a 3-21 Sacramento team."
+     },
+     {
+      "stake": 6.25,
+      "legs": [
+       {
+        "selection": "Rockets ML",
         "sport": "NBA",
         "game": "Bucks at Rockets",
+        "date": "2026-12-16",
         "start_time": "8:30 PM ET",
-        "market": "Spread",
-        "odds": "-114",
-        "book": "FanDuel",
-        "estimated_probability": 0.55,
-        "reason": "Milwaukee are without Myles Turner; one handicapper makes the fair line Rockets -20.5."
-      },
-      {
-        "selection": "Dallas Mavericks ML",
+        "market": "Moneyline",
+        "odds": "-920",
+        "estimated_probability": 0.915
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Houston (19-7) hosts a 5-22 Milwaukee team."
+     },
+     {
+      "stake": 6.25,
+      "legs": [
+       {
+        "selection": "Celtics ML",
+        "sport": "NBA",
+        "game": "Wizards at Celtics",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-543",
+        "estimated_probability": 0.86
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Boston (18-8) hosts a 9-17 Washington team."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Colorado is 10-2 at home this season."
+     }
+    ],
+    "note": "Heavy favorites only. Small but steady returns if they hold."
+   },
+   {
+    "amount": 25,
+    "mix": "Balanced",
+    "bets": [
+     {
+      "stake": 6.25,
+      "legs": [
+       {
+        "selection": "Pistons ML",
+        "sport": "NBA",
+        "game": "Suns at Pistons",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-202",
+        "estimated_probability": 0.69
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Detroit (15-10) hosts Phoenix (11-14)."
+     },
+     {
+      "stake": 6.25,
+      "legs": [
+       {
+        "selection": "Ducks ML",
+        "sport": "NHL",
+        "game": "Canucks at Ducks",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-278",
+        "estimated_probability": 0.76
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Anaheim hosts a 7-27 Vancouver team."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
         "sport": "NBA",
         "game": "Mavericks at Nets",
+        "date": "2026-12-16",
         "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 3.75,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
         "market": "Moneyline",
-        "odds": "-152",
-        "book": "FanDuel",
-        "estimated_probability": 0.62,
-        "reason": "Brooklyn are 2-8 at home, though Kyrie Irving and P.J. Washington are day-to-day."
-      }
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 3.75,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Two NHL home favorites in one short parlay."
+     }
     ],
-    "sources": [
-      {
-        "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
-        "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
-      },
-      {
-        "title": "Bleacher Nation: SEC Basketball Predictions, Dec 16",
-        "url": "https://www.bleachernation.com/picks/2026/12/14/sec-basketball-predictions-computer-picks-and-best-bets-december-16/"
-      },
-      {
-        "title": "Bleacher Nation: ACC Basketball Predictions, Dec 16",
-        "url": "https://www.bleachernation.com/picks/2026/12/15/acc-basketball-predictions-computer-picks-and-best-bets-december-16-2/"
-      },
-      {
-        "title": "Bleacher Nation: Big 12 Basketball Predictions, Dec 16",
-        "url": "https://www.bleachernation.com/picks/2026/12/15/big-12-basketball-predictions-computer-picks-and-best-bets-december-16/"
-      },
-      {
-        "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
-        "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
-      },
-      {
-        "title": "Sporting CP vs Atletico prediction, 16 December 2026",
-        "url": "https://dailysports.net/predictions/can-atletico-trouble-sporting-prediction-for-the-portuguese-cup-match-on-december-16"
-      },
-      {
-        "title": "Covers: Women's Champions League Predictions & Picks, Dec. 16",
-        "url": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
-      },
-      {
-        "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
-        "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
-      },
-      {
-        "title": "Covers NHL Odds",
-        "url": "https://www.covers.com/sport/hockey/nhl/odds"
-      },
-      {
-        "title": "Athlon: Wizards vs. Celtics Injury Report, Dec 16",
-        "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
-      },
-      {
-        "title": "BangTheBook: Mavericks vs Nets Prediction",
-        "url": "https://bangthebook.com/dallas-mavericks-vs-brooklyn-nets-prediction-2026-12-16/"
-      },
-      {
-        "title": "Sports Gambling Podcast: NBA Picks for Wednesday, Dec 16",
-        "url": "https://www.sportsgamblingpodcast.com/2026/12/15/nba-picks-preview-predictions-for-wednesday-dec-16th/"
-      },
-      {
-        "title": "ESPN NBA Injuries",
-        "url": "https://www.espn.com/nba/injuries"
-      },
-      {
-        "title": "FantasyData NHL schedule, December 16, 2026",
-        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-16"
-      }
+    "note": "Mostly solid favorites, plus a couple of value plays and a short parlay."
+   },
+   {
+    "amount": 25,
+    "mix": "Aggressive",
+    "bets": [
+     {
+      "stake": 6.25,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "Lakers ML",
+        "sport": "NBA",
+        "game": "Lakers at Timberwolves",
+        "date": "2026-12-16",
+        "start_time": "9:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+130",
+        "estimated_probability": 0.46
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Value underdog in a top-of-the-West matchup."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 3.75,
+      "legs": [
+       {
+        "selection": "Islanders ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+215",
+        "estimated_probability": 0.33
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Strong road team at a fair long-shot price."
+     },
+     {
+      "stake": 2.5,
+      "legs": [
+       {
+        "selection": "UT Martin ML",
+        "sport": "College basketball",
+        "game": "UT Martin at Penn State",
+        "date": "2026-12-16",
+        "start_time": "6:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+347",
+        "estimated_probability": 0.23
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Small stake on a big college upset payout."
+     },
+     {
+      "stake": 2.5,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       },
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       },
+       {
+        "selection": "Magic -3.5",
+        "sport": "NBA",
+        "game": "Cavaliers at Magic",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-105",
+        "estimated_probability": 0.52
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Four-leg parlay for close to a 10-to-1 payout."
+     }
     ],
-    "note": "Lines are early-morning prices and may move. Women's Champions League matches kick off at 3 PM ET. Check injury news (Draymond Green, Luka Doncic, Kyrie Irving, Hartenstein) before tip-off."
-  }
+    "note": "Value underdogs and long shots for bigger upside. Expect swings."
+   },
+   {
+    "amount": 50,
+    "mix": "Safe",
+    "bets": [
+     {
+      "stake": 15.0,
+      "legs": [
+       {
+        "selection": "Thunder ML",
+        "sport": "NBA",
+        "game": "Kings at Thunder",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-700",
+        "estimated_probability": 0.89
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Oklahoma City hosts a 3-21 Sacramento team."
+     },
+     {
+      "stake": 12.5,
+      "legs": [
+       {
+        "selection": "Rockets ML",
+        "sport": "NBA",
+        "game": "Bucks at Rockets",
+        "date": "2026-12-16",
+        "start_time": "8:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-920",
+        "estimated_probability": 0.915
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Houston (19-7) hosts a 5-22 Milwaukee team."
+     },
+     {
+      "stake": 12.5,
+      "legs": [
+       {
+        "selection": "Celtics ML",
+        "sport": "NBA",
+        "game": "Wizards at Celtics",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-543",
+        "estimated_probability": 0.86
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Boston (18-8) hosts a 9-17 Washington team."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Colorado is 10-2 at home this season."
+     }
+    ],
+    "note": "Heavy favorites only. Small but steady returns if they hold."
+   },
+   {
+    "amount": 50,
+    "mix": "Balanced",
+    "bets": [
+     {
+      "stake": 12.5,
+      "legs": [
+       {
+        "selection": "Pistons ML",
+        "sport": "NBA",
+        "game": "Suns at Pistons",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-202",
+        "estimated_probability": 0.69
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Detroit (15-10) hosts Phoenix (11-14)."
+     },
+     {
+      "stake": 12.5,
+      "legs": [
+       {
+        "selection": "Ducks ML",
+        "sport": "NHL",
+        "game": "Canucks at Ducks",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-278",
+        "estimated_probability": 0.76
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Anaheim hosts a 7-27 Vancouver team."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 7.5,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 7.5,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Two NHL home favorites in one short parlay."
+     }
+    ],
+    "note": "Mostly solid favorites, plus a couple of value plays and a short parlay."
+   },
+   {
+    "amount": 50,
+    "mix": "Aggressive",
+    "bets": [
+     {
+      "stake": 12.5,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "Lakers ML",
+        "sport": "NBA",
+        "game": "Lakers at Timberwolves",
+        "date": "2026-12-16",
+        "start_time": "9:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+130",
+        "estimated_probability": 0.46
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Value underdog in a top-of-the-West matchup."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 7.5,
+      "legs": [
+       {
+        "selection": "Islanders ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+215",
+        "estimated_probability": 0.33
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Strong road team at a fair long-shot price."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "UT Martin ML",
+        "sport": "College basketball",
+        "game": "UT Martin at Penn State",
+        "date": "2026-12-16",
+        "start_time": "6:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+347",
+        "estimated_probability": 0.23
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Small stake on a big college upset payout."
+     },
+     {
+      "stake": 5.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       },
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       },
+       {
+        "selection": "Magic -3.5",
+        "sport": "NBA",
+        "game": "Cavaliers at Magic",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-105",
+        "estimated_probability": 0.52
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Four-leg parlay for close to a 10-to-1 payout."
+     }
+    ],
+    "note": "Value underdogs and long shots for bigger upside. Expect swings."
+   },
+   {
+    "amount": 100,
+    "mix": "Safe",
+    "bets": [
+     {
+      "stake": 30.0,
+      "legs": [
+       {
+        "selection": "Thunder ML",
+        "sport": "NBA",
+        "game": "Kings at Thunder",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-700",
+        "estimated_probability": 0.89
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Oklahoma City hosts a 3-21 Sacramento team."
+     },
+     {
+      "stake": 25.0,
+      "legs": [
+       {
+        "selection": "Rockets ML",
+        "sport": "NBA",
+        "game": "Bucks at Rockets",
+        "date": "2026-12-16",
+        "start_time": "8:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-920",
+        "estimated_probability": 0.915
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Houston (19-7) hosts a 5-22 Milwaukee team."
+     },
+     {
+      "stake": 25.0,
+      "legs": [
+       {
+        "selection": "Celtics ML",
+        "sport": "NBA",
+        "game": "Wizards at Celtics",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-543",
+        "estimated_probability": 0.86
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Boston (18-8) hosts a 9-17 Washington team."
+     },
+     {
+      "stake": 20.0,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Colorado is 10-2 at home this season."
+     }
+    ],
+    "note": "Heavy favorites only. Small but steady returns if they hold."
+   },
+   {
+    "amount": 100,
+    "mix": "Balanced",
+    "bets": [
+     {
+      "stake": 25.0,
+      "legs": [
+       {
+        "selection": "Pistons ML",
+        "sport": "NBA",
+        "game": "Suns at Pistons",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-202",
+        "estimated_probability": 0.69
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Detroit (15-10) hosts Phoenix (11-14)."
+     },
+     {
+      "stake": 25.0,
+      "legs": [
+       {
+        "selection": "Ducks ML",
+        "sport": "NHL",
+        "game": "Canucks at Ducks",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-278",
+        "estimated_probability": 0.76
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Low",
+      "reason": "Anaheim hosts a 7-27 Vancouver team."
+     },
+     {
+      "stake": 20.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 15.0,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 15.0,
+      "legs": [
+       {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-265",
+        "estimated_probability": 0.75
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Two NHL home favorites in one short parlay."
+     }
+    ],
+    "note": "Mostly solid favorites, plus a couple of value plays and a short parlay."
+   },
+   {
+    "amount": 100,
+    "mix": "Aggressive",
+    "bets": [
+     {
+      "stake": 25.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "The line has moved toward Dallas since it opened."
+     },
+     {
+      "stake": 20.0,
+      "legs": [
+       {
+        "selection": "Lakers ML",
+        "sport": "NBA",
+        "game": "Lakers at Timberwolves",
+        "date": "2026-12-16",
+        "start_time": "9:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+130",
+        "estimated_probability": 0.46
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Value underdog in a top-of-the-West matchup."
+     },
+     {
+      "stake": 20.0,
+      "legs": [
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reason": "Home team getting plus money in an even matchup."
+     },
+     {
+      "stake": 15.0,
+      "legs": [
+       {
+        "selection": "Islanders ML",
+        "sport": "NHL",
+        "game": "Islanders at Avalanche",
+        "date": "2026-12-16",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+215",
+        "estimated_probability": 0.33
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Strong road team at a fair long-shot price."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "UT Martin ML",
+        "sport": "College basketball",
+        "game": "UT Martin at Penn State",
+        "date": "2026-12-16",
+        "start_time": "6:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+347",
+        "estimated_probability": 0.23
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Small stake on a big college upset payout."
+     },
+     {
+      "stake": 10.0,
+      "legs": [
+       {
+        "selection": "Mavericks -4.5",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "date": "2026-12-16",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "estimated_probability": 0.54
+       },
+       {
+        "selection": "Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "date": "2026-12-16",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+105",
+        "estimated_probability": 0.51
+       },
+       {
+        "selection": "Magic -3.5",
+        "sport": "NBA",
+        "game": "Cavaliers at Magic",
+        "date": "2026-12-16",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-105",
+        "estimated_probability": 0.52
+       },
+       {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Sharks at Golden Knights",
+        "date": "2026-12-16",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-238",
+        "estimated_probability": 0.72
+       }
+      ],
+      "book": "DraftKings",
+      "risk": "High",
+      "reason": "Four-leg parlay for close to a 10-to-1 payout."
+     }
+    ],
+    "note": "Value underdogs and long shots for bigger upside. Expect swings."
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN NBA odds (DraftKings)",
+    "url": "https://www.espn.com/nba/odds"
+   },
+   {
+    "title": "ESPN NHL odds (DraftKings)",
+    "url": "https://www.espn.com/nhl/odds"
+   },
+   {
+    "title": "ESPN college basketball odds (DraftKings)",
+    "url": "https://www.espn.com/mens-college-basketball/odds"
+   }
+  ]
+ }
 }

@@ -1069,8 +1069,8 @@ function renderHands(){
   const p=hfFind(h.parlays,x=>String(x.legs_count)===hfSel.legs);
   dropCard($('hfLegsOut'),p&&p.pick,-100000,100000,+hfSel.legs);
   const pl=hfFind(h.plans,x=>String(x.amount)===hfSel.amt&&String(x.mix).toLowerCase()===hfSel.mix.toLowerCase());
-  renderPlan(pl?{bets:pl.bets,sources:h.sources,note:pl.note}:{note:'No plan for that choice today.'},+hfSel.amt,PICKS.updated,{out:'hfPOut',src:'hfPSrc',msg:'hfPMsg'});
-  $('hfMsg').textContent=PICKS.day!==etKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
+  renderPlan(pl?{bets:pl.bets,sources:h.sources,note:pl.note}:{note:'No plan for that choice today.'},+hfSel.amt,h.updated||PICKS.updated,{out:'hfPOut',src:'hfPSrc',msg:'hfPMsg'});
+  $('hfMsg').textContent=PICKS.day!==etKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(h.updated||PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
 }
 }
 </script>

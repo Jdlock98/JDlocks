@@ -1,7 +1,326 @@
 {
-  "day": "",
-  "updated": "",
-  "drop": {},
-  "locks": { "locks": [], "sources": [], "note": "" },
-  "edges": { "edges": [], "sources": [], "note": "" }
+  "day": "2026-12-16",
+  "updated": "12:15 AM",
+  "drop": {
+    "play": {
+      "legs": [
+        {
+          "selection": "Memphis Grizzlies ML",
+          "sport": "NBA",
+          "game": "Heat at Grizzlies",
+          "start_time": "8:00 PM ET",
+          "market": "Moneyline",
+          "odds": "+114",
+          "estimated_probability": 0.51
+        }
+      ],
+      "book": "FanDuel",
+      "reasoning": "Memphis is a home underdog even though numberFire's model makes the Grizzlies the 55% favorite. They're coming off a win over Golden State, and Miami is laying points on the road. We have it closer to a coin flip than the +114 price implies."
+    },
+    "homerun": {
+      "legs": [
+        {
+          "selection": "Sacramento Kings ML",
+          "sport": "NBA",
+          "game": "Kings at Thunder",
+          "start_time": "8:00 PM ET",
+          "market": "Moneyline",
+          "odds": "+610",
+          "estimated_probability": 0.16
+        }
+      ],
+      "book": "FanDuel",
+      "reasoning": "Oklahoma City is very short-handed: Jalen Williams, Chet Holmgren, Cason Wallace and Thomas Sorber are all out, and Isaiah Hartenstein is day-to-day. The price still assumes something close to a full-strength Thunder. Shai Gilgeous-Alexander makes OKC the right favorite, but at +610 the upset is a live long shot."
+    },
+    "lay": {
+      "legs": [
+        {
+          "selection": "New York Knicks ML",
+          "sport": "NBA",
+          "game": "Knicks at Pelicans",
+          "start_time": "8:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-245",
+          "estimated_probability": 0.73
+        },
+        {
+          "selection": "Anaheim Ducks ML",
+          "sport": "NHL",
+          "game": "Canucks at Ducks",
+          "start_time": "9:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-222",
+          "estimated_probability": 0.72
+        },
+        {
+          "selection": "Napoli ML",
+          "sport": "Soccer",
+          "game": "Fiorentina at Napoli (Coppa Italia R16)",
+          "start_time": "Afternoon ET",
+          "market": "Moneyline",
+          "odds": "-137",
+          "estimated_probability": 0.61
+        }
+      ],
+      "book": "FanDuel (Knicks), Crypto.com via Covers (Ducks), 1xBet (Napoli)",
+      "reasoning": "Three favorites in three different sports. The Knicks visit an 8-19 Pelicans team that is missing Mathurin. The Ducks host a Vancouver side that is 7-27-2 and scored only twice in its last loss. Napoli are unbeaten in five against a Fiorentina team that has scored once in its last four Serie A games."
+    },
+    "sources": [
+      {
+        "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
+        "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
+      },
+      {
+        "title": "ESPN NBA Injuries",
+        "url": "https://www.espn.com/nba/injuries"
+      },
+      {
+        "title": "NBA.com: Pelicans vs Knicks injury report and preview",
+        "url": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026"
+      },
+      {
+        "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
+        "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
+      },
+      {
+        "title": "Covers NHL Odds",
+        "url": "https://www.covers.com/sport/hockey/nhl/odds"
+      },
+      {
+        "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
+        "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
+      }
+    ]
+  },
+  "locks": {
+    "locks": [],
+    "sources": [
+      {
+        "title": "Covers NBA Player Props",
+        "url": "https://www.covers.com/sport/basketball/nba/player-props"
+      },
+      {
+        "title": "DataStreak NBA Prop Hit Rates",
+        "url": "https://datastreak.com/nba/props"
+      }
+    ],
+    "note": "No props for Dec 16 were posted at midnight (prop boards still showed Dec 15 games), so no lock could be checked against both a posted price and game logs. None are listed rather than guessed."
+  },
+  "edges": {
+    "edges": [
+      {
+        "selection": "Napoli vs Fiorentina: Both Teams to Score - No",
+        "sport": "Soccer",
+        "game": "Fiorentina at Napoli (Coppa Italia R16)",
+        "start_time": "Afternoon ET",
+        "market": "BTTS",
+        "odds": "+127",
+        "book": "Paripesa",
+        "estimated_probability": 0.49,
+        "reason": "Fiorentina have scored once in their last four Serie A games and not at all away in December."
+      },
+      {
+        "selection": "Clemson/South Carolina Over 135.5",
+        "sport": "College basketball",
+        "game": "Clemson at South Carolina",
+        "start_time": "9:00 PM ET",
+        "market": "Total",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.57,
+        "reason": "Computer model projects about 141 total points, five above the DraftKings number."
+      },
+      {
+        "selection": "Cal Poly/Colorado Under 156.5",
+        "sport": "College basketball",
+        "game": "Cal Poly at Colorado",
+        "start_time": "9:00 PM ET",
+        "market": "Total",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.57,
+        "reason": "Model projects 150 total points, six under the DraftKings total."
+      },
+      {
+        "selection": "Memphis Grizzlies ML",
+        "sport": "NBA",
+        "game": "Heat at Grizzlies",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+114",
+        "book": "FanDuel",
+        "estimated_probability": 0.51,
+        "reason": "Home underdog that numberFire's model rates as the 55% favorite."
+      },
+      {
+        "selection": "Middle Tennessee +22.5",
+        "sport": "College basketball",
+        "game": "Middle Tennessee at Auburn",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Model has Auburn winning by about 18, four points inside the spread."
+      },
+      {
+        "selection": "Gardner-Webb +28.5",
+        "sport": "College basketball",
+        "game": "Gardner-Webb at Wake Forest",
+        "start_time": "9:00 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Model margin is about 23 points, almost six below the posted spread."
+      },
+      {
+        "selection": "Sporting CP vs Atletico CP Over 3.5 goals",
+        "sport": "Soccer",
+        "game": "Atletico CP at Sporting CP (Taca de Portugal)",
+        "start_time": "9:45 AM ET",
+        "market": "Total",
+        "odds": "-120",
+        "book": "Melbet",
+        "estimated_probability": 0.58,
+        "reason": "Sporting have been beating lower-tier sides 4-0, and Atletico CP play in Liga 3."
+      },
+      {
+        "selection": "Anaheim Ducks ML",
+        "sport": "NHL",
+        "game": "Canucks at Ducks",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-222",
+        "book": "Crypto.com",
+        "estimated_probability": 0.72,
+        "reason": "Vancouver are 7-27-2 and scored two goals on 31 shots in their last game."
+      },
+      {
+        "selection": "Boston Celtics -11.5",
+        "sport": "NBA",
+        "game": "Wizards at Celtics",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "FanDuel",
+        "estimated_probability": 0.55,
+        "reason": "Boston have won seven straight and beat Washington by 31 on Monday; Sarr is questionable."
+      },
+      {
+        "selection": "Man City Over 1.5 first-half team goals",
+        "sport": "Soccer",
+        "game": "Austria Wien at Manchester City (Women's Champions League)",
+        "start_time": "3:00 PM ET",
+        "market": "Team total",
+        "odds": "-115",
+        "book": "BetMGM",
+        "estimated_probability": 0.56,
+        "reason": "A big mismatch, and City usually take control early at home."
+      },
+      {
+        "selection": "Lyon vs Hacken Over 4.5 goals",
+        "sport": "Soccer",
+        "game": "Hacken at OL Lyonnes (Women's Champions League)",
+        "start_time": "3:00 PM ET",
+        "market": "Total",
+        "odds": "-141",
+        "book": "BetMGM",
+        "estimated_probability": 0.61,
+        "reason": "Lyon put up lopsided scores at home against weaker group opponents."
+      },
+      {
+        "selection": "Sacramento Kings ML",
+        "sport": "NBA",
+        "game": "Kings at Thunder",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+610",
+        "book": "FanDuel",
+        "estimated_probability": 0.16,
+        "reason": "OKC are missing Jalen Williams, Holmgren, Wallace and Sorber."
+      },
+      {
+        "selection": "Houston Rockets -14.5",
+        "sport": "NBA",
+        "game": "Bucks at Rockets",
+        "start_time": "8:30 PM ET",
+        "market": "Spread",
+        "odds": "-114",
+        "book": "FanDuel",
+        "estimated_probability": 0.55,
+        "reason": "Milwaukee are without Myles Turner; one handicapper makes the fair line Rockets -20.5."
+      },
+      {
+        "selection": "Dallas Mavericks ML",
+        "sport": "NBA",
+        "game": "Mavericks at Nets",
+        "start_time": "7:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-152",
+        "book": "FanDuel",
+        "estimated_probability": 0.62,
+        "reason": "Brooklyn are 2-8 at home, though Kyrie Irving and P.J. Washington are day-to-day."
+      }
+    ],
+    "sources": [
+      {
+        "title": "FanDuel Research: NBA Predictions, Odds and Betting Lines - December 16",
+        "url": "https://www.fanduel.com/research/nba-predictions-odds-12-16-2026"
+      },
+      {
+        "title": "Bleacher Nation: SEC Basketball Predictions, Dec 16",
+        "url": "https://www.bleachernation.com/picks/2026/12/14/sec-basketball-predictions-computer-picks-and-best-bets-december-16/"
+      },
+      {
+        "title": "Bleacher Nation: ACC Basketball Predictions, Dec 16",
+        "url": "https://www.bleachernation.com/picks/2026/12/15/acc-basketball-predictions-computer-picks-and-best-bets-december-16-2/"
+      },
+      {
+        "title": "Bleacher Nation: Big 12 Basketball Predictions, Dec 16",
+        "url": "https://www.bleachernation.com/picks/2026/12/15/big-12-basketball-predictions-computer-picks-and-best-bets-december-16/"
+      },
+      {
+        "title": "Napoli vs Fiorentina Match Prediction 16 December 2026",
+        "url": "https://www.telecomasia.net/sports-betting/tips/football/napoli-vs-fiorentina-match-prediction-16-december-2026/"
+      },
+      {
+        "title": "Sporting CP vs Atletico prediction, 16 December 2026",
+        "url": "https://dailysports.net/predictions/can-atletico-trouble-sporting-prediction-for-the-portuguese-cup-match-on-december-16"
+      },
+      {
+        "title": "Covers: Women's Champions League Predictions & Picks, Dec. 16",
+        "url": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
+      },
+      {
+        "title": "DocSports: Canucks vs Ducks Prediction 12/16/2026",
+        "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
+      },
+      {
+        "title": "Covers NHL Odds",
+        "url": "https://www.covers.com/sport/hockey/nhl/odds"
+      },
+      {
+        "title": "Athlon: Wizards vs. Celtics Injury Report, Dec 16",
+        "url": "https://athlonsports.com/nba/boston-celtics/washington-wizards-vs-boston-celtics-injury-report-december-16-2026"
+      },
+      {
+        "title": "BangTheBook: Mavericks vs Nets Prediction",
+        "url": "https://bangthebook.com/dallas-mavericks-vs-brooklyn-nets-prediction-2026-12-16/"
+      },
+      {
+        "title": "Sports Gambling Podcast: NBA Picks for Wednesday, Dec 16",
+        "url": "https://www.sportsgamblingpodcast.com/2026/12/15/nba-picks-preview-predictions-for-wednesday-dec-16th/"
+      },
+      {
+        "title": "ESPN NBA Injuries",
+        "url": "https://www.espn.com/nba/injuries"
+      },
+      {
+        "title": "FantasyData NHL schedule, December 16, 2026",
+        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-16"
+      }
+    ],
+    "note": "Lines are early-morning prices and may move. Women's Champions League matches kick off at 3 PM ET. Check injury news (Draymond Green, Luka Doncic, Kyrie Irving, Hartenstein) before tip-off."
+  }
 }

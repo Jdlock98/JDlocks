@@ -6,10 +6,11 @@ These are the instructions for the scheduled task that refreshes JDLock every ni
 
 1. Work out today's date in US Eastern time (`TZ=America/New_York date +%F`). Every pick is for games or matches on that date that have not started yet.
 2. Research with web search. Take your time and use many sources, not one: BettingPros (prop odds, projections and hit rates), Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, Linemate, StatMuse, ESPN and league game logs, and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Cover every sport in season: NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and anything else with events today. Check injury reports. Use the best available price for each leg and name the book.
-3. For every leg, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement. Be realistic: most real edges are a few points.
-4. Write `data/picks.json` in exactly the format below.
-5. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
-6. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
+3. Only use games or matches scheduled for today's Eastern date that have not started yet. Search results often show yesterday's games, so confirm each game's date on a schedule page (ESPN, the league site or the sportsbook) and put it in the `date` field. Give `start_time` as a clock time like `7:30 PM ET` so the site can hide games once they start.
+4. For every leg, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement. Be realistic: most real edges are a few points.
+5. Write `data/picks.json` in exactly the format below.
+6. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
+7. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
 
 Early-morning note: at midnight some props (especially late games and tennis) are not posted yet. Use what is posted. If fewer than 20 props truly qualify as locks, list only the ones that do; never loosen the rules to fill the list.
 
@@ -27,7 +28,7 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
 
 ## Format
 
-`odds` are American odds as strings ("+150", "-110"). `estimated_probability` and `hit_rate` are decimals between 0 and 1. `updated` is the Eastern time the picks were made. Every `sources` list holds the pages you actually used, each with an https URL.
+Every leg, lock and edge has a `date` (the game's Eastern date, which must be today) and a clock-time `start_time`. `odds` are American odds as strings ("+150", "-110"). `estimated_probability` and `hit_rate` are decimals between 0 and 1. `updated` is the Eastern time the picks were made. Every `sources` list holds the pages you actually used, each with an https URL.
 
 ```json
 {
@@ -35,7 +36,7 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
   "updated": "12:15 AM",
   "drop": {
     "play": {
-      "legs": [{"selection": "Nuggets -2.5", "sport": "NBA", "game": "Nuggets at Trail Blazers", "start_time": "10:00 PM ET", "market": "Spread", "odds": "-104", "estimated_probability": 0.55}],
+      "legs": [{"selection": "Nuggets -2.5", "sport": "NBA", "game": "Nuggets at Trail Blazers", "date": "2026-12-16", "start_time": "10:00 PM ET", "market": "Spread", "odds": "-104", "estimated_probability": 0.55}],
       "book": "DraftKings",
       "reasoning": "Two or three plain sentences on why."
     },
@@ -44,12 +45,12 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
     "sources": [{"title": "Page title", "url": "https://..."}]
   },
   "locks": {
-    "locks": [{"player": "", "team": "", "sport": "NBA", "prop": "Over 3.5 rebounds", "game": "Away at Home", "start_time": "8:00 PM ET", "odds": "-350", "book": "FanDuel", "hit": "19/20", "hit_rate": 0.95, "games": 20}],
+    "locks": [{"player": "", "team": "", "sport": "NBA", "prop": "Over 3.5 rebounds", "game": "Away at Home", "date": "2026-12-16", "start_time": "8:00 PM ET", "odds": "-350", "book": "FanDuel", "hit": "19/20", "hit_rate": 0.95, "games": 20}],
     "sources": [{"title": "", "url": "https://..."}],
     "note": "One short line, e.g. props not posted yet for late games."
   },
   "edges": {
-    "edges": [{"selection": "", "sport": "", "game": "", "start_time": "", "market": "Moneyline", "odds": "-115", "book": "", "estimated_probability": 0.58, "reason": "One short sentence."}],
+    "edges": [{"selection": "", "sport": "", "game": "", "date": "2026-12-16", "start_time": "7:00 PM ET", "market": "Moneyline", "odds": "-115", "book": "", "estimated_probability": 0.58, "reason": "One short sentence."}],
     "sources": [{"title": "", "url": "https://..."}],
     "note": ""
   },

@@ -616,7 +616,7 @@ $('f').addEventListener('submit',async e=>{
   const propTxt=(type==='Any'||type==='Player prop')?`
 Player props: look through the player props for every game in ${sportTxt}, not just one game or one sport. Search prop odds pages for each sport, check each candidate player's recent games, minutes or snaps, role, matchup and injury status, and compare the line to how they have actually been producing.`:'';
   const legTxt=opt()?`You choose how many legs (1 to 10) and which legs give the best overall value for ${sportTxt} today. Use the target odds ${fmtO(o)} only as a loose guide; a different total is fine if it is clearly better value. Use legs from different games where possible, and never combine legs whose outcomes are tied together in a way books forbid.`:n===1?`Find one single bet whose odds are near ${fmtO(o)} (roughly ${fmtO(lo)} to ${fmtO(hi)}).`:`Build a ${n}-leg parlay. Its combined odds (multiply each leg's decimal odds, then convert to American) must land near ${fmtO(o)} (roughly ${fmtO(lo)} to ${fmtO(hi)}). Use legs from different games where possible, and never combine legs whose outcomes are tied together in a way books forbid.`;
-  const prompt=`Today is ${today()} (US Eastern time). Search the web for today's games that have not started yet in ${sportTxt}, their current sportsbook lines, and injury news.
+  const prompt=`Today is ${today()} (US Eastern time). Search the web for today's games that have not started yet (check each game's date on a schedule page; search results often show yesterday's games) in ${sportTxt}, their current sportsbook lines, and injury news.
 Consider ${typeTxt}. Note that +100 and -100 are the same price.${propTxt}
 Use several betting research sites, not just one: search BettingPros (bettingpros.com) for prop odds, projections and player hit rates, and also Action Network, Covers, OddsShark, Rotowire, ESPN odds and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Compare the same line across books and use the best available price for each leg, naming that book. Where sites disagree on a line or injury status, go with the most recent and say so in note. Include the pages you used in sources.
 ${legTxt}
@@ -700,6 +700,16 @@ function errMsg(err,what){
   return `Something went wrong ${what} (${c||err?.message||'unknown error'}). Try again.`;
 }
 
+/* Hide picks that aren't for today or whose game already started (Eastern time) */
+function etNowMin(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return +p.hour*60+ +p.minute}
+function startMin(t){const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([AP])\.?M/i);if(!m)return null;let h=+m[1]%12;if(/p/i.test(m[3]))h+=12;return h*60+(+m[2]||0)}
+function fresh(x){
+  if(x.date&&String(x.date).slice(0,10)!==etKey())return false;
+  const sm=startMin(x.start_time);
+  if(sm!=null&&sm>=300&&sm<etNowMin())return false;
+  return true;
+}
+
 /* Tabs */
 const views={drop:['dropView','tabDrop'],handsfree:['handsView','tabHands'],finder:['finderView','tabFinder'],locks:['locksView','tabLocks'],edges:['edgesView','tabEdges'],plan:['planView','tabPlan']};
 function show(t){
@@ -727,7 +737,9 @@ function hitRate(x){
 }
 function renderLocks(r,when){
   const seen=new Set();
+  let lHid=0;
   const list=(r&&r.locks||[]).map(x=>({...x,hit_rate:hitRate(x)})).filter(x=>{
+      if(!fresh(x)){lHid++;return false}
       const o=parseOdds(x.odds);if(o==null||o>-200||o<-600||!(x.hit_rate>=0.895))return false;
       const k=((x.player||'')+'|'+(x.prop||'')).toLowerCase().replace(/\s+/g,' ');if(seen.has(k))return false;seen.add(k);return true})
     .sort((a,b)=>b.hit_rate-a.hit_rate||parseOdds(b.odds)-parseOdds(a.odds)).slice(0,20);
@@ -747,7 +759,7 @@ function renderLocks(r,when){
     $('lList').appendChild(row);
   });
   renderSrc(r&&r.sources,'lSrc');
-  $('lMsg').textContent=list.length?`${list.length} lock${list.length===1?'':'s'} for today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'';
+  $('lMsg').textContent=(list.length?`${list.length} lock${list.length===1?'':'s'} for today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'')+(lHid>0?` Hid ${lHid} that already started or weren\u2019t for today.`:'');
 }
 let PICKS=null;
 function loadCached(){
@@ -765,9 +777,9 @@ A prop qualifies only if BOTH are true:
 1. Its current odds at a major US sportsbook are between -200 and -600 (inclusive).
 2. That exact line (same stat, same number, same over/under side) hit in at least 90% of the player's last 10 games or last 20 games.
 Take your time: search many sites, such as BettingPros prop hit rates and props pages, Props.cash, Outlier, Linemate, Rotowire, Action Network, StatMuse and game logs, plus DraftKings, FanDuel, BetMGM and Caesars prop pages. Go through every game on today's slate, and look at many stats per game (points, rebounds, assists, threes, shots, saves, yards, receptions, aces, games won and so on); lower alt-style lines on stars often qualify.
-Leave out players who are out, doubtful or questionable. Use the best price that is still within -200 to -600.
+Only include games scheduled for today's Eastern date that have not started yet: check each game's date, because search results often show yesterday's games. Leave out players who are out, doubtful or questionable. Use the best price that is still within -200 to -600.
 Return as many qualifying props as you can find, at least 10 if they exist and up to 20. Keep every text field short. Return only JSON:
-{"locks":[{"player":"","team":"","prop":"Over 3.5 rebounds","game":"Away at Home","start_time":"8:00 PM ET","odds":"-350","book":"","hit":"19/20","hit_rate":0.95,"games":20}],
+{"locks":[{"player":"","team":"","prop":"Over 3.5 rebounds","game":"Away at Home","date":"YYYY-MM-DD (must be today)","start_time":"8:00 PM ET","odds":"-350","book":"","hit":"19/20","hit_rate":0.95,"games":20}],
 "sources":[{"title":"","url":"https://..."}],
 "note":"one short line"}
 hit_rate is a decimal between 0 and 1.`;
@@ -814,8 +826,9 @@ $('lGo').addEventListener('click',async()=>{
 /* Top edges */
 const eKey=()=>'jdedges-'+dayKey();
 function renderEdges(r,when){
-  const list=(r&&r.edges||[]).map(x=>{const o=parseOdds(x.odds),p=prob(x.estimated_probability);return o==null?null:{...x,o,p,e:p-imp(o)}})
-    .filter(Boolean).sort((a,b)=>b.e-a.e).slice(0,20);
+  let list=(r&&r.edges||[]).map(x=>{const o=parseOdds(x.odds),p=prob(x.estimated_probability);return o==null?null:{...x,o,p,e:p-imp(o)}})
+    .filter(Boolean);
+  const eAll=list.length;list=list.filter(fresh);const eHid=eAll-list.length;list=list.sort((a,b)=>b.e-a.e).slice(0,20);
   $('eList').innerHTML='';
   if(!list.length){const p=document.createElement('p');p.className='empty';p.textContent=(r&&r.note)||'No edges found. Try loading again later, once more lines are posted.';$('eList').appendChild(p)}
   list.forEach((x,i)=>{
@@ -831,7 +844,7 @@ function renderEdges(r,when){
     $('eList').appendChild(row);
   });
   renderSrc(r&&r.sources,'eSrc');
-  $('eMsg').textContent=list.length?`Top ${list.length} edges today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'';
+  $('eMsg').textContent=(list.length?`Top ${list.length} edges today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'')+(eHid>0?` Hid ${eHid} that already started or weren\u2019t for today.`:'');
 }
 try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop right after midnight Eastern. Check back soon.</p>'}
 $('eGo').addEventListener('click',async()=>{
@@ -840,8 +853,8 @@ $('eGo').addEventListener('click',async()=>{
 Consider every market: moneylines, spreads, totals and player props, at any odds.
 Take your time and be thorough: run many searches across many sites, such as BettingPros, Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, StatMuse and game logs, plus DraftKings, FanDuel, BetMGM and Caesars. Compare prices across books and use the best price for each leg.
 For each candidate, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement, and compare it with the probability its odds imply. Be realistic: most real edges are a few points.
-Return the 20 legs with the biggest edge (your probability minus implied probability), from different games where possible. Return only JSON:
-{"edges":[{"selection":"e.g. Jokic over 11.5 rebounds","sport":"NBA","game":"Away at Home","start_time":"e.g. 11:00 PM ET","market":"Moneyline|Spread|Total|Player prop","odds":"-115","book":"","estimated_probability":0.58,"reason":"one short sentence"}],
+Only include games or matches scheduled for today's Eastern date that have not started yet: check each game's date on a schedule page, because search results often show yesterday's games. Return the 20 legs with the biggest edge (your probability minus implied probability), from different games where possible. Return only JSON:
+{"edges":[{"selection":"e.g. Jokic over 11.5 rebounds","sport":"NBA","game":"Away at Home","date":"YYYY-MM-DD (the game's Eastern date, must be today)","start_time":"e.g. 7:00 PM ET","market":"Moneyline|Spread|Total|Player prop","odds":"-115","book":"","estimated_probability":0.58,"reason":"one short sentence"}],
 "sources":[{"title":"","url":"https://..."}],
 "note":"one short line, e.g. some lines not posted yet"}`;
   $('eGo').disabled=true;const L=loader($('eMsg'),["Scanning every sport\u2026", "Pulling lines from the books\u2026", "Checking injuries and form\u2026", "Estimating true chances\u2026", "Ranking the biggest edges\u2026"],150);

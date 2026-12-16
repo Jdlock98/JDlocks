@@ -53,6 +53,11 @@ def prob(v, where):
     return p
 
 
+def check_date(x, where):
+    if str(x.get("date", ""))[:10] != today:
+        bad(f"{where}: date must be today's Eastern date {today}, got '{x.get('date')}' (check the schedule; search results often show yesterday's games)")
+
+
 def check_legs(legs, where, n=None):
     if not isinstance(legs, list) or not legs:
         bad(f"{where}: legs must be a non-empty list")
@@ -62,6 +67,7 @@ def check_legs(legs, where, n=None):
     d = 1.0
     for i, leg in enumerate(legs):
         w = f"{where} leg {i + 1}"
+        check_date(leg, w)
         for k in ("selection", "sport", "game", "market"):
             if not str(leg.get(k, "")).strip():
                 bad(f"{w}: missing {k}")
@@ -125,6 +131,7 @@ if len(locks) > 20:
 seen = set()
 for i, x in enumerate(locks):
     w = f"lock {i + 1} ({x.get('player', '?')})"
+    check_date(x, w)
     for k in ("player", "sport", "prop", "game", "book", "hit"):
         if not str(x.get(k, "")).strip():
             bad(f"{w}: missing {k}")
@@ -153,6 +160,7 @@ if not ONLY_LOCKS and not 10 <= len(edges) <= 20:
     bad(f"edges: need 10 to 20, has {len(edges)}")
 for i, x in enumerate(edges):
     w = f"edge {i + 1} ({x.get('selection', '?')})"
+    check_date(x, w)
     for k in ("selection", "sport", "game", "market", "book", "reason"):
         if not str(x.get(k, "")).strip():
             bad(f"{w}: missing {k}")

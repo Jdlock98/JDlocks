@@ -11,7 +11,9 @@ import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-path = sys.argv[1] if len(sys.argv) > 1 else "data/picks.json"
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+ONLY_LOCKS = "--only-locks" in sys.argv  # morning locks refresh checks just the locks section
+path = args[0] if args else "data/picks.json"
 problems = []
 
 
@@ -95,7 +97,9 @@ if not str(data.get("updated", "")).strip():
 
 # The Daily Drop
 drop = data.get("drop") or {}
-for slot, lo, hi, n in (("play", -120, 120, 1), ("homerun", 500, 1000, None), ("lay", None, None, 3)):
+if ONLY_LOCKS:
+    drop = None
+for slot, lo, hi, n in (() if drop is None else (("play", -120, 120, 1), ("homerun", 500, 1000, None), ("lay", None, None, 3))):
     pick = drop.get(slot)
     if not isinstance(pick, dict):
         bad(f"drop.{slot} is missing")
@@ -105,10 +109,11 @@ for slot, lo, hi, n in (("play", -120, 120, 1), ("homerun", 500, 1000, None), ("
         bad(f"drop.{slot}: combined odds {total:+d} must be between {lo:+d} and {hi:+d}")
     if not str(pick.get("reasoning", "")).strip():
         bad(f"drop.{slot}: missing reasoning")
-lay = (drop.get("lay") or {}).get("legs") or []
+lay = [] if drop is None else ((drop.get("lay") or {}).get("legs") or [])
 if lay and len({str(l.get("sport", "")).lower() for l in lay}) < 2:
     bad("drop.lay: legs must come from at least two different sports")
-check_sources(drop.get("sources"), "drop")
+if drop is not None:
+    check_sources(drop.get("sources"), "drop")
 
 # Locks
 locks = (data.get("locks") or {}).get("locks")
@@ -140,11 +145,11 @@ if locks:
     check_sources((data.get("locks") or {}).get("sources"), "locks")
 
 # Top edges
-edges = (data.get("edges") or {}).get("edges")
+edges = [] if ONLY_LOCKS else (data.get("edges") or {}).get("edges")
 if not isinstance(edges, list):
     bad("edges.edges must be a list")
     edges = []
-if not 10 <= len(edges) <= 20:
+if not ONLY_LOCKS and not 10 <= len(edges) <= 20:
     bad(f"edges: need 10 to 20, has {len(edges)}")
 for i, x in enumerate(edges):
     w = f"edge {i + 1} ({x.get('selection', '?')})"
@@ -162,11 +167,13 @@ if edges:
 
 # Hands-free
 hf = data.get("handsfree")
-if not isinstance(hf, dict):
+if ONLY_LOCKS:
+    hf = {"singles": None}
+elif not isinstance(hf, dict):
     bad("handsfree section is missing")
     hf = {}
 singles = {str(x.get("target", "")).replace("\u2212", "-"): x for x in hf.get("singles") or []}
-for t in ("-110", "+100", "+150", "+200", "+300"):
+for t in (() if ONLY_LOCKS else ("-110", "+100", "+150", "+200", "+300")):
     x = singles.get(t)
     if not x:
         bad(f"handsfree.singles: missing target {t}")
@@ -177,14 +184,14 @@ for t in ("-110", "+100", "+150", "+200", "+300"):
     if not str((x.get("pick") or {}).get("reasoning", "")).strip():
         bad(f"handsfree single {t}: missing reasoning")
 parl = {str(x.get("legs_count")): x for x in hf.get("parlays") or []}
-for n in ("2", "3", "4"):
+for n in (() if ONLY_LOCKS else ("2", "3", "4")):
     x = parl.get(n)
     if not x:
         bad(f"handsfree.parlays: missing {n}-leg parlay")
         continue
     check_legs((x.get("pick") or {}).get("legs"), f"handsfree {n}-leg parlay", int(n))
 plans = {(str(x.get("amount")), str(x.get("mix", "")).lower()): x for x in hf.get("plans") or []}
-for amt in ("25", "50", "100"):
+for amt in (() if ONLY_LOCKS else ("25", "50", "100")):
     for mix in ("safe", "balanced", "aggressive"):
         w = f"handsfree plan ${amt} {mix}"
         x = plans.get((amt, mix))
@@ -208,7 +215,7 @@ for amt in ("25", "50", "100"):
             check_legs(b.get("legs"), f"{w} bet {k + 1}")
             if b.get("risk") not in ("Low", "Medium", "High"):
                 bad(f"{w} bet {k + 1}: risk must be Low, Medium or High")
-if hf:
+if hf and not ONLY_LOCKS:
     check_sources(hf.get("sources"), "handsfree")
 
 if problems:

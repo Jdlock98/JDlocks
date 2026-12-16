@@ -63,3 +63,12 @@ Early-morning note: at midnight some props (especially late games and tennis) ar
 ```
 
 The `sport` value for locks must match one of the site's sport menu names exactly (for example "NBA", "NFL", "NHL", "MLB", "College basketball", "College football", "Soccer", "Tennis", "Golf", "UFC") so the Locks sport filter works.
+
+## Morning locks refresh
+
+A second scheduled run each morning refreshes only the Locks, because most player props are not posted at midnight.
+
+1. Research today's locks exactly as described above (same rules: -200 to -600, at least 90% of the last 10 or 20 games, no injured players, up to 20, sorted by hit rate).
+2. In `data/picks.json`, replace only the `locks` section and set `updated` to the current Eastern time. Leave `day`, `drop`, `edges` and `handsfree` exactly as they are.
+3. Run `python3 scripts/check_picks.py --only-locks`, fix any problems, and push with the message `Morning locks for YYYY-MM-DD`.
+4. If `day` in the file is not today's Eastern date (the midnight run has not happened or failed), do not change anything; report it instead.

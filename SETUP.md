@@ -43,7 +43,7 @@ Check: your repository should show `index.html` at the top level, with `data/pic
 3. Set **Branch** to **main** and the folder to **/ (root)**, then click **Save**.
 4. Wait a minute or two and refresh. GitHub shows "Your site is live at `https://YOUR-USERNAME.github.io/jdlock/`".
 
-Open that link. You'll see JDLock with "drops right after midnight Eastern" messages on the daily tabs. That's expected until the first nightly run.
+Open that link. You'll see JDLock with "drops at 10 AM Eastern" messages on the daily tabs. That's expected until the first daily run.
 
 ## Step 5: Connect the daily job (5 minutes, back in Claude)
 

@@ -704,7 +704,7 @@ function errMsg(err,what){
 function etNowMin(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return +p.hour*60+ +p.minute}
 function startMin(t){const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([AP])\.?M/i);if(!m)return null;let h=+m[1]%12;if(/p/i.test(m[3]))h+=12;return h*60+(+m[2]||0)}
 function fresh(x){
-  if(x.date&&String(x.date).slice(0,10)!==dropKey())return false;
+  if(x.date&&String(x.date).slice(0,10)<dropKey())return false;
   const sm=startMin(x.start_time);
   if(sm!=null&&sm>=300&&sm<etNowMin())return false;
   return true;
@@ -767,7 +767,7 @@ function loadCached(){
   if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop at 10 AM Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
   const sp=$('lSport').value.toLowerCase();
   renderLocks(sp==='any'?r:{...r,locks:r.locks.filter(x=>String(x.sport||'').toLowerCase()===sp)},PICKS.updated);
-  if(PICKS.day!==dropKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
+  if(PICKS.day<dropKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
 }
 $('lSport').addEventListener('input',loadCached);
 const LOCK_GROUPS=[['NBA'],['NFL','College football'],['NHL','College basketball'],['Soccer','Tennis','MLB','UFC','Golf','Cricket','Darts','Esports','any other sport with games today']];
@@ -1004,8 +1004,8 @@ async function loadDrop(){
   try{const res=await fetch('data/picks.json?v='+Date.now(),{cache:'no-store'});if(res.ok)PICKS=await res.json()}catch(e){}
   loadCached();
   renderHands();
-  if(PICKS&&PICKS.edges&&(PICKS.edges.edges||[]).length){renderEdges(PICKS.edges,PICKS.updated);if(PICKS.day!==key)$('eMsg').textContent='These are the edges from '+PICKS.day+'. Today’s list is on its way.'}
-  if(PICKS&&PICKS.drop&&PICKS.day){renderDrop({card:PICKS.drop,when:PICKS.updated},true);if(PICKS.day!==key)$('dMsg').textContent='These are the picks from '+PICKS.day+'. Today’s drop is on its way.';return}
+  if(PICKS&&PICKS.edges&&(PICKS.edges.edges||[]).length){renderEdges(PICKS.edges,PICKS.updated);if(PICKS.day<key)$('eMsg').textContent='These are the edges from '+PICKS.day+'. Today’s list is on its way.'}
+  if(PICKS&&PICKS.drop&&PICKS.day){renderDrop({card:PICKS.drop,when:PICKS.updated},true);if(PICKS.day<key)$('dMsg').textContent='These are the picks from '+PICKS.day+'. Today’s drop is on its way.';return}
   let local=null;try{local=JSON.parse(localStorage.getItem('jddrop-'+key)||'null')}catch(e){}
   try{db=db||await window.claude?.use?.('db')}catch(e){}
   if(db){
@@ -1072,7 +1072,7 @@ function renderHands(){
   dropCard($('hfLegsOut'),p&&p.pick,-100000,100000,+hfSel.legs);
   const pl=hfFind(h.plans,x=>String(x.amount)===hfSel.amt&&String(x.mix).toLowerCase()===hfSel.mix.toLowerCase());
   renderPlan(pl?{bets:pl.bets,sources:h.sources,note:pl.note}:{note:'No plan for that choice today.'},+hfSel.amt,h.updated||PICKS.updated,{out:'hfPOut',src:'hfPSrc',msg:'hfPMsg'});
-  $('hfMsg').textContent=PICKS.day!==dropKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(h.updated||PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
+  $('hfMsg').textContent=PICKS.day<dropKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(h.updated||PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
 }
 }
 </script>

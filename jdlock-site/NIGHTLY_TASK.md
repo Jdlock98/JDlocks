@@ -1,0 +1,55 @@
+# JDLock nightly update
+
+These are the instructions for the scheduled task that refreshes JDLock every night right after midnight Eastern. It rewrites one file, `data/picks.json`, checks it, and pushes it. GitHub Pages then puts it live within a minute or two.
+
+## Steps
+
+1. Work out today's date in US Eastern time (`TZ=America/New_York date +%F`). Every pick is for games or matches on that date that have not started yet.
+2. Research with web search. Take your time and use many sources, not one: BettingPros (prop odds, projections and hit rates), Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, Linemate, StatMuse, ESPN and league game logs, and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Cover every sport in season: NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and anything else with events today. Check injury reports. Use the best available price for each leg and name the book.
+3. For every leg, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement. Be realistic: most real edges are a few points.
+4. Write `data/picks.json` in exactly the format below.
+5. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
+6. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
+
+Early-morning note: at midnight some props (especially late games and tennis) are not posted yet. Use what is posted. If fewer than 20 props truly qualify as locks, list only the ones that do; never loosen the rules to fill the list.
+
+## What goes in each section
+
+- **drop.play** (Play of the Day): one single bet priced from -120 to +120 that you like most today.
+- **drop.homerun** (Home Run): a bet whose odds land from +500 to +1000. It can be one long shot or a small parlay. Pick the one with the best real chance at those odds.
+- **drop.lay** (Lay of the Day): your favorite 3-leg parlay, with legs from at least two different sports and different games.
+- **locks**: up to 20 player props priced from -200 to -600 whose exact line (same stat, number and side) hit in at least 90% of the player's last 10 or last 20 games, checked against game logs. Leave out anyone out, doubtful or questionable. Sort by hit rate, highest first.
+- **edges**: the 10 to 20 single legs across all sports, any odds and any market, where your estimated probability beats the probability implied by the odds by the most. Sort from biggest edge to smallest, using different games where possible.
+
+## Format
+
+`odds` are American odds as strings ("+150", "-110"). `estimated_probability` and `hit_rate` are decimals between 0 and 1. `updated` is the Eastern time the picks were made. Every `sources` list holds the pages you actually used, each with an https URL.
+
+```json
+{
+  "day": "2026-12-16",
+  "updated": "12:15 AM",
+  "drop": {
+    "play": {
+      "legs": [{"selection": "Nuggets -2.5", "sport": "NBA", "game": "Nuggets at Trail Blazers", "start_time": "10:00 PM ET", "market": "Spread", "odds": "-104", "estimated_probability": 0.55}],
+      "book": "DraftKings",
+      "reasoning": "Two or three plain sentences on why."
+    },
+    "homerun": {"legs": [...], "book": "", "reasoning": ""},
+    "lay": {"legs": [3 legs], "book": "", "reasoning": ""},
+    "sources": [{"title": "Page title", "url": "https://..."}]
+  },
+  "locks": {
+    "locks": [{"player": "", "team": "", "sport": "NBA", "prop": "Over 3.5 rebounds", "game": "Away at Home", "start_time": "8:00 PM ET", "odds": "-350", "book": "FanDuel", "hit": "19/20", "hit_rate": 0.95, "games": 20}],
+    "sources": [{"title": "", "url": "https://..."}],
+    "note": "One short line, e.g. props not posted yet for late games."
+  },
+  "edges": {
+    "edges": [{"selection": "", "sport": "", "game": "", "start_time": "", "market": "Moneyline", "odds": "-115", "book": "", "estimated_probability": 0.58, "reason": "One short sentence."}],
+    "sources": [{"title": "", "url": "https://..."}],
+    "note": ""
+  }
+}
+```
+
+The `sport` value for locks must match one of the site's sport menu names exactly (for example "NBA", "NFL", "NHL", "MLB", "College basketball", "College football", "Soccer", "Tennis", "Golf", "UFC") so the Locks sport filter works.

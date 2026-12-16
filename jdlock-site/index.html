@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JDLock</title>
+<meta name="description" content="JDLock: daily sports betting picks, locks and top edges across every sport.">
+<meta name="claude:search" content="JDLock is a sports betting tool where you enter the odds you want to bet at, choose one to ten legs with a slider, switch on Optimal legs to let the analytics choose the parlay, browse a daily Top edges ranking of the best-value legs across all sports, a shared Daily Drop card with a play of the day, a long-shot home run and a three-leg lay of the day, a Bankroll plan that splits a dollar amount across several bets, a daily Locks tab of heavily favored player props that hit 90% of recent games, pick a sport and bet type including player props, and the analytics engine searches today's games across betting research sites and sportsbooks to suggest the best-value single bet or parlay near those odds. It shows the pick on a white bet-slip ticket over a bright cobalt background, with implied probability, payout, estimated edge, alternatives and sources. Also known as a value bet finder, odds calculator or sportsbook pick helper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#1d3bd1,#0c1a66);--slip:light-dark(#ffffff,#141a33);--ink:light-dark(#0e1230,#eef0ff);--mute:light-dark(#555b7a,#a7acc9);--line:light-dark(#e3e5f0,#2a3157);--acc:#ffcf33;--good:light-dark(#0a8a4a,#3ddc8a);--bad:light-dark(#c8321e,#ff7a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* Fun skin: looks only */
+body{background:var(--bg) repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 18px,transparent 18px 44px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .art{max-width:260px;justify-self:center;order:-1;margin-bottom:-10px}}
+.art{width:100%;height:auto;overflow:visible}
+header h1{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:clamp(44px,8vw,76px);color:#ffcf33;text-shadow:4px 4px 0 #0a1a7a;letter-spacing:.01em}
+.fl{animation:bob 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.f2{animation-delay:-1s}.f3{animation-delay:-2s}.f4{animation-delay:-.5s}.f5{animation-delay:-3s}
+@keyframes bob{50%{translate:0 -8px}}
+.tw{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.t2{animation-delay:-.8s}.t3{animation-delay:-1.6s}
+@keyframes tw{50%{scale:.5;opacity:.5}}
+.tabs button{border:0;background:rgba(255,255,255,.14);box-shadow:3px 3px 0 #0a1a7a;transition:transform .12s}
+.tabs button:hover{transform:translate(-1px,-2px)}
+.tabs button[aria-selected=true]{background:var(--acc);box-shadow:3px 3px 0 #0a1a7a}
+.card{position:relative;border-radius:20px;box-shadow:6px 6px 0 #0a1a7a,0 18px 40px rgba(0,0,30,.25)}
+
+.go{box-shadow:4px 4px 0 #0a1a7a;transition:transform .1s,box-shadow .1s;font-family:"Barlow Condensed",sans-serif;font-size:22px;letter-spacing:.02em}
+.go:hover:not(:disabled){transform:translate(-1px,-2px);box-shadow:5px 6px 0 #0a1a7a}
+.go:active:not(:disabled){transform:translate(3px,3px);box-shadow:1px 1px 0 #0a1a7a}
+.tag{transform:rotate(-3deg);box-shadow:2px 2px 0 rgba(0,0,0,.25);font-weight:700}
+.risk{transform:rotate(2deg);box-shadow:2px 2px 0 rgba(0,0,0,.2)}
+.chips button{transition:background .1s}
+.chips button:hover{background:var(--acc);color:#1a1400;border-color:var(--acc)}
+.tick h3,#locksView h2,#edgesView h2,#planView h2,#fh{font-family:Bungee,Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+.tick h3{font-size:clamp(26px,4vw,38px)}
+#locksView h2,#edgesView h2,#planView h2{font-size:clamp(26px,4vw,38px)}
+#fh{font-size:24px!important}
+.bar em,.lk .hb i,.pb .al i{background:repeating-linear-gradient(135deg,var(--acc) 0 8px,#ffb800 8px 16px)}
+.bar,.lk .hb,.pb .al{border-radius:99px}
+.lk,.pb,.alt{transition:background .15s;border-radius:10px}
+.lk:hover,.pb:hover,.alt:hover{background:light-dark(#f6f7ff,#1b2245)}
+.lk .hr{color:var(--good);font-size:34px}
+.sum b,.nums b,.calc b{font-size:34px}
+.empty{text-align:center;font-size:17px}
+.empty::before{content:"";display:block;width:56px;height:56px;margin:0 auto 10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffa05a,#d9531e);box-shadow:inset -6px -6px 0 rgba(0,0,0,.15)}
+footer{color:#dfe4ff}
+/* Polish */
+html{background:var(--bg)}
+body{min-height:100vh;background-attachment:fixed}
+input[type=range]{-webkit-appearance:none;appearance:none;height:44px;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--line) 0 calc(11.11% - 2px),transparent 0 11.11%)}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-9px;border-radius:50%;background:var(--acc);border:3px solid #fff;box-shadow:2px 2px 0 #0a1a7a}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--acc);border:3px solid #fff;box-shadow:2px 2px 0 #0a1a7a}
+input:not([type=range]):not([type=checkbox]),select{transition:border-color .15s,box-shadow .15s}
+input:not([type=range]):not([type=checkbox]):focus,select:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(255,207,51,.35);outline:none}
+.bar{height:14px;overflow:visible}
+.bar em{border-radius:99px}
+.bar i{background:none!important;opacity:1;border-right:3px solid var(--ink);top:-4px;bottom:-4px}
+@media(max-width:600px){
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 6px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none;height:40px;padding:0 16px}
+}
+.dc{min-height:300px;transition:transform .15s}
+.dc:hover{transform:translateY(-3px) rotate(-.3deg)}
+.dc.pod .od{color:#e0a800}.dc.hr .od{color:#ff3d8b}.dc.lay .od{color:#14a77a}
+.dc .ph{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.dc .ph::before{content:"+???";font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:56px;line-height:1;color:var(--line)}
+.lk .od,.pb .od,.alt b{font-variant-numeric:tabular-nums}
+footer .wrap{border-top:2px dashed rgba(255,255,255,.25);padding-top:18px}
+/* Loader */
+.ld{display:block;margin:6px 0 4px;color:var(--ink)}
+.ld .lt{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:8px}
+.ld .lt b{font-family:"Barlow Condensed",sans-serif;font-size:22px;line-height:1}
+.ld .lt span{color:var(--mute)}
+.ld .tr{position:relative;height:18px;border-radius:99px;background:var(--line);box-shadow:inset 0 2px 3px rgba(0,0,0,.12)}
+.ld .fi{position:absolute;inset:0 auto 0 0;width:2%;border-radius:99px;background:repeating-linear-gradient(135deg,#ffcf33 0 12px,#ffb800 12px 24px);background-size:34px 34px;animation:stripes .8s linear infinite;box-shadow:0 0 12px rgba(255,207,51,.7);transition:width .6s ease-out}
+.ld .bl{position:absolute;top:50%;right:-15px;width:30px;height:30px;margin-top:-15px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffa05a,#d9531e);box-shadow:inset -4px -4px 0 rgba(0,0,0,.15),2px 2px 0 #0a1a7a;animation:spinb 1s linear infinite}
+.ld .bl::before,.ld .bl::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid transparent;border-left-color:#5a1d05;border-right-color:#5a1d05;transform:scaleX(.45)}
+.ld .bl::after{transform:rotate(90deg) scaleX(.45)}
+.ld .sub{font-size:13px;color:var(--mute);margin-top:8px}
+.ld.ok .fi{animation:none;background:var(--good);box-shadow:0 0 14px var(--good)}
+@keyframes stripes{to{background-position:34px 0}}
+@keyframes spinb{to{rotate:360deg}}
+#dMsg .ld,#dMsg .ld .lt{color:#fff}#dMsg .ld .lt span,#dMsg .ld .sub{color:#dfe4ff}#dMsg{flex:1;min-width:260px}
+/* Tab pages: hero folds into a slim bar */
+body.compact header.band{padding-top:16px;padding-bottom:8px!important}
+body.compact .htxt>p,body.compact .art{display:none}
+body.compact .hero{grid-template-columns:minmax(0,1fr)}
+body.compact .htxt{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+body.compact header h1{font-size:clamp(28px,5vw,38px);text-shadow:3px 3px 0 #0a1a7a;cursor:pointer}
+body.compact .tabs{margin-top:0}
+body.compact main.band{padding-top:20px!important}
+body.compact main>[role=tabpanel]{animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;translate:0 12px}}
+</style>
+</head>
+<body>
+
+<style>
+header{color:#fff}
+header h1{font-size:clamp(36px,6vw,52px);font-weight:800}
+header p{margin:8px 0 0;max-width:62ch;color:#dfe4ff}
+.tabs{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.tabs button{height:44px;padding:0 20px;border-radius:22px;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#1a1400}
+</style>
+<header class="band" style="padding-bottom:12px">
+  <div class="wrap hero">
+    <div class="htxt">
+    <h1 id="logo" title="Back to home">JDLock</h1>
+    <p>Enter the odds you want to bet at. Our analytics search today's games and lines across BettingPros, Action Network, Covers and the big sportsbooks, and suggests the bet near those odds with the best value.</p>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" id="tabDrop" aria-selected="false" aria-controls="dropView">The Daily Drop</button>
+      <button role="tab" id="tabFinder" aria-selected="true" aria-controls="finderView">Bet finder</button>
+      <button role="tab" id="tabLocks" aria-selected="false" aria-controls="locksView">Locks</button>
+      <button role="tab" id="tabEdges" aria-selected="false" aria-controls="edgesView">Top edges</button>
+      <button role="tab" id="tabPlan" aria-selected="false" aria-controls="planView">Bankroll plan</button>
+    </nav>
+    </div>
+    <svg class="art" viewBox="0 0 320 240" role="img" aria-label="A gold padlock surrounded by a basketball, football, hockey puck and baseball">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#f2a900"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f6ff"/><stop offset="1" stop-color="#9aa6d6"/></linearGradient>
+        <radialGradient id="bball" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffa05a"/><stop offset="1" stop-color="#d9531e"/></radialGradient>
+      </defs>
+      <ellipse cx="160" cy="222" rx="86" ry="10" fill="#0a1a7a" opacity=".45"/>
+      <g class="fl f1">
+        <path d="M118 112 V78 a42 42 0 0 1 84 0 V112" fill="none" stroke="url(#steel)" stroke-width="18" stroke-linecap="round"/>
+        <path d="M118 112 V78 a42 42 0 0 1 84 0" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" transform="translate(-5 0)"/>
+        <rect x="92" y="104" width="136" height="108" rx="22" fill="url(#gold)"/>
+        <rect x="92" y="104" width="136" height="108" rx="22" fill="none" stroke="#b77d00" stroke-width="3"/>
+        <path d="M100 118 h120" stroke="#fff6c9" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        <circle cx="160" cy="150" r="14" fill="#1a1400"/>
+        <path d="M153 158 h14 l5 30 h-24 z" fill="#1a1400"/>
+        <text x="160" y="204" text-anchor="middle" font-family="Bungee, Impact, sans-serif" font-size="14" fill="#7a5300">JD</text>
+      </g>
+      <g class="fl f2" transform="translate(48 70)">
+        <circle r="30" fill="url(#bball)"/>
+        <path d="M-30 0 H30 M0 -30 V30 M-21 -21 Q0 0 -21 21 M21 -21 Q0 0 21 21" stroke="#5a1d05" stroke-width="2.5" fill="none"/>
+      </g>
+      <g class="fl f3" transform="translate(272 64) rotate(-30)">
+        <ellipse rx="34" ry="20" fill="#8a3b12"/>
+        <ellipse rx="34" ry="20" fill="none" stroke="#5c250a" stroke-width="2"/>
+        <path d="M-14 0 H14 M-9 -4 V4 M-3 -4 V4 M3 -4 V4 M9 -4 V4" stroke="#fff" stroke-width="2.5"/>
+        <path d="M-30 -6 Q-26 0 -30 6 M30 -6 Q26 0 30 6" stroke="#fff" stroke-width="2.5" fill="none"/>
+      </g>
+      <g class="fl f4" transform="translate(268 176)">
+        <ellipse rx="26" ry="9" cy="7" fill="#05092a"/>
+        <rect x="-26" y="-2" width="52" height="9" fill="#05092a"/>
+        <ellipse rx="26" ry="9" fill="#2a2f45"/>
+      </g>
+      <g class="fl f5" transform="translate(54 178)">
+        <circle r="22" fill="#fbfbf7"/>
+        <path d="M-15 -15 Q-6 0 -15 15 M15 -15 Q6 0 15 15" stroke="#e0372a" stroke-width="2.5" fill="none" stroke-dasharray="3 3"/>
+      </g>
+      <g fill="#ffcf33">
+        <path class="tw" d="M248 120 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+        <path class="tw t2" d="M92 30 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+        <path class="tw t3" d="M206 22 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--slip);border-radius:14px;padding:20px;box-shadow:0 18px 40px rgba(0,0,30,.25)}
+form label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin:14px 0 6px}
+form label:first-child{margin-top:0}
+input,select{width:100%;height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--slip);color:var(--ink)}
+.opt{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;font-weight:400;color:var(--ink)}
+.opt input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--acc)}
+.opt b{display:block}
+input[type=range]:disabled{opacity:.4;cursor:not-allowed}
+input[type=range]{height:44px;padding:0;border:0;background:transparent;accent-color:var(--acc);cursor:pointer}
+form output{color:var(--ink)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:-6px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{height:36px;padding:0 12px;border-radius:18px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.go{width:100%;height:54px;margin-top:18px;border:0;border-radius:12px;background:var(--acc);color:#1a1400;font-weight:700;font-size:18px;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px;padding-top:16px;border-top:1.5px dashed var(--line)}
+.calc div{font-size:13px;color:var(--mute)}
+.calc b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;color:var(--ink)}
+.msg{font-size:14px;color:var(--mute);margin:10px 0 0}
+</style>
+<main class="band" style="padding-top:12px">
+<div class="wrap grid" id="finderView" role="tabpanel" aria-labelledby="tabFinder">
+  <section class="card" aria-labelledby="fh">
+    <h2 id="fh" style="font-size:28px;margin-bottom:12px">Your bet</h2>
+    <form id="f">
+      <label for="odds">Target odds for the whole bet (American)</label>
+      <input id="odds" inputmode="text" value="+150" autocomplete="off">
+      <div class="chips" id="presets"></div>
+      <label for="legs">Legs: <output id="legsOut" for="legs">1 (single bet)</output></label>
+      <input id="legs" type="range" min="1" max="10" step="1" value="1">
+      <div class="ticks" aria-hidden="true"><span>1</span><span>5</span><span>10</span></div>
+      <label class="opt" for="optimal"><input type="checkbox" id="optimal"> <span><b>Optimal legs</b> Analytics picks how many legs and which ones give the best value for that sport today.</span></label>
+      <div class="row">
+        <div><label for="tol">Range ±</label>
+          <select id="tol"><option value="15">15</option><option value="30" selected>30</option><option value="60">60</option><option value="100">100</option></select></div>
+        <div><label for="stake">Stake ($)</label><input id="stake" inputmode="decimal" value="10"></div>
+      </div>
+      <div class="row">
+        <div><label for="sport">Sport</label>
+          <select id="sport"><option>Any</option><option selected>NBA</option><option>NFL</option><option>NHL</option><option>MLB</option><option>College basketball</option><option>College football</option><option>Soccer</option><option>UFC</option><option>Tennis</option><option>Golf</option><option>Boxing</option><option>WNBA</option><option>Cricket</option><option>Rugby</option><option>Darts</option><option>Table tennis</option><option>Volleyball</option><option>Esports</option><option>Formula 1</option><option>NASCAR</option><option>College hockey</option></select></div>
+        <div><label for="type">Bet type</label>
+          <select id="type"><option>Any</option><option>Moneyline</option><option>Spread</option><option>Total</option><option>Player prop</option></select></div>
+      </div>
+      <button class="go" id="go" type="submit">Find today's best bet</button>
+      <p class="msg" id="msg"></p>
+    </form>
+    <div class="calc">
+      <div>Implied chance<b id="cImp">40.0%</b></div>
+      <div>Payout<b id="cPay">$25.00</b></div>
+      <div>Profit<b id="cPro">$15.00</b></div>
+    </div>
+  </section>
+
+  <style>
+  .tick h3{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+  .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:12px;background:var(--acc);color:#1a1400;margin-bottom:10px}
+  .meta{color:var(--mute);margin:6px 0 16px}
+  .risk{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:10px;color:#fff;background:var(--good)}
+  .risk.Medium{background:#d98200}.risk.High{background:var(--bad)}
+  .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px 0;border-block:1.5px dashed var(--line)}
+  @media(max-width:520px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .nums div{font-size:13px;color:var(--mute)}
+  .nums b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;color:var(--ink)}
+  .bar{height:12px;border-radius:6px;background:var(--line);position:relative;margin:16px 0 4px;overflow:hidden}
+  .bar i{position:absolute;inset:0 auto 0 0;background:var(--mute);opacity:.5}
+  .bar em{position:absolute;inset:0 auto 0 0;background:var(--acc)}
+  .legend{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+  .why{margin:16px 0 0}
+  .risks{margin:8px 0 0;padding-left:20px;color:var(--mute)}
+  .alts{margin-top:20px}
+  .alts h4{margin:0 0 6px;font-size:15px}
+  .alt{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+  .alt span{color:var(--mute);font-size:13px;display:block}
+  .alt b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+  .legs{list-style:none;margin:0 0 16px;padding:0}
+  .legs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+  .legs li span{display:block;font-size:13px;color:var(--mute)}
+  .legs li b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+  .src{margin-top:16px;font-size:13px;color:var(--mute)}
+  .src a{color:inherit;overflow-wrap:anywhere}
+  .pos{color:var(--good)}.neg{color:var(--bad)}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes s{to{transform:rotate(360deg)}}
+  </style>
+  <section class="card tick" id="out" aria-live="polite">
+    <span class="tag" id="tag">Example pick</span> <span class="risk" id="risk" hidden></span>
+    <h3 id="pick">Nuggets −2.5</h3>
+    <p class="meta" id="game">Nuggets at Trail Blazers · Tue Dec 15, 11:00 PM ET · Spread · DraftKings</p>
+    <ul class="legs" id="legList"></ul>
+    <div class="nums">
+      <div>Odds<b id="nOdds">−104</b></div>
+      <div>Book's chance<b id="nImp">51.0%</b></div>
+      <div>Analytics estimate<b id="nEst">54%</b></div>
+      <div>Expected value<b id="nEv" class="pos">+$0.59</b></div>
+    </div>
+    <div class="bar" aria-hidden="true"><em id="bEst" style="width:54%"></em><i id="bImp" style="width:51%"></i></div>
+    <div class="legend"><span>Yellow: analytics estimate</span><span>Line: what the odds imply</span></div>
+    <p class="why" id="why">Example only, from lines seen earlier today. Press the button to search today's real slate at your odds.</p>
+    <ul class="risks" id="risks"></ul>
+    <div class="alts" id="alts"></div>
+    <div class="src" id="src"></div>
+  </section>
+</div>
+
+<style>
+#dropView .head{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:16px;color:#fff}
+#dropView h2{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:clamp(30px,5vw,46px);color:var(--acc);text-shadow:3px 3px 0 #0a1a7a}
+#dropView .head p{margin:4px 0 0;color:#dfe4ff}
+.clock{font-family:"Barlow Condensed",sans-serif;font-size:22px;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:12px;box-shadow:3px 3px 0 #0a1a7a}
+.drops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.drops{grid-template-columns:minmax(0,1fr)}}
+.dc{display:flex;flex-direction:column}
+.dc .kind{display:inline-block;align-self:flex-start;font-family:Bungee,Impact,sans-serif;font-size:15px;padding:5px 12px;border-radius:10px;transform:rotate(-2deg);box-shadow:2px 2px 0 rgba(0,0,0,.25);color:#1a1400;background:var(--acc);margin-bottom:12px}
+.dc.hr .kind{background:#ff5fa2;color:#fff}.dc.lay .kind{background:#33d1a0;color:#05261b}
+.dc .rng{font-size:13px;color:var(--mute);margin:-6px 0 10px}
+.dc h3{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:clamp(22px,2.6vw,28px);line-height:1.1}
+.dc .od{font-family:"Barlow Condensed",sans-serif;font-size:56px;font-weight:800;line-height:1;margin:12px 0 4px}
+.dc .sub{font-size:13px;color:var(--mute)}
+.dc ul{list-style:none;margin:10px 0 0;padding:0}
+.dc li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-weight:600}
+.dc li span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.dc li b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+.dc .why{margin-top:12px;font-size:15px}
+.dc .ph{color:var(--mute);margin:18px 0 0}
+.dropbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;color:#dfe4ff}
+.dropbar .go{width:auto;margin:0;padding:0 22px;height:52px}
+.dropbar .src{color:#dfe4ff;margin:0}
+</style>
+<section class="wrap" id="dropView" role="tabpanel" aria-labelledby="tabDrop" hidden>
+  <div class="head">
+    <div>
+      <h2>The Daily Drop</h2>
+      <p>Three picks from across every sport. One card for everyone, locked until midnight Eastern.</p>
+    </div>
+    <div class="clock" id="dClock">New drop in --</div>
+  </div>
+  <div class="drops">
+    <article class="card dc pod"><span class="kind">Play of the Day</span><p class="rng">One pick, −120 to +120</p><div id="dPlay"><p class="ph">Loading today's drop…</p></div></article>
+    <article class="card dc hr"><span class="kind">Home Run</span><p class="rng">Long shot, +500 to +1000</p><div id="dHr"><p class="ph">Loading today's drop…</p></div></article>
+    <article class="card dc lay"><span class="kind">Lay of the Day</span><p class="rng">3-leg parlay, mixed sports</p><div id="dLay"><p class="ph">Loading today's drop…</p></div></article>
+  </div>
+  <div class="dropbar">
+    <button class="go" id="dGo" type="button" hidden>Drop today's picks</button>
+    <span id="dMsg"></span>
+  </div>
+  <div class="src" id="dSrc" style="color:#dfe4ff"></div>
+</section>
+
+<style>
+#locksView .head,#edgesView .head,#planView .head{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:8px}
+#locksView h2,#edgesView h2,#planView h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+#locksView .ctl,#edgesView .ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+#locksView .ctl select{width:auto;min-width:160px}
+#locksView .go,#edgesView .go{width:auto;margin:0;padding:0 22px;height:48px}
+.lk{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.lk .who{font-weight:600}
+.lk .who span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.lk .od{font-family:"Barlow Condensed",sans-serif;font-size:24px;text-align:right}
+.lk .od span{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+.lk .hr.neg{color:var(--bad)}
+.lk .hr{font-family:"Barlow Condensed",sans-serif;font-size:30px;color:var(--good);text-align:right;min-width:70px}
+.lk .hr span{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+.lk .hb{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.lk .hb i{display:block;height:100%;background:var(--acc)}
+.lk .nt{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.empty{padding:28px 0;color:var(--mute)}
+</style>
+<section class="wrap card" id="locksView" role="tabpanel" aria-labelledby="tabLocks" hidden>
+  <div class="head">
+    <div>
+      <h2>Locks</h2>
+      <p class="meta" style="margin:4px 0 0">Player props priced −200 to −600 that hit in 90% or more of the player's last 10–20 games. New list each day.</p>
+    </div>
+    <div class="ctl">
+      <div><label for="lSport" style="display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:6px">Sport</label>
+        <select id="lSport"><option selected>Any</option><option>NBA</option><option>NFL</option><option>NHL</option><option>MLB</option><option>College basketball</option><option>College football</option><option>Soccer</option><option>UFC</option><option>Tennis</option><option>Golf</option><option>Boxing</option><option>WNBA</option><option>Cricket</option><option>Rugby</option><option>Darts</option><option>Table tennis</option><option>Volleyball</option><option>Esports</option><option>Formula 1</option><option>NASCAR</option><option>College hockey</option></select></div>
+      <button class="go" id="lGo" type="button" hidden>Load today's locks</button>
+    </div>
+  </div>
+  <p class="msg" id="lMsg"></p>
+  <div id="lList"><p class="empty">No locks loaded yet today. Press "Load today's locks" for this sport. It searches many prop sites and can take a few minutes.</p></div>
+  <div class="src" id="lSrc"></div>
+  <p class="msg">A 90% hit rate in recent games doesn't mean a 90% chance tonight. At −600 the odds already assume about 86%, so one miss can wipe out several wins.</p>
+</section>
+
+<section class="wrap card" id="edgesView" role="tabpanel" aria-labelledby="tabEdges" hidden>
+  <div class="head">
+    <div>
+      <h2>Top edges</h2>
+      <p class="meta" style="margin:4px 0 0">Today's single legs across all sports where the analytics estimate beats the odds by the most points. Any odds, any market. New list each day.</p>
+    </div>
+    <div class="ctl"><button class="go" id="eGo" type="button" hidden>Load today's top edges</button></div>
+  </div>
+  <p class="msg" id="eMsg"></p>
+  <div id="eList"></div>
+  <div class="src" id="eSrc"></div>
+  <p class="msg">+pts is the analytics estimate minus the chance the odds imply. These are estimates from public info and can be wrong.</p>
+</section>
+
+<style>
+#planView .pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;margin:12px 0 4px}
+.rmix{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0 4px;padding:14px;border:1.5px dashed var(--line);border-radius:12px}
+.rmix label{font-size:13px;font-weight:600;color:var(--mute);display:block;margin-bottom:4px}
+.rmix p{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute)}
+#planView .pf label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:6px}
+#planView .pf output{color:var(--ink)}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px 0;margin-top:12px;border-block:1.5px dashed var(--line)}
+.sum div{font-size:13px;color:var(--mute)}
+.sum b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;color:var(--ink)}
+.pb{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.pb .st{font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1;min-width:76px}
+.pb .st span{display:block;font:13px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.pb .bt{font-weight:600}
+.pb .bt ul{margin:4px 0 0;padding-left:18px;font-weight:400;font-size:14px}
+.pb .bt li span,.pb .bt>span{color:var(--mute);font-size:13px;font-weight:400}
+.pb .bt>span{display:block}
+.pb .od{font-family:"Barlow Condensed",sans-serif;font-size:24px;text-align:right}
+.pb .od span{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+.pb .al{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.pb .al i{display:block;height:100%;background:var(--acc)}
+.pb .nt{grid-column:1/-1;font-size:13px;color:var(--mute)}
+</style>
+<section class="wrap card" id="planView" role="tabpanel" aria-labelledby="tabPlan" hidden>
+  <div class="head">
+    <div>
+      <h2>Bankroll plan</h2>
+      <p class="meta" style="margin:4px 0 0">Enter what you want to spend today and how many bets. Analytics splits it across straight bets and parlays, putting more on the safer, better-value plays.</p>
+    </div>
+  </div>
+  <form class="pf" id="pf">
+    <div><label for="pAmt">Amount ($)</label><input id="pAmt" inputmode="decimal" value="100"></div>
+    <div><label for="pCount">Bets: <output id="pCountOut" for="pCount">5</output></label><input id="pCount" type="range" min="2" max="12" value="5"></div>
+    <div><label for="pMix">Risk mix</label>
+      <select id="pMix"><option value="opt" selected>Optimal (analytics decides)</option><option value="custom">Choose each bet</option></select></div>
+    <div><label for="pSport">Sport</label>
+      <select id="pSport"><option selected>Any</option><option>NBA</option><option>NFL</option><option>NHL</option><option>MLB</option><option>College basketball</option><option>College football</option><option>Soccer</option><option>UFC</option><option>Tennis</option><option>Golf</option><option>Boxing</option><option>WNBA</option><option>Cricket</option><option>Rugby</option><option>Darts</option><option>Table tennis</option><option>Volleyball</option><option>Esports</option><option>Formula 1</option><option>NASCAR</option><option>College hockey</option></select></div>
+    <button class="go" id="pGo" type="submit" style="margin:0;height:48px;padding:0 22px">Build my plan</button>
+  </form>
+  <div class="rmix" id="pRisks" hidden></div>
+  <p class="msg" id="pMsg"></p>
+  <div id="pOut"><p class="empty">No plan yet. Set your amount and number of bets, then press "Build my plan". It can take a few minutes.</p></div>
+  <div class="src" id="pSrc"></div>
+  <p class="msg">Expected profit uses the analytics estimates, which can be wrong. Spending the whole amount on one day is never risk-free: only use money you're fine losing.</p>
+</section>
+</main>
+
+<style>
+footer{color:#dfe4ff;font-size:14px}
+footer p{margin:0 0 8px;max-width:80ch}
+</style>
+<footer class="band" style="padding-top:0">
+  <div class="wrap">
+    <p>Analytics chances are estimates from news and lines it finds online, not guarantees. Parlay chances multiply each leg's estimate, and the book's margin stacks with every leg you add. Lines move, so check the price at your book before betting. The Daily Drop, Locks and Top edges refresh every night after midnight Eastern. Live searches on Bet finder and Bankroll plan run on JDLock Live with a free Claude account.</p>
+    <p>For entertainment only. Must be 21+ (18+ where allowed) and in a state where sports betting is legal. Bet only what you can afford to lose. If gambling stops being fun, call or text 1-800-GAMBLER.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const presets=['-200','-110','+100','+150','+200','+300'];
+$('presets').innerHTML=presets.map(p=>`<button type="button" data-o="${p}">${p}</button>`).join('');
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('odds').value=b.dataset.o;calc();save()}});
+
+const parseOdds=s=>{const n=parseFloat(String(s).replace(/[−–]/g,'-').replace(/[^\d.+-]/g,''));return isFinite(n)&&Math.abs(n)>=100?n:null};
+const dec=o=>o>0?1+o/100:1+100/Math.abs(o);
+const imp=o=>1/dec(o);
+const fmtO=o=>(o>0?'+':'−')+Math.abs(Math.round(o));
+const money=n=>(n<0?'−$':'$')+Math.abs(n).toFixed(2);
+const pct=p=>(p*100).toFixed(1)+'%';
+const stake=()=>{const s=parseFloat($('stake').value);return isFinite(s)&&s>0?s:10};
+
+function calc(){
+  const o=parseOdds($('odds').value);
+  if(o==null){['cImp','cPay','cPro'].forEach(i=>$(i).textContent='—');return}
+  const s=stake();
+  $('cImp').textContent=pct(imp(o));
+  $('cPay').textContent=money(s*dec(o));
+  $('cPro').textContent=money(s*(dec(o)-1));
+}
+const toAm=d=>d>=2?(d-1)*100:-100/(d-1);
+const legsN=()=>Math.max(1,Math.min(10,parseInt($('legs').value)||1));
+const opt=()=>$('optimal').checked;
+function showLegs(){const n=legsN();$('legs').disabled=opt();$('legsOut').textContent=opt()?'Analytics decides':n===1?'1 (single bet)':n+'-leg parlay'}
+$('legs').addEventListener('input',showLegs);
+$('optimal').addEventListener('change',()=>{showLegs();save()});
+const keys=['odds','tol','stake','sport','type','legs'];
+function save(){try{localStorage.setItem('bbf',JSON.stringify({...Object.fromEntries(keys.map(k=>[k,$(k).value])),optimal:opt()}))}catch(e){}}
+try{const v=JSON.parse(localStorage.getItem('bbf')||'{}');keys.forEach(k=>{if(v[k])$(k).value=v[k]});$('optimal').checked=!!v.optimal}catch(e){}
+keys.forEach(k=>$(k).addEventListener('input',()=>{calc();save()}));
+calc();showLegs();
+
+function today(){const d=new Date();return d.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'})}
+
+const prob=x=>Math.max(0,Math.min(1,Number(x)||0));
+function combine(legs){
+  const ok=(legs||[]).filter(l=>parseOdds(l.odds)!=null);
+  if(!ok.length)return null;
+  const d=ok.reduce((m,l)=>m*dec(parseOdds(l.odds)),1);
+  const p=ok.reduce((m,l)=>m*prob(l.estimated_probability),1);
+  return {o:toAm(d),p,legs:ok};
+}
+function render(r){
+  const b=r.best;
+  $('legList').innerHTML='';
+  if(!b||!combine(b.legs)){$('risk').hidden=true;$('tag').textContent='No pick';$('pick').textContent='Nothing worth it today';$('game').textContent='';$('why').textContent=r.note||'Analytics found no bet near those odds with good value. Try a wider range, fewer legs or another sport.';
+    ['nOdds','nImp','nEst','nEv'].forEach(i=>$(i).textContent='—');$('risks').innerHTML='';$('alts').innerHTML='';renderSrc(r.sources);return}
+  const c=combine(b.legs),o=c.o,p=c.p;
+  const s=stake(),ev=p*s*(dec(o)-1)-(1-p)*s;
+  $('tag').textContent="Today's best value";
+  const rk=['Low','Medium','High'].includes(b.risk)?b.risk:(p-imp(o)>0.03?'Medium':'High');
+  $('risk').hidden=false;$('risk').className='risk '+rk;$('risk').textContent=rk+' risk';
+  if(c.legs.length===1){
+    const l=c.legs[0];
+    $('pick').textContent=l.selection||'';
+    $('game').textContent=[l.game,l.start_time,l.market,l.book].filter(Boolean).join(' · ');
+  }else{
+    $('pick').textContent=c.legs.length+'-leg parlay';
+    $('game').textContent=b.book?'Priced at '+b.book:'';
+    c.legs.forEach(l=>{
+      const li=document.createElement('li');const d=document.createElement('div');d.textContent=l.selection||'';
+      const sp=document.createElement('span');sp.textContent=[l.game,l.start_time,l.market,Math.round(prob(l.estimated_probability)*100)+'% est.'].filter(Boolean).join(' · ');d.appendChild(sp);
+      const ob=document.createElement('b');ob.textContent=fmtO(parseOdds(l.odds));
+      li.append(d,ob);$('legList').appendChild(li);
+    });
+  }
+  $('nOdds').textContent=fmtO(o);
+  $('nImp').textContent=pct(imp(o));
+  $('nEst').textContent=(p<0.1?(p*100).toFixed(1):Math.round(p*100))+'%';
+  $('nEv').textContent=(ev>=0?'+':'')+money(ev);
+  $('nEv').className=ev>=0?'pos':'neg';
+  $('bEst').style.width=(p*100)+'%';$('bImp').style.width=(imp(o)*100)+'%';
+  $('why').textContent=b.reasoning||'';
+  $('risks').innerHTML='';
+  (b.risks||[]).slice(0,4).forEach(t=>{const li=document.createElement('li');li.textContent=t;$('risks').appendChild(li)});
+  const alts=(r.alternatives||[]).slice(0,4);
+  $('alts').innerHTML=alts.length?'<h4>Also near your odds</h4>':'';
+  alts.forEach(a=>{
+    const ac=combine(a.legs);if(!ac)return;
+    const row=document.createElement('div');row.className='alt';
+    const l=document.createElement('div');l.textContent=ac.legs.map(x=>x.selection).join(' + ');
+    const sp=document.createElement('span');sp.textContent=ac.legs.length===1?[ac.legs[0].game,ac.legs[0].market].filter(Boolean).join(' · '):ac.legs.length+'-leg parlay';l.appendChild(sp);
+    const ob=document.createElement('b');ob.textContent=fmtO(ac.o);
+    const ed=document.createElement('div');
+    const e=ac.p-imp(ac.o);ed.textContent=(e>=0?'+':'')+(e*100).toFixed(1)+' pts';ed.className=e>=0?'pos':'neg';
+    row.append(l,ob,ed);$('alts').appendChild(row);
+  });
+  renderSrc(r.sources);
+  if(r.note){const n=document.createElement('p');n.style.margin='10px 0 0';n.textContent=r.note;$('src').prepend(n)}
+}
+function renderSrc(list,el='src'){
+  el=$(el);el.innerHTML='';
+  const ok=(list||[]).filter(x=>x&&/^https?:\/\//.test(x.url||'')).slice(0,6);
+  if(!ok.length)return;
+  const h=document.createElement('div');h.textContent='Sources';h.style.fontWeight='600';el.appendChild(h);
+  ok.forEach(x=>{const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent=x.title||x.url;const d=document.createElement('div');d.appendChild(a);el.appendChild(d)});
+}
+
+const LIVE='https://claude.ai/artifact/SHa9qUp3TE7aEuyJ62isdM';
+let sample=null,canSearch=false;
+(async()=>{
+  try{sample=await window.claude?.use?.('sample')}catch(e){}
+  if(!sample){
+    $('go').textContent='Run live search ↗';$('pGo').textContent='Build my plan live ↗';
+    $('msg').innerHTML='';const a=document.createElement('a');a.href=LIVE;a.target='_blank';a.rel='noopener';a.textContent='JDLock Live';
+    $('msg').append('Live searches run on ',a,' with a free Claude account. Your settings here work as a calculator.');
+    return}
+  try{canSearch=!!(await sample.limits()).webSearch}catch(e){}
+  if(!canSearch)$('msg').textContent='Web search isn’t available here, so picks would come from memory without today’s lines.';
+  setTimeout(()=>{try{if(/Not dropped/.test($('dPlay').textContent))loadDrop()}catch(e){}},0);
+})();
+
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!sample){window.open(LIVE,'_blank','noopener');return}
+  const o=parseOdds($('odds').value);
+  if(o==null){$('msg').textContent='Enter odds like +150 or −110.';return}
+  if(!sample){return}
+  const tol=+$('tol').value,lo=o-tol,hi=o+tol,n=legsN();
+  const sport=$('sport').value,type=$('type').value;
+  const sportTxt=sport==='Any'?'every sport with games today (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other sport with games or matches today)':sport;
+  const typeTxt=type==='Any'?'any market: moneylines, spreads, totals and player props':type==='Player prop'?'player props only (points, rebounds, assists, threes, passing/rushing/receiving yards, touchdowns, shots, goals, saves, strikeouts, tennis aces, games and sets won, golf finishing positions and matchups, and so on)':type;
+  const propTxt=(type==='Any'||type==='Player prop')?`
+Player props: look through the player props for every game in ${sportTxt}, not just one game or one sport. Search prop odds pages for each sport, check each candidate player's recent games, minutes or snaps, role, matchup and injury status, and compare the line to how they have actually been producing.`:'';
+  const legTxt=opt()?`You choose how many legs (1 to 10) and which legs give the best overall value for ${sportTxt} today. Use the target odds ${fmtO(o)} only as a loose guide; a different total is fine if it is clearly better value. Use legs from different games where possible, and never combine legs whose outcomes are tied together in a way books forbid.`:n===1?`Find one single bet whose odds are near ${fmtO(o)} (roughly ${fmtO(lo)} to ${fmtO(hi)}).`:`Build a ${n}-leg parlay. Its combined odds (multiply each leg's decimal odds, then convert to American) must land near ${fmtO(o)} (roughly ${fmtO(lo)} to ${fmtO(hi)}). Use legs from different games where possible, and never combine legs whose outcomes are tied together in a way books forbid.`;
+  const prompt=`Today is ${today()} (US Eastern time). Search the web for today's games that have not started yet in ${sportTxt}, their current sportsbook lines, and injury news.
+Consider ${typeTxt}. Note that +100 and -100 are the same price.${propTxt}
+Use several betting research sites, not just one: search BettingPros (bettingpros.com) for prop odds, projections and player hit rates, and also Action Network, Covers, OddsShark, Rotowire, ESPN odds and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Compare the same line across books and use the best available price for each leg, naming that book. Where sites disagree on a line or injury status, go with the most recent and say so in note. Include the pages you used in sources.
+${legTxt}
+For each leg, estimate the true probability it wins from matchup, injuries, form, rest and line movement. Choose the ${n===1&&!opt()?'bet':'bet or parlay'} where your estimated probability most exceeds the probability its odds imply. Take your time: run many searches (at least 10) across at least 5 different sites, and check every game on today's slate for the sport chosen before you decide.
+Always return a pick in best, never null. Be honest about how good it is with risk: "Low" when your estimate clearly beats the implied probability and the info is solid, "Medium" for a small or uncertain edge, "High" when there is no clear edge, the lines are thin or news is unsettled. If it is High risk, say why in reasoning. Each extra leg adds the book's margin, so parlays of many legs will usually be Medium or High.
+Return only JSON in this shape:
+{"best":{"legs":[{"selection":"e.g. Nuggets -2.5 or Jokic over 11.5 rebounds","game":"Away at Home","start_time":"e.g. Tue 11:00 PM ET","market":"Spread|Moneyline|Total|Player prop","book":"sportsbook name","odds":"-104","estimated_probability":0.54}],"book":"sportsbook the whole bet is priced at","risk":"Low|Medium|High","reasoning":"2-4 plain sentences","risks":["short risk","short risk"]},
+"alternatives":[{"legs":[{"selection":"","game":"","market":"","odds":"+150","estimated_probability":0.41}]}],
+"sources":[{"title":"","url":"https://..."}],
+"note":"one short line on anything important, e.g. props not posted yet for some games"}
+${opt()?'Explain in reasoning why you chose that number of legs. Alternatives may use other leg counts.':`best.legs must have exactly ${n} item${n===1?'':'s'}, and so must each alternative's legs.`} Give up to 3 alternatives.`;
+  $('go').disabled=true;const L=loader($('msg'),["Pulling today's slate\u2026", "Comparing lines across books\u2026", "Checking injury reports\u2026", "Crunching the numbers\u2026", "Hunting for value\u2026", "Picking the winner\u2026"],90);
+  try{
+    const r=await ask(prompt);
+    await L.done();
+    render(r||{});$('msg').textContent='Updated '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+'. Check the price at your book before betting.';
+  }catch(err){
+    L.stop();
+    $('msg').textContent=errMsg(err,'getting a pick');
+  }finally{$('go').disabled=false}
+});
+
+/* Loader */
+function loader(el,steps,est){
+  const t0=Date.now();let i=0,extra=0,stopped=false;
+  el.innerHTML='<div class="ld" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div class="lt"><span class="st"></span><b class="pc">0%</b></div><div class="tr"><div class="fi"><i class="bl"></i></div></div><div class="sub">This can take a few minutes. Keep this tab open.</div></div>';
+  const ld=el.querySelector('.ld'),fi=el.querySelector('.fi'),pc=el.querySelector('.pc'),st=el.querySelector('.st'),sub=el.querySelector('.sub');
+  st.textContent=steps[0];
+  const set=p=>{fi.style.width=Math.max(2,p)+'%';pc.textContent=Math.floor(p)+'%';ld.setAttribute('aria-valuenow',Math.floor(p))};
+  const tm=setInterval(()=>{
+    if(stopped)return;
+    const t=(Date.now()-t0)/1000;
+    set(Math.min(96,extra+(96-extra)*(1-Math.exp(-t/(est/2.2)))));
+    const n=Math.min(steps.length-1,Math.floor(t/7));if(n!==i){i=n;st.textContent=steps[i]}
+  },400);
+  set(2);
+  return{
+    stop(){stopped=true;clearInterval(tm)},
+    note(txt,bump){sub.textContent=txt;if(bump)extra=Math.min(90,bump)},
+    done(){stopped=true;clearInterval(tm);ld.classList.add('ok');set(100);st.textContent='Done!';return new Promise(r=>setTimeout(r,650))}
+  };
+}
+
+/* Robust Claude call: plain text, tolerant JSON parsing, one retry, time limit */
+function parseLoose(text){
+  if(!text)return null;
+  let t=String(text).replace(/```(?:json)?/gi,'');
+  const a=t.indexOf('{');if(a<0)return null;t=t.slice(a);
+  try{return JSON.parse(t.slice(0,t.lastIndexOf('}')+1))}catch(e){}
+  const st=[];let ins=false,esc=false;const cut=[];
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(ins){if(esc)esc=false;else if(c==='\\')esc=true;else if(c==='"')ins=false;continue}
+    if(c==='"')ins=true;else if(c==='{'||c==='[')st.push(c);else if(c==='}'||c===']'){st.pop();cut.push([i,st.slice()])}}
+  for(let k=cut.length-1;k>=0&&k>=cut.length-60;k--){
+    const [i,open]=cut[k];
+    const tail=open.slice().reverse().map(c=>c==='{'?'}':']').join('');
+    try{return JSON.parse(t.slice(0,i+1)+tail)}catch(e){}
+  }
+  return null;
+}
+async function ask(prompt,opts={}){
+  let last;
+  for(let attempt=0;attempt<2;attempt++){
+    const ac=new AbortController();const to=setTimeout(()=>ac.abort(),420000);
+    try{
+      const res=await sample(prompt,{webSearch:canSearch,modelTier:'complex',...opts,signal:ac.signal});
+      const v=parseLoose(res&&res.text);
+      if(v&&typeof v==='object'){if(Array.isArray(res.sources)&&!(v.sources&&v.sources.length))v.sources=res.sources;return v}
+      last={code:'bad_format'};
+    }catch(e){last=ac.signal.aborted?{code:'timeout'}:e;if(e?.code==='not_granted'||e?.code==='rate_limited')break}
+    finally{clearTimeout(to)}
+  }
+  throw last||{code:'unknown'};
+}
+function errMsg(err,what){
+  const c=err?.code||'';
+  if(c==='rate_limited')return 'You’ve hit your Claude usage limit for now (the analytics run on Claude). Wait a while (or until your limit resets), then try again.';
+  if(c==='not_granted')return 'The analytics weren’t allowed to run. Press the button again and choose Allow when asked.';
+  if(c==='timeout')return 'The search took too long and was stopped. Try again, or narrow it to one sport.';
+  if(c==='bad_format')return 'The analytics answered, but not in a format the page could read, even after a retry. Try again.';
+  return `Something went wrong ${what} (${c||err?.message||'unknown error'}). Try again.`;
+}
+
+/* Tabs */
+const views={drop:['dropView','tabDrop'],finder:['finderView','tabFinder'],locks:['locksView','tabLocks'],edges:['edgesView','tabEdges'],plan:['planView','tabPlan']};
+function show(t){
+  if(!views[t])t='finder';
+  for(const k in views){$(views[k][0]).hidden=k!==t;$(views[k][1]).setAttribute('aria-selected',k===t)}
+  const h=t==='finder'?'':'#'+t;
+  try{if(location.hash!==h)history.replaceState(null,'',h||location.pathname+location.search)}catch(e){}
+}
+function compact(on){document.body.classList.toggle('compact',on);$('logo').tabIndex=on?0:-1;$('logo').setAttribute('role',on?'link':'heading')}
+for(const k in views)$(views[k][1]).addEventListener('click',()=>{show(k);compact(true);window.scrollTo({top:0})});
+function home(){compact(false);show('finder');window.scrollTo({top:0})}
+$('logo').addEventListener('click',()=>{if(document.body.classList.contains('compact'))home()});
+$('logo').addEventListener('keydown',e=>{if(e.key==='Enter'&&document.body.classList.contains('compact'))home()});
+const fromHash=()=>{const h=location.hash.slice(1);show(h||'finder');if(h)compact(true)};
+addEventListener('hashchange',fromHash);fromHash();
+
+/* Locks */
+const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const lKey=()=>'jdlocks-'+dayKey()+'-'+$('lSport').value;
+function hitRate(x){
+  let h=Number(String(x.hit_rate??'').replace('%',''));
+  if(!(h>0)){const m=String(x.hit||'').match(/(\d+)\s*(?:\/|of|-)\s*(\d+)/);if(m&&+m[2]>0)h=+m[1]/+m[2]}
+  if(h>1)h=h/100;
+  return h>0&&h<=1?h:0;
+}
+function renderLocks(r,when){
+  const seen=new Set();
+  const list=(r&&r.locks||[]).map(x=>({...x,hit_rate:hitRate(x)})).filter(x=>{
+      const o=parseOdds(x.odds);if(o==null||o>-200||o<-600||!(x.hit_rate>=0.895))return false;
+      const k=((x.player||'')+'|'+(x.prop||'')).toLowerCase().replace(/\s+/g,' ');if(seen.has(k))return false;seen.add(k);return true})
+    .sort((a,b)=>b.hit_rate-a.hit_rate||parseOdds(b.odds)-parseOdds(a.odds)).slice(0,20);
+  $('lList').innerHTML='';
+  if(!list.length){const p=document.createElement('p');p.className='empty';p.textContent=(r&&r.note)||'No props met all the rules today. Try another sport or load again later, once more props are posted.';$('lList').appendChild(p)}
+  list.forEach(x=>{
+    const row=document.createElement('div');row.className='lk';
+    const w=document.createElement('div');w.className='who';w.textContent=[x.player,x.prop].filter(Boolean).join(' · ');
+    const s=document.createElement('span');s.textContent=[x.team,x.game,x.start_time].filter(Boolean).join(' · ');w.appendChild(s);
+    const od=document.createElement('div');od.className='od';od.textContent=fmtO(parseOdds(x.odds));
+    const ob=document.createElement('span');ob.textContent=x.book||'';od.appendChild(ob);
+    const hr=document.createElement('div');hr.className='hr';hr.textContent=Math.round(x.hit_rate*100)+'%';
+    const hs=document.createElement('span');hs.textContent=x.hit||('last '+(x.games||''));hr.appendChild(hs);
+    const hb=document.createElement('div');hb.className='hb';const hi=document.createElement('i');hi.style.width=Math.min(100,x.hit_rate*100)+'%';hb.appendChild(hi);
+    row.append(w,od,hr,hb);
+    if(x.note){const n=document.createElement('div');n.className='nt';n.textContent=x.note;row.appendChild(n)}
+    $('lList').appendChild(row);
+  });
+  renderSrc(r&&r.sources,'lSrc');
+  $('lMsg').textContent=list.length?`${list.length} lock${list.length===1?'':'s'} for today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'';
+}
+let PICKS=null;
+function loadCached(){
+  const r=PICKS&&PICKS.locks;
+  if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop right after midnight Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
+  const sp=$('lSport').value.toLowerCase();
+  renderLocks(sp==='any'?r:{...r,locks:r.locks.filter(x=>String(x.sport||'').toLowerCase()===sp)},PICKS.updated);
+  if(PICKS.day!==etKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
+}
+$('lSport').addEventListener('input',loadCached);
+const LOCK_GROUPS=[['NBA'],['NFL','College football'],['NHL','College basketball'],['Soccer','Tennis','MLB','UFC','Golf','Cricket','Darts','Esports','any other sport with games today']];
+function lockPrompt(spTxt){
+  return `Today is ${today()} (US Eastern time). Find "lock" player props for games or matches today that have not started, in ${spTxt}.
+A prop qualifies only if BOTH are true:
+1. Its current odds at a major US sportsbook are between -200 and -600 (inclusive).
+2. That exact line (same stat, same number, same over/under side) hit in at least 90% of the player's last 10 games or last 20 games.
+Take your time: search many sites, such as BettingPros prop hit rates and props pages, Props.cash, Outlier, Linemate, Rotowire, Action Network, StatMuse and game logs, plus DraftKings, FanDuel, BetMGM and Caesars prop pages. Go through every game on today's slate, and look at many stats per game (points, rebounds, assists, threes, shots, saves, yards, receptions, aces, games won and so on); lower alt-style lines on stars often qualify.
+Leave out players who are out, doubtful or questionable. Use the best price that is still within -200 to -600.
+Return as many qualifying props as you can find, at least 10 if they exist and up to 20. Keep every text field short. Return only JSON:
+{"locks":[{"player":"","team":"","prop":"Over 3.5 rebounds","game":"Away at Home","start_time":"8:00 PM ET","odds":"-350","book":"","hit":"19/20","hit_rate":0.95,"games":20}],
+"sources":[{"title":"","url":"https://..."}],
+"note":"one short line"}
+hit_rate is a decimal between 0 and 1.`;
+}
+$('lGo').addEventListener('click',async()=>{
+  if(!sample){$('lMsg').textContent='Analytics searches aren’t available in this view. Open the page on claude.ai while signed in.';return}
+  const sp=$('lSport').value,key=lKey();
+  const groups=sp==='Any'?LOCK_GROUPS:[[sp]];
+  $('lGo').disabled=true;
+  const L=loader($('lMsg'),["Pulling today's prop boards…","Checking hit rates on BettingPros…","Reading game logs…","Counting the last 10 and 20 games…","Filtering −200 to −600…","Stacking up the locks…"],groups.length>1?200:150);
+  if(groups.length>1)L.note(`Checking ${groups.length} groups of sports, two at a time. Locks show up as each group finishes.`);
+  const all={locks:[],sources:[],note:''};let doneN=0,ok=0;
+  const when=()=>new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+  const show=()=>{renderLocks(all,when());};
+  const queue=groups.slice();
+  const runOne=async g=>{
+    try{
+      const r=await ask(lockPrompt(g.join(', ')));
+      ok++;
+      if(r&&Array.isArray(r.locks))all.locks.push(...r.locks);
+      if(r&&Array.isArray(r.sources))all.sources.push(...r.sources);
+      if(r&&r.note&&groups.length===1)all.note=r.note;
+    }catch(err){all.err=err}
+    doneN++;
+    if(groups.length>1){L.note(`${doneN} of ${groups.length} sport groups checked · ${all.locks.length} candidates so far`,Math.round(doneN/groups.length*90));
+      const keep=$('lMsg').firstChild;renderLocks(all,null);if(keep&&doneN<groups.length){$('lMsg').textContent='';$('lMsg').appendChild(keep)}}
+  };
+  await Promise.all([0,1].map(async()=>{while(queue.length){await runOne(queue.shift())}}));
+  if(ok){
+    await L.done();
+    const seenU=new Set();all.sources=all.sources.filter(x=>x&&x.url&&!seenU.has(x.url)&&seenU.add(x.url));
+    const w=when();
+    try{
+      for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&k.startsWith('jdlocks-')&&!k.startsWith('jdlocks-'+dayKey()))localStorage.removeItem(k)}
+      localStorage.setItem(key,JSON.stringify({r:all,when:w}));
+    }catch(e){}
+    renderLocks(all,w);
+  }else{
+    L.stop();
+    $('lMsg').textContent=errMsg(all.err,'loading locks');
+  }
+  $('lGo').disabled=false;
+});
+/* Top edges */
+const eKey=()=>'jdedges-'+dayKey();
+function renderEdges(r,when){
+  const list=(r&&r.edges||[]).map(x=>{const o=parseOdds(x.odds),p=prob(x.estimated_probability);return o==null?null:{...x,o,p,e:p-imp(o)}})
+    .filter(Boolean).sort((a,b)=>b.e-a.e).slice(0,20);
+  $('eList').innerHTML='';
+  if(!list.length){const p=document.createElement('p');p.className='empty';p.textContent=(r&&r.note)||'No edges found. Try loading again later, once more lines are posted.';$('eList').appendChild(p)}
+  list.forEach((x,i)=>{
+    const row=document.createElement('div');row.className='lk';
+    const w=document.createElement('div');w.className='who';w.textContent=(i+1)+'. '+(x.selection||'');
+    const s=document.createElement('span');s.textContent=[x.sport,x.game,x.start_time,x.market].filter(Boolean).join(' · ');w.appendChild(s);
+    const od=document.createElement('div');od.className='od';od.textContent=fmtO(x.o);
+    const ob=document.createElement('span');ob.textContent=x.book||'';od.appendChild(ob);
+    const hr=document.createElement('div');hr.className='hr'+(x.e<0?' neg':'');hr.textContent=(x.e>=0?'+':'')+(x.e*100).toFixed(1);
+    const hs=document.createElement('span');hs.textContent=Math.round(x.p*100)+'% vs '+Math.round(imp(x.o)*100)+'%';hr.appendChild(hs);
+    row.append(w,od,hr);
+    if(x.reason){const n=document.createElement('div');n.className='nt';n.textContent=x.reason;row.appendChild(n)}
+    $('eList').appendChild(row);
+  });
+  renderSrc(r&&r.sources,'eSrc');
+  $('eMsg').textContent=list.length?`Top ${list.length} edges today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'';
+}
+try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop right after midnight Eastern. Check back soon.</p>'}
+$('eGo').addEventListener('click',async()=>{
+  if(!sample){$('eMsg').textContent='Analytics searches aren’t available in this view. Open the page on claude.ai while signed in.';return}
+  const prompt=`Today is ${today()} (US Eastern time). Find today's best-value single bets across every sport with games today that have not started (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other sport with games or matches today).
+Consider every market: moneylines, spreads, totals and player props, at any odds.
+Take your time and be thorough: run many searches across many sites, such as BettingPros, Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, StatMuse and game logs, plus DraftKings, FanDuel, BetMGM and Caesars. Compare prices across books and use the best price for each leg.
+For each candidate, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement, and compare it with the probability its odds imply. Be realistic: most real edges are a few points.
+Return the 20 legs with the biggest edge (your probability minus implied probability), from different games where possible. Return only JSON:
+{"edges":[{"selection":"e.g. Jokic over 11.5 rebounds","sport":"NBA","game":"Away at Home","start_time":"e.g. 11:00 PM ET","market":"Moneyline|Spread|Total|Player prop","odds":"-115","book":"","estimated_probability":0.58,"reason":"one short sentence"}],
+"sources":[{"title":"","url":"https://..."}],
+"note":"one short line, e.g. some lines not posted yet"}`;
+  $('eGo').disabled=true;const L=loader($('eMsg'),["Scanning every sport\u2026", "Pulling lines from the books\u2026", "Checking injuries and form\u2026", "Estimating true chances\u2026", "Ranking the biggest edges\u2026"],150);
+  try{
+    const r=await ask(prompt);
+    await L.done();
+    const when=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+    try{
+      for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&k.startsWith('jdedges-')&&k!==eKey())localStorage.removeItem(k)}
+      localStorage.setItem(eKey(),JSON.stringify({r,when}));
+    }catch(e){}
+    renderEdges(r||{},when);
+  }catch(err){
+    L.stop();
+    $('eMsg').textContent=errMsg(err,'loading edges');
+  }finally{$('eGo').disabled=false}
+});
+/* Bankroll plan */
+const RL={Low:'Safe',Medium:'Medium',High:'Risky'};
+let mix=[];
+function drawMix(){
+  const n=+$('pCount').value,on=$('pMix').value==='custom';
+  $('pCountOut').textContent=n;$('pRisks').hidden=!on;
+  while(mix.length<n)mix.push('Low');mix.length=n;
+  if(!on)return;
+  const c={Low:0,Medium:0,High:0};mix.forEach(r=>c[r]++);
+  $('pRisks').innerHTML='<p>'+['Low','Medium','High'].filter(k=>c[k]).map(k=>c[k]+' '+RL[k].toLowerCase()).join(' · ')+'</p>'+
+    mix.map((r,i)=>`<div><label for="pr${i}">Bet ${i+1}</label><select id="pr${i}" data-i="${i}">${['Low','Medium','High'].map(k=>`<option value="${k}"${k===r?' selected':''}>${RL[k]}</option>`).join('')}</select></div>`).join('');
+}
+$('pRisks').addEventListener('change',e=>{const i=e.target.dataset.i;if(i!=null){mix[i]=e.target.value;drawMix();savePlanIn()}});
+function savePlanIn(){try{localStorage.setItem('jdplan-in',JSON.stringify({a:$('pAmt').value,c:$('pCount').value,s:$('pSport').value,m:$('pMix').value,mix}))}catch(e){}}
+['pCount','pMix'].forEach(id=>$(id).addEventListener('input',()=>{drawMix();savePlanIn()}));
+try{const v=JSON.parse(localStorage.getItem('jdplan-in')||'{}');if(v.a)$('pAmt').value=v.a;if(v.c)$('pCount').value=v.c;if(v.s)$('pSport').value=v.s;if(v.m)$('pMix').value=v.m;if(Array.isArray(v.mix))mix=v.mix.filter(r=>RL[r])}catch(e){}
+drawMix();
+function renderPlan(r,amt,when){
+  const bets=(r&&r.bets||[]).map((b,i)=>({...b,n:i+1,c:combine(b.legs)})).filter(b=>b.c);
+  $('pOut').innerHTML='';
+  if(!bets.length){const p=document.createElement('p');p.className='empty';p.textContent=(r&&r.note)||'Couldn’t build a plan. Try again in a bit.';$('pOut').appendChild(p);renderSrc(null,'pSrc');return}
+  // scale stakes so they add up exactly to the amount
+  const raw=bets.map(b=>Math.max(0,Number(b.stake)||0));const tot=raw.reduce((a,b)=>a+b,0)||bets.length;
+  const cents=Math.round(amt*100);let left=cents;
+  bets.forEach((b,i)=>{b.st=Math.floor(((raw[i]||(tot===bets.length?1:0))/tot)*cents);left-=b.st});
+  bets.sort((a,b)=>b.st-a.st);bets[0].st+=left;bets.forEach(b=>b.st/=100);
+  let ev=0,best=0;bets.forEach(b=>{const d=dec(b.c.o);b.win=b.st*(d-1);ev+=b.c.p*b.win-(1-b.c.p)*b.st;best+=b.st*d});
+  const sum=document.createElement('div');sum.className='sum';
+  [['Total staked',money(amt)],['Expected profit',(ev>=0?'+':'')+money(ev)],['If everything hits',money(best)]].forEach(([l,v],i)=>{const d=document.createElement('div');d.textContent=l;const b=document.createElement('b');b.textContent=v;if(i===1)b.className=ev>=0?'pos':'neg';d.appendChild(b);sum.appendChild(d)});
+  $('pOut').appendChild(sum);
+  bets.forEach(b=>{
+    const row=document.createElement('div');row.className='pb';
+    const st=document.createElement('div');st.className='st';st.textContent=money(b.st);
+    const sp=document.createElement('span');sp.textContent=Math.round(b.st/amt*100)+'% of bankroll';st.appendChild(sp);
+    const bt=document.createElement('div');bt.className='bt';
+    if(b.c.legs.length===1){const l=b.c.legs[0];bt.textContent=l.selection||'';const m=document.createElement('span');m.textContent=[l.game,l.start_time,l.market].filter(Boolean).join(' · ');bt.appendChild(m)}
+    else{bt.textContent=b.c.legs.length+'-leg parlay';const ul=document.createElement('ul');b.c.legs.forEach(l=>{const li=document.createElement('li');li.textContent=(l.selection||'')+' ';const ls=document.createElement('span');ls.textContent=fmtO(parseOdds(l.odds))+(l.game?' · '+l.game:'');li.appendChild(ls);ul.appendChild(li)});bt.appendChild(ul)}
+    const rk=['Low','Medium','High'].includes(b.risk)?b.risk:'Medium';
+    const rb=document.createElement('span');rb.className='risk '+rk;rb.style.margin='6px 0 0';rb.textContent=RL[rk];const wrap=document.createElement('div');wrap.appendChild(rb);bt.appendChild(wrap);
+    const od=document.createElement('div');od.className='od';od.textContent=fmtO(b.c.o);
+    const ws=document.createElement('span');ws.textContent='to win '+money(b.win);od.appendChild(ws);
+    const al=document.createElement('div');al.className='al';const ai=document.createElement('i');ai.style.width=(b.st/amt*100)+'%';al.appendChild(ai);
+    row.append(st,bt,od,al);
+    if(b.reason){const n=document.createElement('div');n.className='nt';n.textContent=(b.book?b.book+' · ':'')+b.reason;row.appendChild(n)}
+    $('pOut').appendChild(row);
+  });
+  if(r.note){const n=document.createElement('p');n.className='msg';n.textContent=r.note;$('pOut').appendChild(n)}
+  renderSrc(r.sources,'pSrc');
+  $('pMsg').textContent=`${bets.length} bets for ${money(amt)}${when?' · built '+when:''}. Check each line at your book before betting.`;
+}
+try{const c=JSON.parse(localStorage.getItem('jdplan-'+dayKey())||'null');if(c)renderPlan(c.r,c.amt,c.when)}catch(e){}
+$('pf').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const amt=Math.round((parseFloat($('pAmt').value.replace(/[^\d.]/g,''))||0)*100)/100,cnt=+$('pCount').value,sp=$('pSport').value;
+  if(!(amt>=1)){$('pMsg').textContent='Enter an amount of at least $1.';return}
+  savePlanIn();
+  const custom=$('pMix').value==='custom';
+  const mixTxt=custom?`
+Risk mix chosen by the user. Bet number and required risk level:
+${mix.map((r,i)=>`- Bet ${i+1}: ${r} (${RL[r]})`).join('\n')}
+Definitions: Low (Safe) = a straight bet or short parlay you estimate wins about 65% or more of the time. Medium = estimated win chance about 40-65%. High (Risky) = long shot or bigger parlay, estimated win chance under about 40%, with a bigger payout. Return the bets in this same order, and each bet's risk field must match its required level. Still size stakes sensibly: Risky bets get smaller stakes than Safe ones.`:`
+Choose the mix of Safe, Medium and Risky bets yourself to give the best balance of safety and profit.`;
+  if(!sample){window.open(LIVE+'#plan','_blank','noopener');return}
+  const spTxt=sp==='Any'?'every sport with games today (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other sport with games or matches today)':sp;
+  const prompt=`Today is ${today()} (US Eastern time). Build a betting plan that spends exactly $${amt.toFixed(2)} across exactly ${cnt} separate bets on today's games that have not started, in ${spTxt}.
+The bets can be a mix of straight bets and parlays (2 to 4 legs), using any market including player props. The goal is to grow the money in the safest sensible way:
+- Put most of the money on the safest, best-value bets, and only small amounts on parlays or long shots.
+- Size each stake roughly by quarter-Kelly using your estimated probability, then scale so the stakes add up to exactly $${amt.toFixed(2)}. No single bet over 35% of the total.
+- Avoid bets that depend on each other (same outcome twice, or legs that cancel out), and spread across different games.${mixTxt}
+Take your time: run many searches across many sites (BettingPros, Action Network, Covers, OddsShark, Rotowire, Props.cash, StatMuse, game logs, and DraftKings, FanDuel, BetMGM and Caesars), check injuries, and use the best price for each leg.
+For each leg estimate the true probability it wins. Label each bet's risk Low, Medium or High honestly.
+Return only JSON:
+{"bets":[{"stake":25,"legs":[{"selection":"e.g. Nuggets -2.5","game":"Away at Home","start_time":"e.g. 11:00 PM ET","market":"Spread|Moneyline|Total|Player prop","odds":"-104","estimated_probability":0.55}],"book":"","risk":"Low|Medium|High","reason":"one short sentence"}],
+"sources":[{"title":"","url":"https://..."}],
+"note":"one short line about the plan overall"}
+bets must have exactly ${cnt} items and the stakes must add up to ${amt}.`;
+  $('pGo').disabled=true;const L=loader($('pMsg'),["Pulling today's slate\u2026", "Finding safe plays\u2026", "Finding value long shots\u2026", "Sizing each stake\u2026", "Balancing your bankroll\u2026"],150);
+  try{
+    const r=await ask(prompt);
+    await L.done();
+    const when=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+    try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&/^jdplan-\d/.test(k)&&k!=='jdplan-'+dayKey())localStorage.removeItem(k)}
+      localStorage.setItem('jdplan-'+dayKey(),JSON.stringify({r,amt,when}))}catch(e){}
+    renderPlan(r||{},amt,when);
+  }catch(err){
+    L.stop();
+    $('pMsg').textContent=errMsg(err,'building the plan');
+  }finally{$('pGo').disabled=false}
+});
+/* The Daily Drop */
+const etKey=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function tick(){
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const left=86400-(+p.hour*3600+ +p.minute*60+ +p.second);
+  $('dClock').textContent='New drop in '+Math.floor(left/3600)+'h '+String(Math.floor(left%3600/60)).padStart(2,'0')+'m';
+  if(dayShown&&dayShown!==etKey())loadDrop();
+}
+let dayShown=null,db=null;
+const inRange=(o,lo,hi)=>o!=null&&o>=lo&&o<=hi;
+function dropCard(el,pick,lo,hi,n){
+  el.innerHTML='';
+  const c=pick&&combine(pick.legs);
+  if(!c||(n&&c.legs.length!==n)){const p=document.createElement('p');p.className='ph';p.textContent='No pick fit this slot today.';el.appendChild(p);return}
+  const h=document.createElement('h3');h.textContent=c.legs.length===1?c.legs[0].selection:c.legs.length+'-leg parlay';
+  const od=document.createElement('div');od.className='od';od.textContent=fmtO(c.o);
+  const sub=document.createElement('div');sub.className='sub';
+  sub.textContent=(c.legs.length===1?[c.legs[0].sport,c.legs[0].game,c.legs[0].start_time].filter(Boolean).join(' · ')+' · ':'')+'Analytics: '+(c.p*100).toFixed(c.p<.2?1:0)+'% vs book '+(imp(c.o)*100).toFixed(0)+'%'+(pick.book?' · '+pick.book:'');
+  el.append(h,od,sub);
+  if(!inRange(Math.round(c.o),lo,hi)){const w=document.createElement('div');w.className='sub';w.textContent='Price has drifted outside this slot’s range.';el.appendChild(w)}
+  if(c.legs.length>1){const ul=document.createElement('ul');c.legs.forEach(l=>{const li=document.createElement('li');const d=document.createElement('div');d.textContent=l.selection||'';const sp=document.createElement('span');sp.textContent=[l.sport,l.game,l.start_time].filter(Boolean).join(' · ');d.appendChild(sp);const b=document.createElement('b');b.textContent=fmtO(parseOdds(l.odds));li.append(d,b);ul.appendChild(li)});el.appendChild(ul)}
+  if(pick.reasoning){const w=document.createElement('p');w.className='why';w.textContent=pick.reasoning;el.appendChild(w)}
+}
+function renderDrop(doc,shared){
+  const r=doc.card||{};
+  dropCard($('dPlay'),r.play,-120,120,1);
+  dropCard($('dHr'),r.homerun,500,1000,0);
+  dropCard($('dLay'),r.lay,-100000,100000,3);
+  renderSrc(r.sources,'dSrc');
+  $('dGo').hidden=true;
+  $('dMsg').textContent='Dropped '+(doc.when||'today')+' ET'+(shared?'':' · saved on this device only')+'. Check each line at your book before betting.';
+}
+function emptyDrop(msg){
+  ['dPlay','dHr','dLay'].forEach(id=>{$(id).innerHTML='<p class="ph">Not dropped yet today.</p>'});
+  $('dSrc').innerHTML='';$('dGo').hidden=true;$('dMsg').textContent=msg;
+}
+async function loadDrop(){
+  const key=etKey();dayShown=key;
+  try{const res=await fetch('data/picks.json?v='+Date.now(),{cache:'no-store'});if(res.ok)PICKS=await res.json()}catch(e){}
+  loadCached();
+  if(PICKS&&PICKS.edges&&(PICKS.edges.edges||[]).length){renderEdges(PICKS.edges,PICKS.updated);if(PICKS.day!==key)$('eMsg').textContent='These are the edges from '+PICKS.day+'. Today’s list is on its way.'}
+  if(PICKS&&PICKS.drop&&PICKS.day){renderDrop({card:PICKS.drop,when:PICKS.updated},true);if(PICKS.day!==key)$('dMsg').textContent='These are the picks from '+PICKS.day+'. Today’s drop is on its way.';return}
+  let local=null;try{local=JSON.parse(localStorage.getItem('jddrop-'+key)||'null')}catch(e){}
+  try{db=db||await window.claude?.use?.('db')}catch(e){}
+  if(db){
+    try{
+      const snap=await Promise.race([db.doc('drops/'+key).get(),new Promise((_,j)=>setTimeout(()=>j(new Error('timeout')),10000))]);
+      if(snap.exists){renderDrop(snap.data(),true);return}
+    }catch(e){}
+  }
+  if(local){renderDrop(local,false);return}
+  emptyDrop('Today’s card drops right after midnight Eastern. Check back soon.');
+}
+$('dGo').addEventListener('click',async()=>{
+  if(!sample)return;
+  const key=etKey();
+  const prompt=`Today is ${today()} (US Eastern time). Make today's "Daily Drop": three picks from games or matches today that have not started, across every sport in season (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other).
+Take your time: run many searches across many sites (BettingPros, Action Network, Covers, OddsShark, Rotowire, Props.cash, StatMuse, game logs, and DraftKings, FanDuel, BetMGM and Caesars), check injuries and use the best price for each leg. Any market is allowed, including player props.
+1. play: Play of the Day. One single bet priced between -120 and +120 that you like most today.
+2. homerun: Home Run. A bet priced between +500 and +1000 (a single long shot or a parlay whose combined odds land in that range) with the best real chance of hitting at those odds.
+3. lay: Lay of the Day. Your favorite 3-leg parlay, with legs from at least two different sports and different games.
+For each leg, estimate the true probability it wins. Return only JSON:
+{"play":{"legs":[{"selection":"","sport":"","game":"Away at Home","start_time":"e.g. 8:00 PM ET","market":"","odds":"+105","estimated_probability":0.52}],"book":"","reasoning":"2-3 plain sentences"},
+"homerun":{"legs":[...],"book":"","reasoning":""},
+"lay":{"legs":[3 legs],"book":"","reasoning":""},
+"sources":[{"title":"","url":"https://..."}]}`;
+  $('dGo').disabled=true;const L=loader($('dMsg'),["Scanning every sport\u2026", "Finding the play of the day\u2026", "Swinging for a home run\u2026", "Building the lay of the day\u2026", "Locking in the card\u2026"],150);
+  try{
+    const r=await ask(prompt);
+    await L.done();
+    if(etKey()!==key)throw new Error('day changed');
+    const doc={card:r||{},when:new Date().toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}),day:key};
+    let shared=false;
+    if(db){try{const snap=await db.doc('drops/'+key).get();if(snap.exists){renderDrop(snap.data(),true);return}await db.doc('drops/'+key).set(doc);shared=true}catch(e){}}
+    try{for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&k.startsWith('jddrop-')&&k!=='jddrop-'+key)localStorage.removeItem(k)}localStorage.setItem('jddrop-'+key,JSON.stringify(doc))}catch(e){}
+    renderDrop(doc,shared);
+  }catch(err){
+    L.stop();
+    $('dMsg').textContent=errMsg(err,'making the drop');
+  }finally{$('dGo').disabled=false}
+});
+setInterval(tick,30000);
+setTimeout(async()=>{await new Promise(r=>setTimeout(r,50));loadDrop();tick()},0);
+}
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
-# JDLock nightly update
+# JDLock daily update
 
-These are the instructions for the scheduled task that refreshes JDLock every night right after midnight Eastern. It rewrites one file, `data/picks.json`, checks it, and pushes it. GitHub Pages then puts it live within a minute or two.
+These are the instructions for the scheduled task that refreshes JDLock every morning so the new picks are live by 10 AM Eastern. The site's day runs from 10 AM to 10 AM. It rewrites one file, `data/picks.json`, checks it, and pushes it. GitHub Pages then puts it live within a minute or two.
 
 ## Steps
 
@@ -12,7 +12,7 @@ These are the instructions for the scheduled task that refreshes JDLock every ni
 6. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
 7. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
 
-Early-morning note: at midnight some props (especially late games and tennis) are not posted yet. Use what is posted. If fewer than 20 props truly qualify as locks, list only the ones that do; never loosen the rules to fill the list.
+If fewer than 20 props truly qualify as locks, list only the ones that do; never loosen the rules to fill the list.
 
 ## What goes in each section
 
@@ -65,11 +65,3 @@ Every leg, lock and edge has a `date` (the game's Eastern date, which must be to
 
 The `sport` value for locks must match one of the site's sport menu names exactly (for example "NBA", "NFL", "NHL", "MLB", "College basketball", "College football", "Soccer", "Tennis", "Golf", "UFC") so the Locks sport filter works.
 
-## Morning locks refresh
-
-A second scheduled run each morning refreshes only the Locks, because most player props are not posted at midnight.
-
-1. Research today's locks exactly as described above (same rules: -200 to -600, at least 90% of the last 10 or 20 games, no injured players, up to 20, sorted by hit rate).
-2. In `data/picks.json`, replace only the `locks` section and set `updated` to the current Eastern time. Leave `day`, `drop`, `edges` and `handsfree` exactly as they are.
-3. Run `python3 scripts/check_picks.py --only-locks`, fix any problems, and push with the message `Morning locks for YYYY-MM-DD`.
-4. If `day` in the file is not today's Eastern date (the midnight run has not happened or failed), do not change anything; report it instead.

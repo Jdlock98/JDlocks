@@ -316,7 +316,7 @@ form output{color:var(--ink)}
   <div class="head">
     <div>
       <h2>The Daily Drop</h2>
-      <p>Three picks from across every sport. One card for everyone, locked until midnight Eastern.</p>
+      <p>Three picks from across every sport. One card for everyone, locked until 10 AM Eastern.</p>
     </div>
     <div class="clock" id="dClock">New drop in --</div>
   </div>
@@ -351,7 +351,7 @@ form output{color:var(--ink)}
 <section class="wrap" id="handsView" role="tabpanel" aria-labelledby="tabHands" hidden>
   <div class="head">
     <h2>Hands-free</h2>
-    <p>Ready-made picks, built fresh every night. Pick what you want and the bet is already waiting, no searching needed.</p>
+    <p>Ready-made picks, built fresh every morning by 10 AM Eastern. Pick what you want and the bet is already waiting, no searching needed.</p>
   </div>
   <div class="hf">
     <article class="card">
@@ -483,7 +483,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 </style>
 <footer class="band" style="padding-top:0">
   <div class="wrap">
-    <p>Analytics chances are estimates from news and lines it finds online, not guarantees. Parlay chances multiply each leg's estimate, and the book's margin stacks with every leg you add. Lines move, so check the price at your book before betting. The Daily Drop, Locks and Top edges refresh every night after midnight Eastern. Live searches on Bet finder and Bankroll plan run on JDLock Live with a free Claude account.</p>
+    <p>Analytics chances are estimates from news and lines it finds online, not guarantees. Parlay chances multiply each leg's estimate, and the book's margin stacks with every leg you add. Lines move, so check the price at your book before betting. The Daily Drop, Locks and Top edges refresh every morning at 10 AM Eastern. Live searches on Bet finder and Bankroll plan run on JDLock Live with a free Claude account.</p>
     <p>For entertainment only. Must be 21+ (18+ where allowed) and in a state where sports betting is legal. Bet only what you can afford to lose. If gambling stops being fun, call or text 1-800-GAMBLER.</p>
   </div>
 </footer>
@@ -704,7 +704,7 @@ function errMsg(err,what){
 function etNowMin(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return +p.hour*60+ +p.minute}
 function startMin(t){const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([AP])\.?M/i);if(!m)return null;let h=+m[1]%12;if(/p/i.test(m[3]))h+=12;return h*60+(+m[2]||0)}
 function fresh(x){
-  if(x.date&&String(x.date).slice(0,10)!==etKey())return false;
+  if(x.date&&String(x.date).slice(0,10)!==dropKey())return false;
   const sm=startMin(x.start_time);
   if(sm!=null&&sm>=300&&sm<etNowMin())return false;
   return true;
@@ -764,10 +764,10 @@ function renderLocks(r,when){
 let PICKS=null;
 function loadCached(){
   const r=PICKS&&PICKS.locks;
-  if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop right after midnight Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
+  if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop at 10 AM Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
   const sp=$('lSport').value.toLowerCase();
   renderLocks(sp==='any'?r:{...r,locks:r.locks.filter(x=>String(x.sport||'').toLowerCase()===sp)},PICKS.updated);
-  if(PICKS.day!==etKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
+  if(PICKS.day!==dropKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
 }
 $('lSport').addEventListener('input',loadCached);
 const LOCK_GROUPS=[['NBA'],['NFL','College football'],['NHL','College basketball'],['Soccer','Tennis','MLB','UFC','Golf','Cricket','Darts','Esports','any other sport with games today']];
@@ -846,7 +846,7 @@ function renderEdges(r,when){
   renderSrc(r&&r.sources,'eSrc');
   $('eMsg').textContent=(list.length?`Top ${list.length} edges today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'')+(eHid>0?` Hid ${eHid} that already started or weren\u2019t for today.`:'');
 }
-try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop right after midnight Eastern. Check back soon.</p>'}
+try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop at 10 AM Eastern. Check back soon.</p>'}
 $('eGo').addEventListener('click',async()=>{
   if(!sample){$('eMsg').textContent='Analytics searches aren’t available in this view. Open the page on claude.ai while signed in.';return}
   const prompt=`Today is ${today()} (US Eastern time). Find today's best-value single bets across every sport with games today that have not started (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other sport with games or matches today).
@@ -963,11 +963,13 @@ bets must have exactly ${cnt} items and the stakes must add up to ${amt}.`;
 });
 /* The Daily Drop */
 const etKey=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const RESET_H=10;
+const dropKey=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(Date.now()-RESET_H*3600e3));
 function tick(){
   const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
-  const left=86400-(+p.hour*3600+ +p.minute*60+ +p.second);
+  const now=+p.hour*3600+ +p.minute*60+ +p.second;const left=((RESET_H*3600-now)%86400+86400)%86400||86400;
   $('dClock').textContent='New drop in '+Math.floor(left/3600)+'h '+String(Math.floor(left%3600/60)).padStart(2,'0')+'m';
-  if(dayShown&&dayShown!==etKey())loadDrop();
+  if(dayShown&&dayShown!==dropKey())loadDrop();
 }
 let dayShown=null,db=null;
 const inRange=(o,lo,hi)=>o!=null&&o>=lo&&o<=hi;
@@ -998,7 +1000,7 @@ function emptyDrop(msg){
   $('dSrc').innerHTML='';$('dGo').hidden=true;$('dMsg').textContent=msg;
 }
 async function loadDrop(){
-  const key=etKey();dayShown=key;
+  const key=dropKey();dayShown=key;
   try{const res=await fetch('data/picks.json?v='+Date.now(),{cache:'no-store'});if(res.ok)PICKS=await res.json()}catch(e){}
   loadCached();
   renderHands();
@@ -1013,7 +1015,7 @@ async function loadDrop(){
     }catch(e){}
   }
   if(local){renderDrop(local,false);return}
-  emptyDrop('Today’s card drops right after midnight Eastern. Check back soon.');
+  emptyDrop('Today’s card drops at 10 AM Eastern. Check back soon.');
 }
 $('dGo').addEventListener('click',async()=>{
   if(!sample)return;
@@ -1062,15 +1064,15 @@ function renderHands(){
   hfChips('hfAmt','amt',HF.amt,v=>'$'+v);
   hfChips('hfMix','mix',HF.mix,v=>v);
   if(!h){
-    ['hfOddsOut','hfLegsOut'].forEach(id=>{$(id).innerHTML='<p class="ph">Hands-free picks drop right after midnight Eastern.</p>'});
-    $('hfPOut').innerHTML='<p class="empty">Hands-free plans drop right after midnight Eastern. Check back soon.</p>';$('hfPMsg').textContent='';$('hfPSrc').innerHTML='';return}
+    ['hfOddsOut','hfLegsOut'].forEach(id=>{$(id).innerHTML='<p class="ph">Hands-free picks drop at 10 AM Eastern.</p>'});
+    $('hfPOut').innerHTML='<p class="empty">Hands-free plans drop at 10 AM Eastern. Check back soon.</p>';$('hfPMsg').textContent='';$('hfPSrc').innerHTML='';return}
   const s=hfFind(h.singles,x=>String(x.target).replace('−','-')===hfSel.odds);
   dropCard($('hfOddsOut'),s&&s.pick,-100000,100000,1);
   const p=hfFind(h.parlays,x=>String(x.legs_count)===hfSel.legs);
   dropCard($('hfLegsOut'),p&&p.pick,-100000,100000,+hfSel.legs);
   const pl=hfFind(h.plans,x=>String(x.amount)===hfSel.amt&&String(x.mix).toLowerCase()===hfSel.mix.toLowerCase());
   renderPlan(pl?{bets:pl.bets,sources:h.sources,note:pl.note}:{note:'No plan for that choice today.'},+hfSel.amt,h.updated||PICKS.updated,{out:'hfPOut',src:'hfPSrc',msg:'hfPMsg'});
-  $('hfMsg').textContent=PICKS.day!==etKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(h.updated||PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
+  $('hfMsg').textContent=PICKS.day!==dropKey()?'These are the picks from '+PICKS.day+'. Today’s are on their way.':'Built '+(h.updated||PICKS.updated||'overnight')+' ET. Check each line at your book before betting.';
 }
 }
 </script>

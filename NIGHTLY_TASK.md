@@ -5,14 +5,16 @@ These are the instructions for the scheduled task that refreshes JDLock every mo
 ## Steps
 
 1. Work out today's date in US Eastern time (`TZ=America/New_York date +%F`). Every pick is for games or matches on that date that have not started yet.
-2. Research with web search. Take your time and use many sources, not one: BettingPros (prop odds, projections and hit rates), Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, Linemate, StatMuse, ESPN and league game logs, and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Cover every sport in season: NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and anything else with events today. Check injury reports. Use the best available price for each leg and name the book.
-3. Only use games or matches scheduled for today's Eastern date that have not started yet. Search results often show yesterday's games, so confirm each game's date on a schedule page (ESPN, the league site or the sportsbook) and put it in the `date` field. Give `start_time` as a clock time like `7:30 PM ET` so the site can hide games once they start.
-4. For every leg, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement. Be realistic: most real edges are a few points.
-5. Write `data/picks.json` in exactly the format below.
-6. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
-7. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
+2. **Prices must come from licensed US sportsbooks only:** DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, Fanatics, BetRivers, Hard Rock Bet or bet365. Never use prediction markets (Kalshi, Polymarket, Novig and the like), offshore books (BUSR, Bovada, BetOnline and the like), or "consensus" or model numbers from pick sites as the price. Pick sites are fine for research, but the odds you publish must be a real line at a named book, ideally confirmed on that book's page or ESPN's odds pages (https://www.espn.com/nba/odds, /nhl/odds, /nfl/odds, /mens-college-basketball/odds, which show DraftKings lines). Every pick, lock, edge and plan bet names exactly one of those books in `book`. If a parlay's legs are priced at different books, price the whole parlay at one book.
+3. **Check every player and game:** before using a player prop, confirm on the team's current roster or the league's injury report that the player is on one of the two teams in that game and is expected to play. Write `game` as "Away at Home" using the real matchup from today's schedule. Never mix up which team a player is on.
+4. Research with web search. Take your time and use many sources, not one: BettingPros (prop odds, projections and hit rates), Action Network, Covers, OddsShark, Rotowire, Props.cash, Outlier, Linemate, StatMuse, ESPN and league game logs, and the sportsbooks' own pages (DraftKings, FanDuel, BetMGM, Caesars). Cover every sport in season: NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and anything else with events today. Check injury reports. Use the best available price for each leg and name the book.
+5. Only use games or matches scheduled for today's Eastern date that have not started yet. Search results often show yesterday's games, so confirm each game's date on a schedule page (ESPN, the league site or the sportsbook) and put it in the `date` field. Give `start_time` as a clock time like `7:30 PM ET` so the site can hide games once they start.
+6. For every leg, estimate the true probability it wins from matchup, injuries, form, rest, usage and line movement. Be realistic: most real edges are a few points.
+7. Write `data/picks.json` in exactly the format below.
+8. Run `python3 scripts/check_picks.py`. If it prints FAIL, fix every problem it lists and run it again. Never commit a file that fails.
+9. Commit with the message `Picks for YYYY-MM-DD` and push to `main`.
 
-If fewer than 20 props truly qualify as locks, list only the ones that do; never loosen the rules to fill the list.
+Locks: BettingPros, Props.cash, Linemate and Outlier list player hit rates over the last 10 and 20 games; start there and check them against game logs. Lower alternate lines on stars (for example over 3.5 rebounds for a 9-rebound player) at -200 to -600 are often where locks are. Aim for at least 10. If fewer truly qualify, list only the ones that do; never loosen the rules to fill the list.
 
 ## What goes in each section
 

@@ -53,6 +53,21 @@ def prob(v, where):
     return p
 
 
+BOOKS = ("draftkings", "fanduel", "betmgm", "caesars", "espn bet", "thescore bet", "fanatics", "betrivers", "hard rock", "bet365")
+
+
+def check_book(x, where):
+    """Prices must come from a licensed US sportsbook, not prediction markets, offshore books or consensus numbers."""
+    raw = str(x.get("book", "")).strip()
+    names = [n.strip().lower() for n in raw.replace("&", "/").replace(",", "/").split("/") if n.strip()]
+    if not names:
+        bad(f"{where}: missing book")
+        return
+    for n in names:
+        if not any(n.startswith(bk) or bk in n for bk in BOOKS):
+            bad(f"{where}: book '{n}' is not an allowed US sportsbook (use DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, Fanatics, BetRivers, Hard Rock Bet or bet365)")
+
+
 def check_date(x, where):
     if str(x.get("date", ""))[:10] != today:
         bad(f"{where}: date must be today's Eastern date {today}, got '{x.get('date')}' (check the schedule; search results often show yesterday's games)")
@@ -110,6 +125,7 @@ for slot, lo, hi, n in (() if drop is None else (("play", -120, 120, 1), ("homer
     if not isinstance(pick, dict):
         bad(f"drop.{slot} is missing")
         continue
+    check_book(pick, f"drop.{slot}")
     total = check_legs(pick.get("legs"), f"drop.{slot}", n)
     if total is not None and lo is not None and not lo <= total <= hi:
         bad(f"drop.{slot}: combined odds {total:+d} must be between {lo:+d} and {hi:+d}")
@@ -132,6 +148,7 @@ seen = set()
 for i, x in enumerate(locks):
     w = f"lock {i + 1} ({x.get('player', '?')})"
     check_date(x, w)
+    check_book(x, w)
     for k in ("player", "sport", "prop", "game", "book", "hit"):
         if not str(x.get(k, "")).strip():
             bad(f"{w}: missing {k}")
@@ -161,6 +178,7 @@ if not ONLY_LOCKS and not 10 <= len(edges) <= 20:
 for i, x in enumerate(edges):
     w = f"edge {i + 1} ({x.get('selection', '?')})"
     check_date(x, w)
+    check_book(x, w)
     for k in ("selection", "sport", "game", "market", "book", "reason"):
         if not str(x.get(k, "")).strip():
             bad(f"{w}: missing {k}")
@@ -186,6 +204,7 @@ for t in (() if ONLY_LOCKS else ("-110", "+100", "+150", "+200", "+300")):
     if not x:
         bad(f"handsfree.singles: missing target {t}")
         continue
+    check_book(x.get("pick") or {}, f"handsfree single {t}")
     total = check_legs((x.get("pick") or {}).get("legs"), f"handsfree single {t}", 1)
     if total is not None and abs(dec(total) / dec(odds(t)) - 1) > 0.12:
         bad(f"handsfree single {t}: odds {total:+d} are too far from the target")
@@ -197,6 +216,7 @@ for n in (() if ONLY_LOCKS else ("2", "3", "4")):
     if not x:
         bad(f"handsfree.parlays: missing {n}-leg parlay")
         continue
+    check_book(x.get("pick") or {}, f"handsfree {n}-leg parlay")
     check_legs((x.get("pick") or {}).get("legs"), f"handsfree {n}-leg parlay", int(n))
 plans = {(str(x.get("amount")), str(x.get("mix", "")).lower()): x for x in hf.get("plans") or []}
 for amt in (() if ONLY_LOCKS else ("25", "50", "100")):
@@ -221,6 +241,7 @@ for amt in (() if ONLY_LOCKS else ("25", "50", "100")):
             bad(f"{w}: one bet is over {int(cap * 100)}% of the amount")
         for k, b in enumerate(bets):
             check_legs(b.get("legs"), f"{w} bet {k + 1}")
+            check_book(b, f"{w} bet {k + 1}")
             if b.get("risk") not in ("Low", "Medium", "High"):
                 bad(f"{w} bet {k + 1}: risk must be Low, Medium or High")
 if hf and not ONLY_LOCKS:

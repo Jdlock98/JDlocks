@@ -1,6 +1,6 @@
 {
   "day": "2026-12-18",
-  "updated": "9:45 AM",
+  "updated": "12:50 PM",
   "drop": {
     "play": {
       "legs": [
@@ -104,22 +104,219 @@
     ]
   },
   "locks": {
-    "locks": [],
-    "sources": [
+    "locks": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
-        "url": "https://espn.com/nba/odds"
+        "player": "Victor Wembanyama",
+        "team": "Spurs",
+        "sport": "NBA",
+        "prop": "Over 24.5 points",
+        "game": "Bulls at Spurs",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-500",
+        "book": "bet365",
+        "hit": "10/10",
+        "hit_rate": 1.0,
+        "games": 10
       },
       {
-        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
+        "player": "Alperen Sengun",
+        "team": "Rockets",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Rockets at Grizzlies",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-556",
+        "book": "bet365",
+        "hit": "10/10",
+        "hit_rate": 1.0,
+        "games": 10
       },
       {
-        "title": "Dimers NBA best bets Dec 18, 2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
+        "player": "Shai Gilgeous-Alexander",
+        "team": "Thunder",
+        "sport": "NBA",
+        "prop": "Over 24.5 points",
+        "game": "Thunder at Hornets",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-455",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Karl-Anthony Towns",
+        "team": "Knicks",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Knicks at Wizards",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-455",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Desmond Bane",
+        "team": "Magic",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Magic at Nets",
+        "date": "2026-12-18",
+        "start_time": "7:30 PM ET",
+        "odds": "-400",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Zion Williamson",
+        "team": "Pelicans",
+        "sport": "NBA",
+        "prop": "Over 19.5 points",
+        "game": "Kings at Pelicans",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-313",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Stephon Castle",
+        "team": "Spurs",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Bulls at Spurs",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-250",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "AJ Dybantsa",
+        "team": "Wizards",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Knicks at Wizards",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-250",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Brandin Podziemski",
+        "team": "Warriors",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Warriors at Raptors",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-556",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Miles Bridges",
+        "team": "Suns",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Suns at Bucks",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-455",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Derrick White",
+        "team": "Celtics",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Jazz at Celtics",
+        "date": "2026-12-18",
+        "start_time": "7:30 PM ET",
+        "odds": "-556",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Jabari Smith Jr.",
+        "team": "Rockets",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Rockets at Grizzlies",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-370",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Jakob Poeltl",
+        "team": "Raptors",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Warriors at Raptors",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-333",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Davion Mitchell",
+        "team": "Heat",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Clippers at Heat",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-323",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
       }
     ],
-    "note": "No locks today: prop lines with verified 90% hit rates could not be confirmed against game logs at a licensed book before the 10 AM deadline."
+    "sources": [
+      {
+        "title": "Statz.ai NBA hit rates (last 10 games)",
+        "url": "https://statz.ai/nba/hit-rates"
+      },
+      {
+        "title": "Statz.ai NBA prop search (bet365 alt points prices)",
+        "url": "https://statz.ai/nba/nba-props"
+      },
+      {
+        "title": "TalkBasket: NBA injury report for Friday, December 18",
+        "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
+      }
+    ],
+    "note": "Alternate points lines at bet365, hit in 9 or 10 of each player's last 10 games; anyone on the injury report was left out. Check the price before betting, since alt lines move."
   },
   "edges": {
     "edges": [

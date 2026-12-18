@@ -1,163 +1,105 @@
 {
-  "day": "2026-12-17",
-  "updated": "9:21 AM",
+  "day": "2026-12-18",
+  "updated": "9:45 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Mavericks +5.5",
+          "selection": "Timberwolves -1.5",
           "sport": "NBA",
-          "game": "Mavericks at 76ers",
-          "date": "2026-12-17",
-          "start_time": "7:00 PM ET",
+          "game": "Lakers at Timberwolves",
+          "date": "2026-12-18",
+          "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-107",
-          "estimated_probability": 0.56
+          "odds": "-102",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "Novig",
-      "reasoning": "Dimers' model makes Dallas a 58.7% cover at +5.5, and Philadelphia is expected to be without Jaylen Brown. Several handicappers have Dallas winning outright, so getting more than five points at -107 is the best near-even price on the board."
+      "book": "DraftKings",
+      "reasoning": "Minnesota is 20-8 and models make the Wolves about a 58% winner at home against the Lakers. Laying only 1.5 points at -102 is the best near-even price on the board."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Mavericks +5.5",
+          "selection": "Wizards ML",
           "sport": "NBA",
-          "game": "Mavericks at 76ers",
-          "date": "2026-12-17",
+          "game": "Knicks at Wizards",
+          "date": "2026-12-18",
           "start_time": "7:00 PM ET",
+          "market": "Moneyline",
+          "odds": "+216",
+          "estimated_probability": 0.35
+        },
+        {
+          "selection": "Timberwolves -1.5",
+          "sport": "NBA",
+          "game": "Lakers at Timberwolves",
+          "date": "2026-12-18",
+          "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-107",
-          "estimated_probability": 0.56
-        },
-        {
-          "selection": "Nikola Jokic over 9.5 assists",
-          "sport": "NBA",
-          "game": "Hawks at Nuggets",
-          "date": "2026-12-17",
-          "start_time": "9:00 PM ET",
-          "market": "Player assists",
-          "odds": "+113",
-          "estimated_probability": 0.51
-        },
-        {
-          "selection": "Lightning -1.5",
-          "sport": "NHL",
-          "game": "Flames at Lightning",
-          "date": "2026-12-17",
-          "start_time": "7:00 PM ET",
-          "market": "Puck line",
-          "odds": "+115",
-          "estimated_probability": 0.48
+          "odds": "-102",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "Novig / Kalshi / Consensus (UltimateCapper)",
-      "reasoning": "Three legs we rate as positive value: Dallas with the points, Jokic double-digit assists, and Tampa Bay winning by two at home against Calgary. Together they pay about +790."
+      "book": "DraftKings",
+      "reasoning": "Washington at home on the moneyline, where models rate them a live dog against a 7.5-point spread, paired with our Play of the Day. Pays about +526 at DraftKings."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Mavericks +5.5",
+          "selection": "Raptors ML",
           "sport": "NBA",
-          "game": "Mavericks at 76ers",
-          "date": "2026-12-17",
+          "game": "Warriors at Raptors",
+          "date": "2026-12-18",
           "start_time": "7:00 PM ET",
-          "market": "Spread",
-          "odds": "-107",
+          "market": "Moneyline",
+          "odds": "-112",
           "estimated_probability": 0.56
         },
         {
-          "selection": "Chargers +10.5",
-          "sport": "NFL",
-          "game": "49ers at Chargers",
-          "date": "2026-12-17",
-          "start_time": "8:15 PM ET",
+          "selection": "Timberwolves -1.5",
+          "sport": "NBA",
+          "game": "Lakers at Timberwolves",
+          "date": "2026-12-18",
+          "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-110",
+          "odds": "-102",
           "estimated_probability": 0.55
         },
         {
-          "selection": "Lightning ML",
-          "sport": "NHL",
-          "game": "Flames at Lightning",
-          "date": "2026-12-17",
-          "start_time": "7:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-245",
-          "estimated_probability": 0.73
+          "selection": "Cincinnati/Alabama over 54.5",
+          "sport": "College football",
+          "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+          "date": "2026-12-18",
+          "start_time": "2:30 PM ET",
+          "market": "Total",
+          "odds": "-110",
+          "estimated_probability": 0.53
         }
       ],
-      "book": "Novig / BUSR / Consensus (Bleacher Nation)",
-      "reasoning": "Dallas +5.5 in the NBA, the Chargers +10.5 on Thursday Night Football after the line fell from 12.5, and Tampa Bay at home on the ice. Three sports, three different games, about +420."
+      "book": "DraftKings",
+      "reasoning": "Raptors at home in a near pick'em models favor, Minnesota -1.5, and the over 54.5 in the afternoon Gasparilla Bowl. Two NBA games and one college football game, all near even money."
     },
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-17-2026-ac"
+        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
       },
       {
-        "title": "Covers NBA moneyline picks Dec 17",
-        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026"
+        "title": "Dimers NBA best bets Dec 18, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "Predictem Trail Blazers at Pacers",
-        "url": "https://www.predictem.com/nba/trail-blazers-at-pacers-odds-pick-nba-thursday-dec-17/"
+        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
+        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
       },
       {
-        "title": "Sports Gambling Podcast NBA picks Dec 17",
-        "url": "https://www.sportsgamblingpodcast.com/2026/12/16/nba-picks-preview-predictions-for-thursday-dec-17th/"
-      },
-      {
-        "title": "Doc's Sports Hawks vs Nuggets",
-        "url": "https://www.docsports.com/free-picks/nba/2026/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026-preview-and-pick.html"
-      },
-      {
-        "title": "Should I Take The Over: Nikola Jokic game log",
-        "url": "https://www.shoulditaketheover.com/nba/players/nikola-jokic/"
-      },
-      {
-        "title": "DataStreak NBA prop hit rates",
-        "url": "https://datastreak.com/nba/props"
-      },
-      {
-        "title": "TheSpread 49ers vs Chargers",
-        "url": "https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/"
-      },
-      {
-        "title": "WagerTalk 49ers vs Chargers",
-        "url": "https://www.wagertalk.com/news/nfl/49ers-vs-chargers-predictions-picks-and-odds-december-17-2026/"
-      },
-      {
-        "title": "BUSR 49ers vs Chargers TNF",
-        "url": "https://www.busr.ag/news/nfl/49ers-vs-chargers-prediction-odds-and-best-bets-tnf-2026"
-      },
-      {
-        "title": "OddsShopper anytime TD picks",
-        "url": "https://www.oddsshopper.com/articles/expert-picks/san-francisco-49ers-vs-los-angeles-chargers-anytime-td-picks-2026-12-17"
-      },
-      {
-        "title": "UltimateCapper NHL picks 12/17/26",
-        "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/"
-      },
-      {
-        "title": "Bleacher Nation Capitals vs Red Wings",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/capitals-vs-red-wings-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Bruins vs Blues",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/bruins-vs-blues-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Hurricanes vs Mammoth",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/hurricanes-vs-mammoth-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Lightning vs Flames",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/lightning-vs-flames-nhl-best-bets-odds-prediction-and-pick-dec-17/"
+        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
+        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
       }
     ]
   },
@@ -165,270 +107,178 @@
     "locks": [],
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-17-2026-ac"
+        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
       },
       {
-        "title": "Covers NBA moneyline picks Dec 17",
-        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026"
-      },
-      {
-        "title": "Predictem Trail Blazers at Pacers",
-        "url": "https://www.predictem.com/nba/trail-blazers-at-pacers-odds-pick-nba-thursday-dec-17/"
-      },
-      {
-        "title": "Sports Gambling Podcast NBA picks Dec 17",
-        "url": "https://www.sportsgamblingpodcast.com/2026/12/16/nba-picks-preview-predictions-for-thursday-dec-17th/"
-      },
-      {
-        "title": "Doc's Sports Hawks vs Nuggets",
-        "url": "https://www.docsports.com/free-picks/nba/2026/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026-preview-and-pick.html"
-      },
-      {
-        "title": "Should I Take The Over: Nikola Jokic game log",
-        "url": "https://www.shoulditaketheover.com/nba/players/nikola-jokic/"
-      },
-      {
-        "title": "DataStreak NBA prop hit rates",
-        "url": "https://datastreak.com/nba/props"
+        "title": "Dimers NBA best bets Dec 18, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       }
     ],
-    "note": "No props were published today: we could not confirm a 90%+ hit rate against game logs for any -200 to -600 prop in time, so the list is empty rather than loosening the rules."
+    "note": "No locks today: prop lines with verified 90% hit rates could not be confirmed against game logs at a licensed book before the 10 AM deadline."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Mavericks +5.5",
+        "selection": "Timberwolves -1.5",
         "sport": "NBA",
-        "game": "Mavericks at 76ers",
-        "date": "2026-12-17",
-        "start_time": "7:00 PM ET",
+        "game": "Lakers at Timberwolves",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
         "market": "Spread",
-        "odds": "-107",
-        "estimated_probability": 0.56,
-        "book": "Novig",
-        "reason": "Dimers makes Dallas +5.5 a 58.7% cover with Jaylen Brown not expected for Philadelphia."
-      },
-      {
-        "selection": "Nikola Jokic over 9.5 assists",
-        "sport": "NBA",
-        "game": "Hawks at Nuggets",
-        "date": "2026-12-17",
-        "start_time": "9:00 PM ET",
-        "market": "Player assists",
-        "odds": "+113",
-        "estimated_probability": 0.51,
-        "book": "Kalshi",
-        "reason": "Jokic has 10+ assists in 5 of his last 10 and Dimers’ model has it at 57%, against a 47-cent price."
-      },
-      {
-        "selection": "Christian Braun over 5.5 rebounds",
-        "sport": "NBA",
-        "game": "Hawks at Nuggets",
-        "date": "2026-12-17",
-        "start_time": "9:00 PM ET",
-        "market": "Player rebounds",
-        "odds": "+170",
-        "estimated_probability": 0.41,
-        "book": "Kalshi",
-        "reason": "Dimers flags an 8-point edge; Braun's minutes are steady and Atlanta gives up offensive boards."
-      },
-      {
-        "selection": "Nuggets ML",
-        "sport": "NBA",
-        "game": "Hawks at Nuggets",
-        "date": "2026-12-17",
-        "start_time": "9:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-178",
-        "estimated_probability": 0.67,
-        "book": "Polymarket",
-        "reason": "Denver at home with Jokic rolling; Dimers' model has the Nuggets at 69.5%."
-      },
-      {
-        "selection": "Mammoth +1.5",
-        "sport": "NHL",
-        "game": "Hurricanes at Mammoth",
-        "date": "2026-12-17",
-        "start_time": "9:00 PM ET",
-        "market": "Puck line",
-        "odds": "-145",
-        "estimated_probability": 0.62,
-        "book": "Consensus (UltimateCapper)",
-        "reason": "Utah at home with the extra goal covers most one-goal results against a Carolina team on the road."
-      },
-      {
-        "selection": "Chargers +10.5",
-        "sport": "NFL",
-        "game": "49ers at Chargers",
-        "date": "2026-12-17",
-        "start_time": "8:15 PM ET",
-        "market": "Spread",
-        "odds": "-110",
+        "odds": "-102",
+        "book": "DraftKings",
         "estimated_probability": 0.55,
-        "book": "BUSR",
-        "reason": "The line has dropped from 12.5 to 10.5, and a big number in a divisional-style rivalry spot leaves room for a backdoor."
+        "reason": "Minnesota is 20-8 at home-court strength and models make them about a 58% winner, so a 1.5-point spread near even money is underpriced."
       },
       {
-        "selection": "Omarion Hampton anytime TD",
-        "sport": "NFL",
-        "game": "49ers at Chargers",
-        "date": "2026-12-17",
-        "start_time": "8:15 PM ET",
-        "market": "Anytime touchdown",
-        "odds": "+125",
-        "estimated_probability": 0.47,
-        "book": "BetMGM",
-        "reason": "Hampton gets the Chargers' goal-line work and +125 implies only 44%."
-      },
-      {
-        "selection": "LeBron James over 6.5 assists",
+        "selection": "Wizards ML",
         "sport": "NBA",
-        "game": "Mavericks at 76ers",
-        "date": "2026-12-17",
+        "game": "Knicks at Wizards",
+        "date": "2026-12-18",
         "start_time": "7:00 PM ET",
-        "market": "Player assists",
-        "odds": "+120",
-        "estimated_probability": 0.48,
-        "book": "ESPN BET",
-        "reason": "LeBron has the ball in his hands with Brown out and +120 undersells his assist floor."
+        "market": "Moneyline",
+        "odds": "+216",
+        "book": "DraftKings",
+        "estimated_probability": 0.35,
+        "reason": "Models give Washington well over 50% to cover +4.5, which makes a home upset more likely than +216 implies."
       },
       {
-        "selection": "Oilers ML",
-        "sport": "NHL",
-        "game": "Stars at Oilers",
-        "date": "2026-12-17",
+        "selection": "Raptors ML",
+        "sport": "NBA",
+        "game": "Warriors at Raptors",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-112",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Home team at a near pick'em price that projection models rate closer to 57%."
+      },
+      {
+        "selection": "Rockets -3.5",
+        "sport": "NBA",
+        "game": "Rockets at Grizzlies",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-112",
+        "book": "DraftKings",
+        "estimated_probability": 0.555,
+        "reason": "Houston (20-7) projects as a 66% winner, so laying 3.5 at -112 carries a few points of value."
+      },
+      {
+        "selection": "Alabama ML",
+        "sport": "College football",
+        "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+        "date": "2026-12-18",
+        "start_time": "2:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-800",
+        "book": "FanDuel",
+        "estimated_probability": 0.91,
+        "reason": "Alabama is a 91% winner in numberFire's projection against a Cincinnati side catching double digits."
+      },
+      {
+        "selection": "Bucks ML",
+        "sport": "NBA",
+        "game": "Suns at Bucks",
+        "date": "2026-12-18",
         "start_time": "8:00 PM ET",
         "market": "Moneyline",
-        "odds": "-111",
-        "estimated_probability": 0.55,
-        "book": "Consensus (UltimateCapper)",
-        "reason": "Edmonton at home at near even money against Dallas is a fair spot to back the Oilers."
+        "odds": "+190",
+        "book": "DraftKings",
+        "estimated_probability": 0.365,
+        "reason": "Models like Milwaukee with the points at home, and +190 slightly underrates their win chance."
       },
       {
-        "selection": "Lightning ML",
-        "sport": "NHL",
-        "game": "Flames at Lightning",
-        "date": "2026-12-17",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-245",
-        "estimated_probability": 0.73,
-        "book": "Consensus (Bleacher Nation)",
-        "reason": "Tampa Bay is 4-0 at -245 or shorter and Calgary has struggled on the road."
-      },
-      {
-        "selection": "Bruins ML",
-        "sport": "NHL",
-        "game": "Blues at Bruins",
-        "date": "2026-12-17",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-128",
-        "estimated_probability": 0.58,
-        "book": "Consensus (Bleacher Nation)",
-        "reason": "Boston at home at -128 against a Blues team that has been leaky defensively."
-      },
-      {
-        "selection": "Kraken ML",
-        "sport": "NHL",
-        "game": "Kraken at Blue Jackets",
-        "date": "2026-12-17",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+149",
-        "estimated_probability": 0.42,
-        "book": "Consensus (UltimateCapper)",
-        "reason": "Seattle at +149 is priced like a clear underdog in a near coin-flip matchup in Columbus."
-      },
-      {
-        "selection": "Trail Blazers ML",
+        "selection": "Thunder ML",
         "sport": "NBA",
-        "game": "Trail Blazers at Pacers",
-        "date": "2026-12-17",
+        "game": "Thunder at Hornets",
+        "date": "2026-12-18",
         "start_time": "7:00 PM ET",
         "market": "Moneyline",
-        "odds": "-117",
-        "estimated_probability": 0.55,
-        "book": "Polymarket",
-        "reason": "Indiana is without Haliburton, which outweighs Portland's own injury losses."
+        "odds": "-172",
+        "book": "DraftKings",
+        "estimated_probability": 0.65,
+        "reason": "Thunder project as a solid road favorite against an 8-17 Charlotte team."
+      },
+      {
+        "selection": "Thunder/Hornets under 213.5",
+        "sport": "NBA",
+        "game": "Thunder at Hornets",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-112",
+        "book": "DraftKings",
+        "estimated_probability": 0.545,
+        "reason": "Two of the lowest totals on the board; slower pace and OKC's defense favor the under."
+      },
+      {
+        "selection": "Bulls ML",
+        "sport": "NBA",
+        "game": "Bulls at Spurs",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+444",
+        "book": "DraftKings",
+        "estimated_probability": 0.2,
+        "reason": "Models make Chicago a cover favorite at +12.5, so a small value case exists on the moneyline long shot."
+      },
+      {
+        "selection": "Jazz ML",
+        "sport": "NBA",
+        "game": "Jazz at Celtics",
+        "date": "2026-12-18",
+        "start_time": "7:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+449",
+        "book": "DraftKings",
+        "estimated_probability": 0.195,
+        "reason": "Boston laying 13.5 looks inflated per models, leaving thin value on the Jazz long shot."
+      },
+      {
+        "selection": "Clippers ML",
+        "sport": "NBA",
+        "game": "Clippers at Heat",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+360",
+        "book": "DraftKings",
+        "estimated_probability": 0.23,
+        "reason": "Miami -11.5 rates a bit high in projections, giving small value on Clippers +360."
       }
     ],
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-17-2026-ac"
+        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
       },
       {
-        "title": "Covers NBA moneyline picks Dec 17",
-        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026"
+        "title": "Dimers NBA best bets Dec 18, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "Predictem Trail Blazers at Pacers",
-        "url": "https://www.predictem.com/nba/trail-blazers-at-pacers-odds-pick-nba-thursday-dec-17/"
+        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
+        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
       },
       {
-        "title": "Sports Gambling Podcast NBA picks Dec 17",
-        "url": "https://www.sportsgamblingpodcast.com/2026/12/16/nba-picks-preview-predictions-for-thursday-dec-17th/"
-      },
-      {
-        "title": "Doc's Sports Hawks vs Nuggets",
-        "url": "https://www.docsports.com/free-picks/nba/2026/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026-preview-and-pick.html"
-      },
-      {
-        "title": "Should I Take The Over: Nikola Jokic game log",
-        "url": "https://www.shoulditaketheover.com/nba/players/nikola-jokic/"
-      },
-      {
-        "title": "DataStreak NBA prop hit rates",
-        "url": "https://datastreak.com/nba/props"
-      },
-      {
-        "title": "TheSpread 49ers vs Chargers",
-        "url": "https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/"
-      },
-      {
-        "title": "WagerTalk 49ers vs Chargers",
-        "url": "https://www.wagertalk.com/news/nfl/49ers-vs-chargers-predictions-picks-and-odds-december-17-2026/"
-      },
-      {
-        "title": "BUSR 49ers vs Chargers TNF",
-        "url": "https://www.busr.ag/news/nfl/49ers-vs-chargers-prediction-odds-and-best-bets-tnf-2026"
-      },
-      {
-        "title": "OddsShopper anytime TD picks",
-        "url": "https://www.oddsshopper.com/articles/expert-picks/san-francisco-49ers-vs-los-angeles-chargers-anytime-td-picks-2026-12-17"
-      },
-      {
-        "title": "UltimateCapper NHL picks 12/17/26",
-        "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/"
-      },
-      {
-        "title": "Bleacher Nation Capitals vs Red Wings",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/capitals-vs-red-wings-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Bruins vs Blues",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/bruins-vs-blues-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Hurricanes vs Mammoth",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/hurricanes-vs-mammoth-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Lightning vs Flames",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/lightning-vs-flames-nhl-best-bets-odds-prediction-and-pick-dec-17/"
+        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
+        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
       }
     ],
-    "note": "NHL prices are consensus numbers from preview sites; shop for the best line before betting."
+    "note": "NBA prices are DraftKings lines via ESPN; Alabama moneyline from FanDuel. NHL lines were not posted at licensed books when checked."
   },
   "handsfree": {
     "singles": [
@@ -437,19 +287,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Chargers +10.5",
-              "sport": "NFL",
-              "game": "49ers at Chargers",
-              "date": "2026-12-17",
-              "start_time": "8:15 PM ET",
-              "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.55
+              "selection": "Raptors ML",
+              "sport": "NBA",
+              "game": "Warriors at Raptors",
+              "date": "2026-12-18",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-112",
+              "estimated_probability": 0.56
             }
           ],
-          "book": "BUSR",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "The spread fell two points and the Chargers get 10.5 at home."
+          "reasoning": "Home pick'em that projection models rate about 56-57%."
         }
       },
       {
@@ -457,19 +307,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Nikola Jokic over 9.5 assists",
+              "selection": "Timberwolves -1.5",
               "sport": "NBA",
-              "game": "Hawks at Nuggets",
-              "date": "2026-12-17",
-              "start_time": "9:00 PM ET",
-              "market": "Player assists",
-              "odds": "+113",
-              "estimated_probability": 0.51
+              "game": "Lakers at Timberwolves",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
+              "market": "Spread",
+              "odds": "-102",
+              "estimated_probability": 0.55
             }
           ],
-          "book": "Kalshi",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Jokic has reached 10 assists in 5 of his last 10, and Dimers’ model has it at 57% against a 47% price."
+          "reasoning": "Play of the Day: Wolves lay just 1.5 at home."
         }
       },
       {
@@ -477,19 +327,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Kraken ML",
-              "sport": "NHL",
-              "game": "Kraken at Blue Jackets",
-              "date": "2026-12-17",
+              "selection": "Hornets ML",
+              "sport": "NBA",
+              "game": "Thunder at Hornets",
+              "date": "2026-12-18",
               "start_time": "7:00 PM ET",
               "market": "Moneyline",
-              "odds": "+149",
-              "estimated_probability": 0.42
+              "odds": "+145",
+              "estimated_probability": 0.4
             }
           ],
-          "book": "Consensus (UltimateCapper)",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Seattle is priced like a clear underdog in a game that looks close to a coin flip."
+          "reasoning": "Home dog in a low-total game, where upsets are likelier; closest fair price to +150."
         }
       },
       {
@@ -497,19 +347,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Christian Braun over 5.5 rebounds",
+              "selection": "Bucks ML",
               "sport": "NBA",
-              "game": "Hawks at Nuggets",
-              "date": "2026-12-17",
-              "start_time": "9:00 PM ET",
-              "market": "Player rebounds",
-              "odds": "+170",
-              "estimated_probability": 0.41
+              "game": "Suns at Bucks",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+190",
+              "estimated_probability": 0.365
             }
           ],
-          "book": "Kalshi",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Braun's rebounds over carries an 8-point model edge."
+          "reasoning": "Models like Milwaukee with the points, and +190 is a slight underprice."
         }
       },
       {
@@ -517,19 +367,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Keenan Allen anytime TD",
-              "sport": "NFL",
-              "game": "49ers at Chargers",
-              "date": "2026-12-17",
-              "start_time": "8:15 PM ET",
-              "market": "Anytime touchdown",
-              "odds": "+275",
-              "estimated_probability": 0.28
+              "selection": "Kings ML",
+              "sport": "NBA",
+              "game": "Kings at Pelicans",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+268",
+              "estimated_probability": 0.275
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Allen is a red-zone target for San Francisco and +275 implies only about 27%."
+          "reasoning": "Closest priced long shot to +300; high total adds variance for the dog."
         }
       }
     ],
@@ -539,29 +389,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Nuggets ML",
+              "selection": "Timberwolves -1.5",
               "sport": "NBA",
-              "game": "Hawks at Nuggets",
-              "date": "2026-12-17",
-              "start_time": "9:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-178",
-              "estimated_probability": 0.67
+              "game": "Lakers at Timberwolves",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
+              "market": "Spread",
+              "odds": "-102",
+              "estimated_probability": 0.55
             },
             {
-              "selection": "Lightning ML",
-              "sport": "NHL",
-              "game": "Flames at Lightning",
-              "date": "2026-12-17",
+              "selection": "Raptors ML",
+              "sport": "NBA",
+              "game": "Warriors at Raptors",
+              "date": "2026-12-18",
               "start_time": "7:00 PM ET",
               "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.73
+              "odds": "-112",
+              "estimated_probability": 0.56
             }
           ],
-          "book": "Polymarket / Consensus (Bleacher Nation)",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Two home favorites we rate above their prices."
+          "reasoning": "Our two best near-even NBA edges from different games."
         }
       },
       {
@@ -569,39 +419,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Mavericks +5.5",
+              "selection": "Raptors ML",
               "sport": "NBA",
-              "game": "Mavericks at 76ers",
-              "date": "2026-12-17",
+              "game": "Warriors at Raptors",
+              "date": "2026-12-18",
               "start_time": "7:00 PM ET",
-              "market": "Spread",
-              "odds": "-107",
+              "market": "Moneyline",
+              "odds": "-112",
               "estimated_probability": 0.56
             },
             {
-              "selection": "Chargers +10.5",
-              "sport": "NFL",
-              "game": "49ers at Chargers",
-              "date": "2026-12-17",
-              "start_time": "8:15 PM ET",
+              "selection": "Timberwolves -1.5",
+              "sport": "NBA",
+              "game": "Lakers at Timberwolves",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-110",
+              "odds": "-102",
               "estimated_probability": 0.55
             },
             {
-              "selection": "Lightning ML",
-              "sport": "NHL",
-              "game": "Flames at Lightning",
-              "date": "2026-12-17",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.73
+              "selection": "Cincinnati/Alabama over 54.5",
+              "sport": "College football",
+              "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+              "date": "2026-12-18",
+              "start_time": "2:30 PM ET",
+              "market": "Total",
+              "odds": "-110",
+              "estimated_probability": 0.53
             }
           ],
-          "book": "Novig / BUSR / Consensus (Bleacher Nation)",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Our Lay of the Day across NBA, NFL and NHL."
+          "reasoning": "The Lay of the Day across NBA and college football."
         }
       },
       {
@@ -609,49 +459,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Mavericks +5.5",
+              "selection": "Raptors ML",
               "sport": "NBA",
-              "game": "Mavericks at 76ers",
-              "date": "2026-12-17",
+              "game": "Warriors at Raptors",
+              "date": "2026-12-18",
               "start_time": "7:00 PM ET",
-              "market": "Spread",
-              "odds": "-107",
+              "market": "Moneyline",
+              "odds": "-112",
               "estimated_probability": 0.56
             },
             {
-              "selection": "Chargers +10.5",
-              "sport": "NFL",
-              "game": "49ers at Chargers",
-              "date": "2026-12-17",
-              "start_time": "8:15 PM ET",
-              "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.55
-            },
-            {
-              "selection": "Lightning ML",
-              "sport": "NHL",
-              "game": "Flames at Lightning",
-              "date": "2026-12-17",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.73
-            },
-            {
-              "selection": "Oilers ML",
-              "sport": "NHL",
-              "game": "Stars at Oilers",
-              "date": "2026-12-17",
+              "selection": "Timberwolves -1.5",
+              "sport": "NBA",
+              "game": "Lakers at Timberwolves",
+              "date": "2026-12-18",
               "start_time": "8:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-111",
+              "market": "Spread",
+              "odds": "-102",
               "estimated_probability": 0.55
+            },
+            {
+              "selection": "Rockets -3.5",
+              "sport": "NBA",
+              "game": "Rockets at Grizzlies",
+              "date": "2026-12-18",
+              "start_time": "8:00 PM ET",
+              "market": "Spread",
+              "odds": "-112",
+              "estimated_probability": 0.555
+            },
+            {
+              "selection": "Cincinnati/Alabama over 54.5",
+              "sport": "College football",
+              "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+              "date": "2026-12-18",
+              "start_time": "2:30 PM ET",
+              "market": "Total",
+              "odds": "-110",
+              "estimated_probability": 0.53
             }
           ],
-          "book": "Novig / BUSR / Consensus (Bleacher Nation) / Consensus (UltimateCapper)",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "The Lay plus Edmonton at home near even money."
+          "reasoning": "Adds Houston -3.5 to the Lay for a bigger payout."
         }
       }
     ],
@@ -661,847 +511,793 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 10,
+            "stake": 8.0,
             "legs": [
               {
-                "selection": "Nuggets ML",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-178",
-                "estimated_probability": 0.67
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Polymarket",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Denver at home is the most reliable favorite on the NBA board."
+            "reason": "Best near-even edge on the board."
           },
           {
-            "stake": 8,
+            "stake": 7.0,
             "legs": [
               {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay is a strong home favorite with a 71% implied price."
+            "reason": "Home side priced like a coin flip that models rate 56-57%."
           },
           {
-            "stake": 7,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Capitals ML",
-                "sport": "NHL",
-                "game": "Red Wings at Capitals",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.68
+                "selection": "Rockets -3.5",
+                "sport": "NBA",
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Strong Houston team laying a short number."
+          },
+          {
+            "stake": 4.0,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Thunder at Hornets",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-172",
+                "estimated_probability": 0.65
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Washington at home against Detroit is a solid favorite."
+            "reason": "Solid road favorite against a weak opponent."
           }
         ],
-        "note": "Three strong favorites, most money on Denver."
+        "note": "Most money on the strongest near-even and favorite edges; no long shots."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 8,
+            "stake": 8.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              }
-            ],
-            "book": "Novig",
-            "risk": "Medium",
-            "reason": "Our Play of the Day: Dallas with the points."
-          },
-          {
-            "stake": 7,
-            "legs": [
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
+                "odds": "-102",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BUSR",
-            "risk": "Medium",
-            "reason": "The line moved toward the Chargers and 10.5 is a big number."
-          },
-          {
-            "stake": 6,
-            "legs": [
-              {
-                "selection": "Hurricanes ML",
-                "sport": "NHL",
-                "game": "Hurricanes at Mammoth",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-194",
-                "estimated_probability": 0.67
-              }
-            ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Carolina is a sizable favorite in Utah."
+            "reason": "Top play of the day."
           },
           {
-            "stake": 4,
+            "stake": 7.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Raptors ML",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Value on the home pick'em."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Cincinnati/Alabama over 54.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Wizards ML",
+                "sport": "NBA",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+216",
+                "estimated_probability": 0.35
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Biggest NBA underdog edge per models."
           }
         ],
-        "note": "A mix of spreads, a favorite and the top prop edge."
+        "note": "Mix of near-even edges and one live underdog."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8,
+            "stake": 8.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "Anchor the plan on the best-value single."
           },
           {
-            "stake": 7,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Wizards ML",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.55
-              },
-              {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
-              }
-            ],
-            "book": "Novig / BUSR / Consensus (Bleacher Nation)",
-            "risk": "High",
-            "reason": "Our Lay of the Day across three sports."
-          },
-          {
-            "stake": 5,
-            "legs": [
+                "odds": "+216",
+                "estimated_probability": 0.35
+              },
               {
-                "selection": "Christian Braun over 5.5 rebounds",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "+170",
-                "estimated_probability": 0.41
-              }
-            ],
-            "book": "Kalshi",
-            "risk": "High",
-            "reason": "Braun rebounds carries an 8-point model edge at +170."
-          },
-          {
-            "stake": 5,
-            "legs": [
-              {
-                "selection": "Mavericks +5.5",
-                "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
+                "odds": "-102",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +526."
+          },
+          {
+            "stake": 6.0,
+            "legs": [
+              {
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Rockets -3.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
-              },
-              {
-                "selection": "Lightning -1.5",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Puck line",
-                "odds": "+115",
-                "estimated_probability": 0.48
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Novig / Kalshi / Consensus (UltimateCapper)",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Our Home Run three-leg parlay."
+            "reason": "Two value legs from different games."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Bucks ML",
+                "sport": "NBA",
+                "game": "Suns at Bucks",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+190",
+                "estimated_probability": 0.365
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Biggest stakes on the best-value props, plus the Lay and Home Run."
+        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 20,
+            "stake": 16.0,
             "legs": [
               {
-                "selection": "Nuggets ML",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-178",
-                "estimated_probability": 0.67
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Polymarket",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Denver at home is the most reliable favorite on the NBA board."
+            "reason": "Best near-even edge on the board."
           },
           {
-            "stake": 16,
+            "stake": 14.0,
             "legs": [
               {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay is a strong home favorite with a 71% implied price."
+            "reason": "Home side priced like a coin flip that models rate 56-57%."
           },
           {
-            "stake": 14,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Capitals ML",
-                "sport": "NHL",
-                "game": "Red Wings at Capitals",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.68
+                "selection": "Rockets -3.5",
+                "sport": "NBA",
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Strong Houston team laying a short number."
+          },
+          {
+            "stake": 8.0,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Thunder at Hornets",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-172",
+                "estimated_probability": 0.65
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Washington at home against Detroit is a solid favorite."
+            "reason": "Solid road favorite against a weak opponent."
           }
         ],
-        "note": "Three strong favorites, most money on Denver."
+        "note": "Most money on the strongest near-even and favorite edges; no long shots."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 16,
+            "stake": 16.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              }
-            ],
-            "book": "Novig",
-            "risk": "Medium",
-            "reason": "Our Play of the Day: Dallas with the points."
-          },
-          {
-            "stake": 14,
-            "legs": [
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
+                "odds": "-102",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BUSR",
-            "risk": "Medium",
-            "reason": "The line moved toward the Chargers and 10.5 is a big number."
-          },
-          {
-            "stake": 12,
-            "legs": [
-              {
-                "selection": "Hurricanes ML",
-                "sport": "NHL",
-                "game": "Hurricanes at Mammoth",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-194",
-                "estimated_probability": 0.67
-              }
-            ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Carolina is a sizable favorite in Utah."
+            "reason": "Top play of the day."
           },
           {
-            "stake": 8,
+            "stake": 14.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Raptors ML",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Value on the home pick'em."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Cincinnati/Alabama over 54.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Wizards ML",
+                "sport": "NBA",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+216",
+                "estimated_probability": 0.35
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Biggest NBA underdog edge per models."
           }
         ],
-        "note": "A mix of spreads, a favorite and the top prop edge."
+        "note": "Mix of near-even edges and one live underdog."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16,
+            "stake": 16.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "Anchor the plan on the best-value single."
           },
           {
-            "stake": 14,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Wizards ML",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.55
-              },
-              {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
-              }
-            ],
-            "book": "Novig / BUSR / Consensus (Bleacher Nation)",
-            "risk": "High",
-            "reason": "Our Lay of the Day across three sports."
-          },
-          {
-            "stake": 10,
-            "legs": [
+                "odds": "+216",
+                "estimated_probability": 0.35
+              },
               {
-                "selection": "Christian Braun over 5.5 rebounds",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "+170",
-                "estimated_probability": 0.41
-              }
-            ],
-            "book": "Kalshi",
-            "risk": "High",
-            "reason": "Braun rebounds carries an 8-point model edge at +170."
-          },
-          {
-            "stake": 10,
-            "legs": [
-              {
-                "selection": "Mavericks +5.5",
-                "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
+                "odds": "-102",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +526."
+          },
+          {
+            "stake": 12.0,
+            "legs": [
+              {
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Rockets -3.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
-              },
-              {
-                "selection": "Lightning -1.5",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Puck line",
-                "odds": "+115",
-                "estimated_probability": 0.48
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Novig / Kalshi / Consensus (UltimateCapper)",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Our Home Run three-leg parlay."
+            "reason": "Two value legs from different games."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Bucks ML",
+                "sport": "NBA",
+                "game": "Suns at Bucks",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+190",
+                "estimated_probability": 0.365
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Biggest stakes on the best-value props, plus the Lay and Home Run."
+        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 40,
+            "stake": 32.0,
             "legs": [
               {
-                "selection": "Nuggets ML",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-178",
-                "estimated_probability": 0.67
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Polymarket",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Denver at home is the most reliable favorite on the NBA board."
+            "reason": "Best near-even edge on the board."
           },
           {
-            "stake": 32,
+            "stake": 28.0,
             "legs": [
               {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay is a strong home favorite with a 71% implied price."
+            "reason": "Home side priced like a coin flip that models rate 56-57%."
           },
           {
-            "stake": 28,
+            "stake": 24.0,
             "legs": [
               {
-                "selection": "Capitals ML",
-                "sport": "NHL",
-                "game": "Red Wings at Capitals",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.68
+                "selection": "Rockets -3.5",
+                "sport": "NBA",
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Strong Houston team laying a short number."
+          },
+          {
+            "stake": 16.0,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Thunder at Hornets",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-172",
+                "estimated_probability": 0.65
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Washington at home against Detroit is a solid favorite."
+            "reason": "Solid road favorite against a weak opponent."
           }
         ],
-        "note": "Three strong favorites, most money on Denver."
+        "note": "Most money on the strongest near-even and favorite edges; no long shots."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 32,
+            "stake": 32.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              }
-            ],
-            "book": "Novig",
-            "risk": "Medium",
-            "reason": "Our Play of the Day: Dallas with the points."
-          },
-          {
-            "stake": 28,
-            "legs": [
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
+                "odds": "-102",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BUSR",
-            "risk": "Medium",
-            "reason": "The line moved toward the Chargers and 10.5 is a big number."
-          },
-          {
-            "stake": 24,
-            "legs": [
-              {
-                "selection": "Hurricanes ML",
-                "sport": "NHL",
-                "game": "Hurricanes at Mammoth",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-194",
-                "estimated_probability": 0.67
-              }
-            ],
-            "book": "Consensus (Bleacher Nation)",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Carolina is a sizable favorite in Utah."
+            "reason": "Top play of the day."
           },
           {
-            "stake": 16,
+            "stake": 28.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Raptors ML",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Value on the home pick'em."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Cincinnati/Alabama over 54.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Wizards ML",
+                "sport": "NBA",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+216",
+                "estimated_probability": 0.35
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Biggest NBA underdog edge per models."
           }
         ],
-        "note": "A mix of spreads, a favorite and the top prop edge."
+        "note": "Mix of near-even edges and one live underdog."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32,
+            "stake": 32.0,
             "legs": [
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-102",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "Kalshi",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Jokic assists is the biggest model edge on the board."
+            "reason": "Anchor the plan on the best-value single."
           },
           {
-            "stake": 28,
+            "stake": 24.0,
             "legs": [
               {
-                "selection": "Mavericks +5.5",
+                "selection": "Wizards ML",
                 "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Spread",
-                "odds": "-107",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Chargers +10.5",
-                "sport": "NFL",
-                "game": "49ers at Chargers",
-                "date": "2026-12-17",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.55
-              },
-              {
-                "selection": "Lightning ML",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
+                "game": "Knicks at Wizards",
+                "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.73
-              }
-            ],
-            "book": "Novig / BUSR / Consensus (Bleacher Nation)",
-            "risk": "High",
-            "reason": "Our Lay of the Day across three sports."
-          },
-          {
-            "stake": 20,
-            "legs": [
+                "odds": "+216",
+                "estimated_probability": 0.35
+              },
               {
-                "selection": "Christian Braun over 5.5 rebounds",
+                "selection": "Timberwolves -1.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "+170",
-                "estimated_probability": 0.41
-              }
-            ],
-            "book": "Kalshi",
-            "risk": "High",
-            "reason": "Braun rebounds carries an 8-point model edge at +170."
-          },
-          {
-            "stake": 20,
-            "legs": [
-              {
-                "selection": "Mavericks +5.5",
-                "sport": "NBA",
-                "game": "Mavericks at 76ers",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
+                "game": "Lakers at Timberwolves",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-107",
+                "odds": "-102",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +526."
+          },
+          {
+            "stake": 24.0,
+            "legs": [
+              {
+                "selection": "Raptors ML",
+                "sport": "NBA",
+                "game": "Warriors at Raptors",
+                "date": "2026-12-18",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-112",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Nikola Jokic over 9.5 assists",
+                "selection": "Rockets -3.5",
                 "sport": "NBA",
-                "game": "Hawks at Nuggets",
-                "date": "2026-12-17",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+113",
-                "estimated_probability": 0.51
-              },
-              {
-                "selection": "Lightning -1.5",
-                "sport": "NHL",
-                "game": "Flames at Lightning",
-                "date": "2026-12-17",
-                "start_time": "7:00 PM ET",
-                "market": "Puck line",
-                "odds": "+115",
-                "estimated_probability": 0.48
+                "game": "Rockets at Grizzlies",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-112",
+                "estimated_probability": 0.555
               }
             ],
-            "book": "Novig / Kalshi / Consensus (UltimateCapper)",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Our Home Run three-leg parlay."
+            "reason": "Two value legs from different games."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Bucks ML",
+                "sport": "NBA",
+                "game": "Suns at Bucks",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+190",
+                "estimated_probability": 0.365
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Biggest stakes on the best-value props, plus the Lay and Home Run."
+        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
       }
     ],
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props 12/17/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-17-2026-ac"
+        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
       },
       {
-        "title": "Covers NBA moneyline picks Dec 17",
-        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026"
+        "title": "Dimers NBA best bets Dec 18, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "Predictem Trail Blazers at Pacers",
-        "url": "https://www.predictem.com/nba/trail-blazers-at-pacers-odds-pick-nba-thursday-dec-17/"
+        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
+        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
       },
       {
-        "title": "Sports Gambling Podcast NBA picks Dec 17",
-        "url": "https://www.sportsgamblingpodcast.com/2026/12/16/nba-picks-preview-predictions-for-thursday-dec-17th/"
-      },
-      {
-        "title": "Doc's Sports Hawks vs Nuggets",
-        "url": "https://www.docsports.com/free-picks/nba/2026/atlanta-hawks-vs-denver-nuggets-prediction-12-17-2026-preview-and-pick.html"
-      },
-      {
-        "title": "Should I Take The Over: Nikola Jokic game log",
-        "url": "https://www.shoulditaketheover.com/nba/players/nikola-jokic/"
-      },
-      {
-        "title": "DataStreak NBA prop hit rates",
-        "url": "https://datastreak.com/nba/props"
-      },
-      {
-        "title": "TheSpread 49ers vs Chargers",
-        "url": "https://www.thespread.com/nfl-articles/49ers-vs-chargers-odds-preview-prediction-december-17-2026/"
-      },
-      {
-        "title": "WagerTalk 49ers vs Chargers",
-        "url": "https://www.wagertalk.com/news/nfl/49ers-vs-chargers-predictions-picks-and-odds-december-17-2026/"
-      },
-      {
-        "title": "BUSR 49ers vs Chargers TNF",
-        "url": "https://www.busr.ag/news/nfl/49ers-vs-chargers-prediction-odds-and-best-bets-tnf-2026"
-      },
-      {
-        "title": "OddsShopper anytime TD picks",
-        "url": "https://www.oddsshopper.com/articles/expert-picks/san-francisco-49ers-vs-los-angeles-chargers-anytime-td-picks-2026-12-17"
-      },
-      {
-        "title": "UltimateCapper NHL picks 12/17/26",
-        "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/"
-      },
-      {
-        "title": "Bleacher Nation Capitals vs Red Wings",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/capitals-vs-red-wings-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Bruins vs Blues",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/bruins-vs-blues-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Hurricanes vs Mammoth",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/hurricanes-vs-mammoth-nhl-best-bets-odds-prediction-and-pick-dec-17/"
-      },
-      {
-        "title": "Bleacher Nation Lightning vs Flames",
-        "url": "https://www.bleachernation.com/picks/2026/12/17/lightning-vs-flames-nhl-best-bets-odds-prediction-and-pick-dec-17/"
+        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
+        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
       }
     ]
   }

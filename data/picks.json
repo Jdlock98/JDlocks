@@ -1,22 +1,22 @@
 {
   "day": "2026-12-18",
-  "updated": "12:50 PM",
+  "updated": "12:41 PM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Timberwolves -1.5",
+          "selection": "Wizards +6.5",
           "sport": "NBA",
-          "game": "Lakers at Timberwolves",
+          "game": "Knicks at Wizards",
           "date": "2026-12-18",
-          "start_time": "8:00 PM ET",
+          "start_time": "7:00 PM ET",
           "market": "Spread",
-          "odds": "-102",
-          "estimated_probability": 0.55
+          "odds": "-105",
+          "estimated_probability": 0.57
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Minnesota is 20-8 and models make the Wolves about a 58% winner at home against the Lakers. Laying only 1.5 points at -102 is the best near-even price on the board."
+      "reasoning": "The line moved from +4.5 to +6.5 overnight, and models already rated Washington a 56% cover at +4.5. New York is without Jordan Clarkson and Miles McBride, so more than six points at -105 is the best value on the board."
     },
     "homerun": {
       "legs": [
@@ -28,78 +28,78 @@
           "start_time": "7:00 PM ET",
           "market": "Moneyline",
           "odds": "+216",
-          "estimated_probability": 0.35
+          "estimated_probability": 0.355
         },
         {
-          "selection": "Timberwolves -1.5",
+          "selection": "Rockets -4.5",
           "sport": "NBA",
-          "game": "Lakers at Timberwolves",
+          "game": "Rockets at Grizzlies",
           "date": "2026-12-18",
           "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-102",
-          "estimated_probability": 0.55
+          "odds": "-108",
+          "estimated_probability": 0.545
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Washington at home on the moneyline, where models rate them a live dog against a 7.5-point spread, paired with our Play of the Day. Pays about +526 at DraftKings."
+      "reasoning": "Washington to win outright at home plus Houston -4.5 against a Memphis team missing several rotation players. Pays about +509 at DraftKings."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Raptors ML",
+          "selection": "Wizards +6.5",
           "sport": "NBA",
-          "game": "Warriors at Raptors",
+          "game": "Knicks at Wizards",
           "date": "2026-12-18",
           "start_time": "7:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-112",
-          "estimated_probability": 0.56
+          "market": "Spread",
+          "odds": "-105",
+          "estimated_probability": 0.57
         },
         {
-          "selection": "Timberwolves -1.5",
+          "selection": "Bulls +13.5",
           "sport": "NBA",
-          "game": "Lakers at Timberwolves",
+          "game": "Bulls at Spurs",
           "date": "2026-12-18",
           "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-102",
-          "estimated_probability": 0.55
+          "odds": "-117",
+          "estimated_probability": 0.565
         },
         {
-          "selection": "Cincinnati/Alabama over 54.5",
+          "selection": "Cincinnati +16.5",
           "sport": "College football",
           "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
           "date": "2026-12-18",
           "start_time": "2:30 PM ET",
-          "market": "Total",
+          "market": "Spread",
           "odds": "-110",
-          "estimated_probability": 0.53
+          "estimated_probability": 0.54
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Raptors at home in a near pick'em models favor, Minnesota -1.5, and the over 54.5 in the afternoon Gasparilla Bowl. Two NBA games and one college football game, all near even money."
+      "reasoning": "Wizards +6.5, Bulls +13.5 against a Spurs team without Fox and Keldon Johnson, and Cincinnati +16.5 against an Alabama team missing 10 to 12 players to opt-outs. Three underdogs getting big numbers across the NBA and college football."
     },
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
+        "title": "ESPN NBA odds (DraftKings lines, rechecked 1 PM ET)",
         "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
+        "title": "TalkBasket: NBA injury report for Friday, December 18 (10:30 AM ET update)",
+        "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
       },
       {
         "title": "Dimers NBA best bets Dec 18, 2026",
         "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
-        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
+        "title": "DK Network: Cincinnati vs Alabama Gasparilla Bowl pick",
+        "url": "https://dknetwork.draftkings.com/2026/12/18/cincinnati-bearcats-vs-alabama-crimson-tide-college-football-prediction-pick-for-gasparilla-bowl-on-friday-12-18-26/"
       },
       {
-        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
-        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
+        "title": "Yahoo Sports: Alabama down 10 to 12 players for Gasparilla Bowl",
+        "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html"
       }
     ]
   },
@@ -143,23 +143,9 @@
         "start_time": "7:00 PM ET",
         "odds": "-455",
         "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
-      },
-      {
-        "player": "Karl-Anthony Towns",
-        "team": "Knicks",
-        "sport": "NBA",
-        "prop": "Over 14.5 points",
-        "game": "Knicks at Wizards",
-        "date": "2026-12-18",
-        "start_time": "7:00 PM ET",
-        "odds": "-455",
-        "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
+        "hit": "19/20",
+        "hit_rate": 0.95,
+        "games": 20
       },
       {
         "player": "Desmond Bane",
@@ -170,6 +156,34 @@
         "date": "2026-12-18",
         "start_time": "7:30 PM ET",
         "odds": "-400",
+        "book": "bet365",
+        "hit": "19/20",
+        "hit_rate": 0.95,
+        "games": 20
+      },
+      {
+        "player": "Davion Mitchell",
+        "team": "Heat",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Clippers at Heat",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "odds": "-323",
+        "book": "bet365",
+        "hit": "19/20",
+        "hit_rate": 0.95,
+        "games": 20
+      },
+      {
+        "player": "Karl-Anthony Towns",
+        "team": "Knicks",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Knicks at Wizards",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "odds": "-455",
         "book": "bet365",
         "hit": "9/10",
         "hit_rate": 0.9,
@@ -286,25 +300,11 @@
         "hit": "9/10",
         "hit_rate": 0.9,
         "games": 10
-      },
-      {
-        "player": "Davion Mitchell",
-        "team": "Heat",
-        "sport": "NBA",
-        "prop": "Over 9.5 points",
-        "game": "Clippers at Heat",
-        "date": "2026-12-18",
-        "start_time": "8:00 PM ET",
-        "odds": "-323",
-        "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
       }
     ],
     "sources": [
       {
-        "title": "Statz.ai NBA hit rates (last 10 games)",
+        "title": "Statz.ai NBA hit rates (last 10)",
         "url": "https://statz.ai/nba/hit-rates"
       },
       {
@@ -312,25 +312,81 @@
         "url": "https://statz.ai/nba/nba-props"
       },
       {
-        "title": "TalkBasket: NBA injury report for Friday, December 18",
+        "title": "ESPN game log: Victor Wembanyama",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/5104157"
+      },
+      {
+        "title": "ESPN game log: Alperen Sengun",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/4871144"
+      },
+      {
+        "title": "ESPN game log: Shai Gilgeous-Alexander",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/4278073/_nr%3D1"
+      },
+      {
+        "title": "ESPN game log: Karl-Anthony Towns",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/3136195"
+      },
+      {
+        "title": "ESPN game log: Desmond Bane",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/4066320"
+      },
+      {
+        "title": "ESPN game log: Zion Williamson",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/4395628/zion-williamson"
+      },
+      {
+        "title": "ESPN game log: Stephon Castle",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/4845367/stephon-castle"
+      },
+      {
+        "title": "ESPN game log: AJ Dybantsa",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/5142718/aj-dybantsa"
+      },
+      {
+        "title": "ESPN game log: Brandin Podziemski",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/4709138"
+      },
+      {
+        "title": "ESPN game log: Miles Bridges",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/4066383/miles-bridges"
+      },
+      {
+        "title": "ClutchPoints game log: Derrick White",
+        "url": "https://clutchpoints.com/nba/players/bbee0a11/derrick-white/game-log"
+      },
+      {
+        "title": "ESPN game log: Jabari Smith Jr.",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/4432639"
+      },
+      {
+        "title": "ESPN game log: Jakob Poeltl",
+        "url": "https://africa.espn.com/nba/player/gamelog/_/id/3134908"
+      },
+      {
+        "title": "ESPN game log: Davion Mitchell",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/4278053"
+      },
+      {
+        "title": "TalkBasket: NBA injury report for Friday, December 18 (10:30 AM ET update)",
         "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
       }
     ],
-    "note": "Alternate points lines at bet365, hit in 9 or 10 of each player's last 10 games; anyone on the injury report was left out. Check the price before betting, since alt lines move."
+    "note": "Every lock checked against game logs (last 10 and last 20) and the Dec 18 injury report. Prices are bet365 alternate points lines via Statz.ai; confirm in the app before betting, since alt prices move."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Timberwolves -1.5",
+        "selection": "Wizards +6.5",
         "sport": "NBA",
-        "game": "Lakers at Timberwolves",
+        "game": "Knicks at Wizards",
         "date": "2026-12-18",
-        "start_time": "8:00 PM ET",
+        "start_time": "7:00 PM ET",
         "market": "Spread",
-        "odds": "-102",
+        "odds": "-105",
         "book": "DraftKings",
-        "estimated_probability": 0.55,
-        "reason": "Minnesota is 20-8 at home-court strength and models make them about a 58% winner, so a 1.5-point spread near even money is underpriced."
+        "estimated_probability": 0.57,
+        "reason": "Models had Washington a 56% cover at +4.5 and the line is now +6.5, with the Knicks missing Clarkson and McBride."
       },
       {
         "selection": "Wizards ML",
@@ -341,44 +397,80 @@
         "market": "Moneyline",
         "odds": "+216",
         "book": "DraftKings",
-        "estimated_probability": 0.35,
-        "reason": "Models give Washington well over 50% to cover +4.5, which makes a home upset more likely than +216 implies."
+        "estimated_probability": 0.355,
+        "reason": "If Washington covers +6.5 as often as models suggest, +216 on the outright underrates them."
       },
       {
-        "selection": "Raptors ML",
+        "selection": "Bulls +13.5",
         "sport": "NBA",
-        "game": "Warriors at Raptors",
+        "game": "Bulls at Spurs",
         "date": "2026-12-18",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-112",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-117",
         "book": "DraftKings",
-        "estimated_probability": 0.56,
-        "reason": "Home team at a near pick'em price that projection models rate closer to 57%."
+        "estimated_probability": 0.565,
+        "reason": "Spurs are without Fox and Keldon Johnson, and 13.5 is a lot to lay; models liked Chicago even at +12.5."
       },
       {
-        "selection": "Rockets -3.5",
+        "selection": "Jazz +12.5",
+        "sport": "NBA",
+        "game": "Jazz at Celtics",
+        "date": "2026-12-18",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-108",
+        "book": "DraftKings",
+        "estimated_probability": 0.545,
+        "reason": "Projection models make Utah better than a coin flip to cover 12.5 in Boston."
+      },
+      {
+        "selection": "Rockets -4.5",
         "sport": "NBA",
         "game": "Rockets at Grizzlies",
         "date": "2026-12-18",
         "start_time": "8:00 PM ET",
         "market": "Spread",
-        "odds": "-112",
+        "odds": "-108",
         "book": "DraftKings",
-        "estimated_probability": 0.555,
-        "reason": "Houston (20-7) projects as a 66% winner, so laying 3.5 at -112 carries a few points of value."
+        "estimated_probability": 0.545,
+        "reason": "Houston (20-7) faces a Memphis team missing Jerome, Boozer and Lopez; models make the Rockets about a 66% winner."
       },
       {
-        "selection": "Alabama ML",
+        "selection": "Bucks +6.5",
+        "sport": "NBA",
+        "game": "Suns at Bucks",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-105",
+        "book": "DraftKings",
+        "estimated_probability": 0.535,
+        "reason": "Models lean Milwaukee with 6.5 at home."
+      },
+      {
+        "selection": "Cincinnati +16.5",
         "sport": "College football",
         "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
         "date": "2026-12-18",
         "start_time": "2:30 PM ET",
-        "market": "Moneyline",
-        "odds": "-800",
-        "book": "FanDuel",
-        "estimated_probability": 0.91,
-        "reason": "Alabama is a 91% winner in numberFire's projection against a Cincinnati side catching double digits."
+        "market": "Spread",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.54,
+        "reason": "Alabama is down 10 to 12 players to opt-outs, and DraftKings' own analyst picks Cincinnati to cover."
+      },
+      {
+        "selection": "Clippers +11.5",
+        "sport": "NBA",
+        "game": "Clippers at Heat",
+        "date": "2026-12-18",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-117",
+        "book": "DraftKings",
+        "estimated_probability": 0.555,
+        "reason": "Clippers getting 11.5 graded as a slight value play by models even at 10.5."
       },
       {
         "selection": "Bucks ML",
@@ -389,8 +481,20 @@
         "market": "Moneyline",
         "odds": "+190",
         "book": "DraftKings",
-        "estimated_probability": 0.365,
-        "reason": "Models like Milwaukee with the points at home, and +190 slightly underrates their win chance."
+        "estimated_probability": 0.36,
+        "reason": "Small value on the home dog at +190."
+      },
+      {
+        "selection": "Thunder/Hornets under 211.5",
+        "sport": "NBA",
+        "game": "Thunder at Hornets",
+        "date": "2026-12-18",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-107",
+        "book": "DraftKings",
+        "estimated_probability": 0.53,
+        "reason": "Two depleted rosters and one of the lowest totals on the board."
       },
       {
         "selection": "Thunder ML",
@@ -401,20 +505,8 @@
         "market": "Moneyline",
         "odds": "-172",
         "book": "DraftKings",
-        "estimated_probability": 0.65,
-        "reason": "Thunder project as a solid road favorite against an 8-17 Charlotte team."
-      },
-      {
-        "selection": "Thunder/Hornets under 213.5",
-        "sport": "NBA",
-        "game": "Thunder at Hornets",
-        "date": "2026-12-18",
-        "start_time": "7:00 PM ET",
-        "market": "Total",
-        "odds": "-112",
-        "book": "DraftKings",
-        "estimated_probability": 0.545,
-        "reason": "Two of the lowest totals on the board; slower pace and OKC's defense favor the under."
+        "estimated_probability": 0.645,
+        "reason": "OKC is short-handed (no Holmgren, J. Williams, Caruso) but Charlotte is also without Coby White and Knueppel."
       },
       {
         "selection": "Bulls ML",
@@ -425,57 +517,33 @@
         "market": "Moneyline",
         "odds": "+444",
         "book": "DraftKings",
-        "estimated_probability": 0.2,
-        "reason": "Models make Chicago a cover favorite at +12.5, so a small value case exists on the moneyline long shot."
-      },
-      {
-        "selection": "Jazz ML",
-        "sport": "NBA",
-        "game": "Jazz at Celtics",
-        "date": "2026-12-18",
-        "start_time": "7:30 PM ET",
-        "market": "Moneyline",
-        "odds": "+449",
-        "book": "DraftKings",
         "estimated_probability": 0.195,
-        "reason": "Boston laying 13.5 looks inflated per models, leaving thin value on the Jazz long shot."
-      },
-      {
-        "selection": "Clippers ML",
-        "sport": "NBA",
-        "game": "Clippers at Heat",
-        "date": "2026-12-18",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+360",
-        "book": "DraftKings",
-        "estimated_probability": 0.23,
-        "reason": "Miami -11.5 rates a bit high in projections, giving small value on Clippers +360."
+        "reason": "Thin value on the long shot given San Antonio's missing guards."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
+        "title": "ESPN NBA odds (DraftKings lines, rechecked 1 PM ET)",
         "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
+        "title": "TalkBasket: NBA injury report for Friday, December 18 (10:30 AM ET update)",
+        "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
       },
       {
         "title": "Dimers NBA best bets Dec 18, 2026",
         "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
-        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
+        "title": "DK Network: Cincinnati vs Alabama Gasparilla Bowl pick",
+        "url": "https://dknetwork.draftkings.com/2026/12/18/cincinnati-bearcats-vs-alabama-crimson-tide-college-football-prediction-pick-for-gasparilla-bowl-on-friday-12-18-26/"
       },
       {
-        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
-        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
+        "title": "Yahoo Sports: Alabama down 10 to 12 players for Gasparilla Bowl",
+        "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html"
       }
     ],
-    "note": "NBA prices are DraftKings lines via ESPN; Alabama moneyline from FanDuel. NHL lines were not posted at licensed books when checked."
+    "note": "All prices are DraftKings lines rechecked at about 1 PM ET. Minnesota picks were removed after Anthony Edwards was ruled out, and Toronto picks after Kawhi Leonard and Scottie Barnes were ruled out."
   },
   "handsfree": {
     "singles": [
@@ -484,19 +552,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Raptors ML",
+              "selection": "Rockets -4.5",
               "sport": "NBA",
-              "game": "Warriors at Raptors",
+              "game": "Rockets at Grizzlies",
               "date": "2026-12-18",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.56
+              "start_time": "8:00 PM ET",
+              "market": "Spread",
+              "odds": "-108",
+              "estimated_probability": 0.545
             }
           ],
           "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Home pick'em that projection models rate about 56-57%."
+          "reasoning": "Houston lays 4.5 against a Memphis team missing several rotation players."
         }
       },
       {
@@ -504,19 +572,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Timberwolves -1.5",
+              "selection": "Wizards +6.5",
               "sport": "NBA",
-              "game": "Lakers at Timberwolves",
+              "game": "Knicks at Wizards",
               "date": "2026-12-18",
-              "start_time": "8:00 PM ET",
+              "start_time": "7:00 PM ET",
               "market": "Spread",
-              "odds": "-102",
-              "estimated_probability": 0.55
+              "odds": "-105",
+              "estimated_probability": 0.57
             }
           ],
           "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Play of the Day: Wolves lay just 1.5 at home."
+          "reasoning": "Play of the Day: Washington getting 6.5 at home."
         }
       },
       {
@@ -524,19 +592,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Hornets ML",
+              "selection": "Nets ML",
               "sport": "NBA",
-              "game": "Thunder at Hornets",
+              "game": "Magic at Nets",
               "date": "2026-12-18",
-              "start_time": "7:00 PM ET",
+              "start_time": "7:30 PM ET",
               "market": "Moneyline",
-              "odds": "+145",
-              "estimated_probability": 0.4
+              "odds": "+134",
+              "estimated_probability": 0.44
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Home dog in a low-total game, where upsets are likelier; closest fair price to +150."
+          "reasoning": "Orlando is without Banchero, Franz Wagner and Isaac, which makes Brooklyn a live home dog."
         }
       },
       {
@@ -551,12 +619,12 @@
               "start_time": "8:00 PM ET",
               "market": "Moneyline",
               "odds": "+190",
-              "estimated_probability": 0.365
+              "estimated_probability": 0.36
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Models like Milwaukee with the points, and +190 is a slight underprice."
+          "reasoning": "Plus-money home dog that models give a slightly better chance than the price."
         }
       },
       {
@@ -571,12 +639,12 @@
               "start_time": "8:00 PM ET",
               "market": "Moneyline",
               "odds": "+268",
-              "estimated_probability": 0.275
+              "estimated_probability": 0.27
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Closest priced long shot to +300; high total adds variance for the dog."
+          "reasoning": "Closest long shot to +300; a fair price rather than a strong edge."
         }
       }
     ],
@@ -586,29 +654,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Timberwolves -1.5",
+              "selection": "Wizards +6.5",
               "sport": "NBA",
-              "game": "Lakers at Timberwolves",
+              "game": "Knicks at Wizards",
+              "date": "2026-12-18",
+              "start_time": "7:00 PM ET",
+              "market": "Spread",
+              "odds": "-105",
+              "estimated_probability": 0.57
+            },
+            {
+              "selection": "Bulls +13.5",
+              "sport": "NBA",
+              "game": "Bulls at Spurs",
               "date": "2026-12-18",
               "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-102",
-              "estimated_probability": 0.55
-            },
-            {
-              "selection": "Raptors ML",
-              "sport": "NBA",
-              "game": "Warriors at Raptors",
-              "date": "2026-12-18",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.56
+              "odds": "-117",
+              "estimated_probability": 0.565
             }
           ],
           "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Our two best near-even NBA edges from different games."
+          "reasoning": "Two NBA underdogs getting big numbers in different games."
         }
       },
       {
@@ -616,39 +684,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Raptors ML",
+              "selection": "Wizards +6.5",
               "sport": "NBA",
-              "game": "Warriors at Raptors",
+              "game": "Knicks at Wizards",
               "date": "2026-12-18",
               "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.56
+              "market": "Spread",
+              "odds": "-105",
+              "estimated_probability": 0.57
             },
             {
-              "selection": "Timberwolves -1.5",
+              "selection": "Bulls +13.5",
               "sport": "NBA",
-              "game": "Lakers at Timberwolves",
+              "game": "Bulls at Spurs",
               "date": "2026-12-18",
               "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-102",
-              "estimated_probability": 0.55
+              "odds": "-117",
+              "estimated_probability": 0.565
             },
             {
-              "selection": "Cincinnati/Alabama over 54.5",
+              "selection": "Cincinnati +16.5",
               "sport": "College football",
               "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
               "date": "2026-12-18",
               "start_time": "2:30 PM ET",
-              "market": "Total",
+              "market": "Spread",
               "odds": "-110",
-              "estimated_probability": 0.53
+              "estimated_probability": 0.54
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "The Lay of the Day across NBA and college football."
+          "reasoning": "The Lay of the Day across the NBA and college football."
         }
       },
       {
@@ -656,49 +724,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Raptors ML",
+              "selection": "Wizards +6.5",
               "sport": "NBA",
-              "game": "Warriors at Raptors",
+              "game": "Knicks at Wizards",
               "date": "2026-12-18",
               "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.56
+              "market": "Spread",
+              "odds": "-105",
+              "estimated_probability": 0.57
             },
             {
-              "selection": "Timberwolves -1.5",
+              "selection": "Bulls +13.5",
               "sport": "NBA",
-              "game": "Lakers at Timberwolves",
+              "game": "Bulls at Spurs",
               "date": "2026-12-18",
               "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-102",
-              "estimated_probability": 0.55
+              "odds": "-117",
+              "estimated_probability": 0.565
             },
             {
-              "selection": "Rockets -3.5",
+              "selection": "Cincinnati +16.5",
+              "sport": "College football",
+              "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+              "date": "2026-12-18",
+              "start_time": "2:30 PM ET",
+              "market": "Spread",
+              "odds": "-110",
+              "estimated_probability": 0.54
+            },
+            {
+              "selection": "Rockets -4.5",
               "sport": "NBA",
               "game": "Rockets at Grizzlies",
               "date": "2026-12-18",
               "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-112",
-              "estimated_probability": 0.555
-            },
-            {
-              "selection": "Cincinnati/Alabama over 54.5",
-              "sport": "College football",
-              "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
-              "date": "2026-12-18",
-              "start_time": "2:30 PM ET",
-              "market": "Total",
-              "odds": "-110",
-              "estimated_probability": 0.53
+              "odds": "-108",
+              "estimated_probability": 0.545
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Adds Houston -3.5 to the Lay for a bigger payout."
+          "reasoning": "Adds Houston -4.5 to the Lay for a bigger payout."
         }
       }
     ],
@@ -708,61 +776,61 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Best near-even edge on the board."
-          },
-          {
-            "stake": 7.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Home side priced like a coin flip that models rate 56-57%."
+            "reason": "Best value on the board at near even money."
           },
           {
-            "stake": 6.0,
+            "stake": 7,
             "legs": [
               {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
-                "estimated_probability": 0.555
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Strong Rockets team against a depleted Memphis."
+          },
+          {
+            "stake": 6,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Strong Houston team laying a short number."
+            "reason": "Big spread against a short-handed Spurs backcourt."
           },
           {
-            "stake": 4.0,
+            "stake": 4,
             "legs": [
               {
                 "selection": "Thunder ML",
@@ -772,76 +840,76 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "-172",
-                "estimated_probability": 0.65
+                "estimated_probability": 0.645
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Solid road favorite against a weak opponent."
+            "reason": "Favorite we rate about 65%."
           }
         ],
-        "note": "Most money on the strongest near-even and favorite edges; no long shots."
+        "note": "Mostly singles near even money; no parlays or long shots."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Top play of the day."
-          },
-          {
-            "stake": 7.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Value on the home pick'em."
+            "reason": "Play of the Day."
           },
           {
-            "stake": 5.0,
+            "stake": 7,
             "legs": [
               {
-                "selection": "Cincinnati/Alabama over 54.5",
-                "sport": "College football",
-                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "selection": "Jazz +12.5",
+                "sport": "NBA",
+                "game": "Jazz at Celtics",
                 "date": "2026-12-18",
-                "start_time": "2:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.53
+                "start_time": "7:30 PM ET",
+                "market": "Spread",
+                "odds": "-108",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+            "reason": "Models like Utah with 12.5."
           },
           {
-            "stake": 5.0,
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Cincinnati +16.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Spread",
+                "odds": "-110",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Alabama opt-outs make 16.5 a lot to lay."
+          },
+          {
+            "stake": 5,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -851,40 +919,40 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Biggest NBA underdog edge per models."
+            "reason": "Biggest underdog edge in the NBA tonight."
           }
         ],
-        "note": "Mix of near-even edges and one live underdog."
+        "note": "Two value spreads, the bowl game and one live underdog."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
+                "start_time": "7:00 PM ET",
                 "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Anchor the plan on the best-value single."
+            "reason": "Biggest stake on the best-value single."
           },
           {
-            "stake": 6.0,
+            "stake": 6,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -894,53 +962,53 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               },
               {
-                "selection": "Timberwolves -1.5",
-                "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Home Run pair paying about +526."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
-                "date": "2026-12-18",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +509."
+          },
+          {
+            "stake": 6,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
+              },
+              {
+                "selection": "Clippers +11.5",
+                "sport": "NBA",
+                "game": "Clippers at Heat",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
                 "estimated_probability": 0.555
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Two value legs from different games."
+            "reason": "Two big NBA dogs with the points."
           },
           {
-            "stake": 5.0,
+            "stake": 5,
             "legs": [
               {
                 "selection": "Bucks ML",
@@ -950,7 +1018,7 @@
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+190",
-                "estimated_probability": 0.365
+                "estimated_probability": 0.36
               }
             ],
             "book": "DraftKings",
@@ -958,68 +1026,68 @@
             "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
+        "note": "Parlays and long shots, sized below the top single."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Best near-even edge on the board."
-          },
-          {
-            "stake": 14.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Home side priced like a coin flip that models rate 56-57%."
+            "reason": "Best value on the board at near even money."
           },
           {
-            "stake": 12.0,
+            "stake": 14,
             "legs": [
               {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
-                "estimated_probability": 0.555
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Strong Rockets team against a depleted Memphis."
+          },
+          {
+            "stake": 12,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Strong Houston team laying a short number."
+            "reason": "Big spread against a short-handed Spurs backcourt."
           },
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
                 "selection": "Thunder ML",
@@ -1029,76 +1097,76 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "-172",
-                "estimated_probability": 0.65
+                "estimated_probability": 0.645
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Solid road favorite against a weak opponent."
+            "reason": "Favorite we rate about 65%."
           }
         ],
-        "note": "Most money on the strongest near-even and favorite edges; no long shots."
+        "note": "Mostly singles near even money; no parlays or long shots."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Top play of the day."
-          },
-          {
-            "stake": 14.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Value on the home pick'em."
+            "reason": "Play of the Day."
           },
           {
-            "stake": 10.0,
+            "stake": 14,
             "legs": [
               {
-                "selection": "Cincinnati/Alabama over 54.5",
-                "sport": "College football",
-                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "selection": "Jazz +12.5",
+                "sport": "NBA",
+                "game": "Jazz at Celtics",
                 "date": "2026-12-18",
-                "start_time": "2:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.53
+                "start_time": "7:30 PM ET",
+                "market": "Spread",
+                "odds": "-108",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+            "reason": "Models like Utah with 12.5."
           },
           {
-            "stake": 10.0,
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Cincinnati +16.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Spread",
+                "odds": "-110",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Alabama opt-outs make 16.5 a lot to lay."
+          },
+          {
+            "stake": 10,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -1108,40 +1176,40 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Biggest NBA underdog edge per models."
+            "reason": "Biggest underdog edge in the NBA tonight."
           }
         ],
-        "note": "Mix of near-even edges and one live underdog."
+        "note": "Two value spreads, the bowl game and one live underdog."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
+                "start_time": "7:00 PM ET",
                 "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Anchor the plan on the best-value single."
+            "reason": "Biggest stake on the best-value single."
           },
           {
-            "stake": 12.0,
+            "stake": 12,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -1151,53 +1219,53 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               },
               {
-                "selection": "Timberwolves -1.5",
-                "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Home Run pair paying about +526."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
-                "date": "2026-12-18",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +509."
+          },
+          {
+            "stake": 12,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
+              },
+              {
+                "selection": "Clippers +11.5",
+                "sport": "NBA",
+                "game": "Clippers at Heat",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
                 "estimated_probability": 0.555
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Two value legs from different games."
+            "reason": "Two big NBA dogs with the points."
           },
           {
-            "stake": 10.0,
+            "stake": 10,
             "legs": [
               {
                 "selection": "Bucks ML",
@@ -1207,7 +1275,7 @@
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+190",
-                "estimated_probability": 0.365
+                "estimated_probability": 0.36
               }
             ],
             "book": "DraftKings",
@@ -1215,68 +1283,68 @@
             "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
+        "note": "Parlays and long shots, sized below the top single."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Best near-even edge on the board."
-          },
-          {
-            "stake": 28.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Home side priced like a coin flip that models rate 56-57%."
+            "reason": "Best value on the board at near even money."
           },
           {
-            "stake": 24.0,
+            "stake": 28,
             "legs": [
               {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
-                "estimated_probability": 0.555
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Strong Rockets team against a depleted Memphis."
+          },
+          {
+            "stake": 24,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Strong Houston team laying a short number."
+            "reason": "Big spread against a short-handed Spurs backcourt."
           },
           {
-            "stake": 16.0,
+            "stake": 16,
             "legs": [
               {
                 "selection": "Thunder ML",
@@ -1286,76 +1354,76 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "-172",
-                "estimated_probability": 0.65
+                "estimated_probability": 0.645
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Solid road favorite against a weak opponent."
+            "reason": "Favorite we rate about 65%."
           }
         ],
-        "note": "Most money on the strongest near-even and favorite edges; no long shots."
+        "note": "Mostly singles near even money; no parlays or long shots."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Top play of the day."
-          },
-          {
-            "stake": 28.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
                 "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Value on the home pick'em."
+            "reason": "Play of the Day."
           },
           {
-            "stake": 20.0,
+            "stake": 28,
             "legs": [
               {
-                "selection": "Cincinnati/Alabama over 54.5",
-                "sport": "College football",
-                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "selection": "Jazz +12.5",
+                "sport": "NBA",
+                "game": "Jazz at Celtics",
                 "date": "2026-12-18",
-                "start_time": "2:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.53
+                "start_time": "7:30 PM ET",
+                "market": "Spread",
+                "odds": "-108",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "DraftKings-priced over in the Gasparilla Bowl, a popular expert lean."
+            "reason": "Models like Utah with 12.5."
           },
           {
-            "stake": 20.0,
+            "stake": 20,
+            "legs": [
+              {
+                "selection": "Cincinnati +16.5",
+                "sport": "College football",
+                "game": "Cincinnati at Alabama (Gasparilla Bowl, Tampa)",
+                "date": "2026-12-18",
+                "start_time": "2:30 PM ET",
+                "market": "Spread",
+                "odds": "-110",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Alabama opt-outs make 16.5 a lot to lay."
+          },
+          {
+            "stake": 20,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -1365,40 +1433,40 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Biggest NBA underdog edge per models."
+            "reason": "Biggest underdog edge in the NBA tonight."
           }
         ],
-        "note": "Mix of near-even edges and one live underdog."
+        "note": "Two value spreads, the bowl game and one live underdog."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Timberwolves -1.5",
+                "selection": "Wizards +6.5",
                 "sport": "NBA",
-                "game": "Lakers at Timberwolves",
+                "game": "Knicks at Wizards",
                 "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
+                "start_time": "7:00 PM ET",
                 "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
+                "odds": "-105",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Anchor the plan on the best-value single."
+            "reason": "Biggest stake on the best-value single."
           },
           {
-            "stake": 24.0,
+            "stake": 24,
             "legs": [
               {
                 "selection": "Wizards ML",
@@ -1408,53 +1476,53 @@
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+216",
-                "estimated_probability": 0.35
+                "estimated_probability": 0.355
               },
               {
-                "selection": "Timberwolves -1.5",
-                "sport": "NBA",
-                "game": "Lakers at Timberwolves",
-                "date": "2026-12-18",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-102",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Home Run pair paying about +526."
-          },
-          {
-            "stake": 24.0,
-            "legs": [
-              {
-                "selection": "Raptors ML",
-                "sport": "NBA",
-                "game": "Warriors at Raptors",
-                "date": "2026-12-18",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.56
-              },
-              {
-                "selection": "Rockets -3.5",
+                "selection": "Rockets -4.5",
                 "sport": "NBA",
                 "game": "Rockets at Grizzlies",
                 "date": "2026-12-18",
                 "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-108",
+                "estimated_probability": 0.545
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Home Run pair paying about +509."
+          },
+          {
+            "stake": 24,
+            "legs": [
+              {
+                "selection": "Bulls +13.5",
+                "sport": "NBA",
+                "game": "Bulls at Spurs",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.565
+              },
+              {
+                "selection": "Clippers +11.5",
+                "sport": "NBA",
+                "game": "Clippers at Heat",
+                "date": "2026-12-18",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
                 "estimated_probability": 0.555
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Two value legs from different games."
+            "reason": "Two big NBA dogs with the points."
           },
           {
-            "stake": 20.0,
+            "stake": 20,
             "legs": [
               {
                 "selection": "Bucks ML",
@@ -1464,7 +1532,7 @@
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
                 "odds": "+190",
-                "estimated_probability": 0.365
+                "estimated_probability": 0.36
               }
             ],
             "book": "DraftKings",
@@ -1472,29 +1540,29 @@
             "reason": "Plus-money home dog with a small edge."
           }
         ],
-        "note": "Leans on parlays and underdogs but keeps the biggest stake on the top single."
+        "note": "Parlays and long shots, sized below the top single."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
+        "title": "ESPN NBA odds (DraftKings lines, rechecked 1 PM ET)",
         "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "FantasyData NBA Vegas implied team totals Dec 18, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-18"
+        "title": "TalkBasket: NBA injury report for Friday, December 18 (10:30 AM ET update)",
+        "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
       },
       {
         "title": "Dimers NBA best bets Dec 18, 2026",
         "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"
       },
       {
-        "title": "SI: Cincinnati vs Alabama Gasparilla Bowl odds (DraftKings)",
-        "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
+        "title": "DK Network: Cincinnati vs Alabama Gasparilla Bowl pick",
+        "url": "https://dknetwork.draftkings.com/2026/12/18/cincinnati-bearcats-vs-alabama-crimson-tide-college-football-prediction-pick-for-gasparilla-bowl-on-friday-12-18-26/"
       },
       {
-        "title": "FanDuel Research: Alabama vs Cincinnati Gasparilla Bowl odds",
-        "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
+        "title": "Yahoo Sports: Alabama down 10 to 12 players for Gasparilla Bowl",
+        "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html"
       }
     ]
   }

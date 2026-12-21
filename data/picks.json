@@ -1,115 +1,147 @@
 {
-  "day": "2026-12-20",
-  "updated": "9:20 AM",
+  "day": "2026-12-21",
+  "updated": "9:26 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Steelers -2.5",
-          "sport": "NFL",
-          "game": "Ravens at Steelers",
-          "date": "2026-12-20",
-          "start_time": "1:00 PM ET",
-          "market": "Spread",
-          "odds": "-115",
-          "estimated_probability": 0.56
+          "selection": "Knicks moneyline",
+          "sport": "NBA",
+          "game": "Knicks at Cavaliers",
+          "date": "2026-12-21",
+          "start_time": "7:00 PM ET",
+          "market": "Moneyline",
+          "odds": "+105",
+          "estimated_probability": 0.51
         }
       ],
-      "book": "FanDuel",
-      "reasoning": "Lamar Jackson is out, so Jacoby Brissett starts for a Ravens team on an eight-game losing streak that has lost eight straight trips to Pittsburgh. The Steelers are 6-0 at home with a top-five scoring defense, and -2.5 stays under the key number of 3."
+      "book": "DraftKings",
+      "reasoning": "Cleveland is without Jordan Clarkson, and New York has been the steadier team, so a near coin flip at plus money is the best price on the board. Two Knicks guards (McBride, Shamet) are questionable, so check before tip."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Steelers moneyline",
-          "sport": "NFL",
-          "game": "Ravens at Steelers",
-          "date": "2026-12-20",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-141",
-          "estimated_probability": 0.61
-        },
-        {
-          "selection": "Oilers moneyline",
-          "sport": "NHL",
-          "game": "Ducks at Oilers",
-          "date": "2026-12-20",
+          "selection": "Knicks moneyline",
+          "sport": "NBA",
+          "game": "Knicks at Cavaliers",
+          "date": "2026-12-21",
           "start_time": "7:00 PM ET",
           "market": "Moneyline",
-          "odds": "-143",
-          "estimated_probability": 0.6
+          "odds": "+105",
+          "estimated_probability": 0.51
         },
         {
-          "selection": "Cowboys moneyline",
-          "sport": "NFL",
-          "game": "Cowboys at Rams",
-          "date": "2026-12-20",
-          "start_time": "4:25 PM ET",
+          "selection": "Heat moneyline",
+          "sport": "NBA",
+          "game": "Bulls at Heat",
+          "date": "2026-12-21",
+          "start_time": "7:30 PM ET",
           "market": "Moneyline",
-          "odds": "+180",
-          "estimated_probability": 0.38
+          "odds": "-303",
+          "estimated_probability": 0.765
+        },
+        {
+          "selection": "Nuggets moneyline",
+          "sport": "NBA",
+          "game": "Nuggets at Clippers",
+          "date": "2026-12-21",
+          "start_time": "10:30 PM ET",
+          "market": "Moneyline",
+          "odds": "-335",
+          "estimated_probability": 0.79
+        },
+        {
+          "selection": "Hurricanes moneyline",
+          "sport": "NHL",
+          "game": "Hurricanes at Golden Knights",
+          "date": "2026-12-21",
+          "start_time": "10:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-162",
+          "estimated_probability": 0.64
+        },
+        {
+          "selection": "Mammoth moneyline",
+          "sport": "NHL",
+          "game": "Mammoth at Canucks",
+          "date": "2026-12-21",
+          "start_time": "9:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-278",
+          "estimated_probability": 0.75
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Steelers moneyline, Oilers moneyline at home against Anaheim, and Cowboys moneyline against a Rams team missing Puka Nacua with Stafford's elbow banged up. All three are at DraftKings for about +713."
+      "reasoning": "Knicks plus money with four solid favorites: Heat at home against a Bulls team that may miss Jalen Smith, Nuggets against a Clippers team on a back-to-back, Hurricanes in Vegas and Utah against a Vancouver side that may be without Elias Pettersson. About +680 at DraftKings."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Steelers -2.5",
-          "sport": "NFL",
-          "game": "Ravens at Steelers",
-          "date": "2026-12-20",
-          "start_time": "1:00 PM ET",
-          "market": "Spread",
-          "odds": "-115",
-          "estimated_probability": 0.56
+          "selection": "Nuggets moneyline",
+          "sport": "NBA",
+          "game": "Nuggets at Clippers",
+          "date": "2026-12-21",
+          "start_time": "10:30 PM ET",
+          "market": "Moneyline",
+          "odds": "-335",
+          "estimated_probability": 0.79
         },
         {
-          "selection": "Celtics moneyline",
+          "selection": "Timberwolves moneyline",
           "sport": "NBA",
-          "game": "Pistons at Celtics",
-          "date": "2026-12-20",
+          "game": "Suns at Timberwolves",
+          "date": "2026-12-21",
           "start_time": "8:00 PM ET",
           "market": "Moneyline",
-          "odds": "-278",
-          "estimated_probability": 0.75
+          "odds": "-355",
+          "estimated_probability": 0.8
         },
         {
-          "selection": "Arsenal moneyline",
-          "sport": "Soccer",
-          "game": "Manchester United at Arsenal",
-          "date": "2026-12-20",
-          "start_time": "11:30 AM ET",
-          "market": "Moneyline (90 min)",
-          "odds": "-263",
-          "estimated_probability": 0.75
+          "selection": "Hurricanes moneyline",
+          "sport": "NHL",
+          "game": "Hurricanes at Golden Knights",
+          "date": "2026-12-21",
+          "start_time": "10:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-162",
+          "estimated_probability": 0.64
         }
       ],
-      "book": "FanDuel",
-      "reasoning": "Steelers -2.5 against a Lamar-less Ravens team, Celtics at home against Detroit, and Arsenal at home against 19th-place Manchester United, all at FanDuel."
+      "book": "DraftKings",
+      "reasoning": "Denver faces a Clippers team on the second night of a back-to-back, Minnesota hosts a Suns team missing Collin Gillespie and possibly Dillon Brooks, and Carolina is the clear better side in the Cup Final rematch in Vegas."
     },
     "sources": [
       {
-        "title": "RG.org: Best Bets Today, Dec. 20 (Lions-Vikings, Ravens-Steelers, multi-book odds)",
-        "url": "https://rg.org/news/gambling-industry/best-bets-today-lions-vikings-ravens-steelers-december-20-2026"
+        "title": "DraftKings Sportsbook betting splits and odds, NBA Monday 12/21",
+        "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648&itm_content=NBA&tb_edate=n30days&tb_emt=Moneyline&tb_page=1"
       },
       {
-        "title": "Covers: Week 15 NFL Picks for Sunday, Dec. 20 (BetMGM lines)",
-        "url": "https://www.covers.com/nfl/week-15-top-picks-sunday-dec-20-2026"
+        "title": "ESPN: NHL Tonight, five-game Monday schedule (DraftKings odds)",
+        "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
       },
       {
-        "title": "Covers: NBA Predictions and Moneyline Picks, Sunday Dec. 20",
-        "url": "https://covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+        "title": "Covers: Patriots vs Chiefs prediction, picks and odds (BetMGM)",
+        "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026"
       },
       {
-        "title": "Predictem: Week 15 NFL Player Props for Dec. 20",
-        "url": "https://www.predictem.com/nfl/week-15-nfl-player-props-best-sunday-bets-for-dec-20/"
+        "title": "Bleacher Nation: Patriots vs Chiefs touchdown scorer odds (FanDuel)",
+        "url": "https://www.bleachernation.com/betting/2026/12/21/pats-chiefs-td-odds/"
       },
       {
-        "title": "Basketballsphere: NBA Player Props Dec. 20, 2026",
-        "url": "https://basketballsphere.com/en/nba-player-props-dec-20-2026/"
+        "title": "Covers: NBA predictions and moneyline picks, Monday Dec. 21",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026"
+      },
+      {
+        "title": "FantasyData: NBA Vegas implied team totals, Dec 21 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-21"
+      },
+      {
+        "title": "Bleacher Nation: 76ers vs Hornets predictions, Dec 21 2026",
+        "url": "https://bleachernation.com/picks/2026/12/21/76ers-vs-hornets-predictions-best-bets-and-odds-monday-december-21-2026"
+      },
+      {
+        "title": "BettingPros: Pacers vs Lakers props and predictions, Dec 21 2026",
+        "url": "https://www.bettingpros.com/articles/best-pacers-vs-lakers-nba-props-picks-predictions-monday-december-21-2026/"
       }
     ]
   },
@@ -117,234 +149,206 @@
     "locks": [],
     "sources": [
       {
-        "title": "RG.org: Best Bets Today, Dec. 20 (Lions-Vikings, Ravens-Steelers, multi-book odds)",
-        "url": "https://rg.org/news/gambling-industry/best-bets-today-lions-vikings-ravens-steelers-december-20-2026"
-      },
-      {
-        "title": "Covers: Week 15 NFL Picks for Sunday, Dec. 20 (BetMGM lines)",
-        "url": "https://www.covers.com/nfl/week-15-top-picks-sunday-dec-20-2026"
-      },
-      {
-        "title": "Covers: NBA Predictions and Moneyline Picks, Sunday Dec. 20",
-        "url": "https://covers.com/nba/moneyline-predictions-picks-dec-20-2026"
-      },
-      {
-        "title": "Predictem: Week 15 NFL Player Props for Dec. 20",
-        "url": "https://www.predictem.com/nfl/week-15-nfl-player-props-best-sunday-bets-for-dec-20/"
-      },
-      {
-        "title": "Basketballsphere: NBA Player Props Dec. 20, 2026",
-        "url": "https://basketballsphere.com/en/nba-player-props-dec-20-2026/"
+        "title": "BettingPros: Pacers vs Lakers props and predictions, Dec 21 2026",
+        "url": "https://www.bettingpros.com/articles/best-pacers-vs-lakers-nba-props-picks-predictions-monday-december-21-2026/"
       }
     ],
-    "note": "No locks today: no prop at -200 to -600 at a licensed book could be confirmed at 90%+ over the last 10 or 20 games in the time available, so none were published rather than loosen the rules."
+    "note": "No locks today: player hit-rate data could not be verified against game logs before the 10 AM deadline."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Hawks moneyline",
+        "selection": "Under 38.5",
+        "sport": "NFL",
+        "game": "Patriots at Chiefs",
+        "date": "2026-12-21",
+        "start_time": "8:15 PM ET",
+        "market": "Total",
+        "odds": "-110",
+        "estimated_probability": 0.55,
+        "book": "BetMGM",
+        "reason": "Both quarterbacks are banged up and the total has already fallen from 39.5."
+      },
+      {
+        "selection": "Capitals moneyline",
+        "sport": "NHL",
+        "game": "Capitals at Maple Leafs",
+        "date": "2026-12-21",
+        "start_time": "2:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-148",
+        "estimated_probability": 0.62,
+        "book": "DraftKings",
+        "reason": "Washington is priced as the better team and draws an early-afternoon game in Toronto."
+      },
+      {
+        "selection": "Knicks moneyline",
         "sport": "NBA",
-        "game": "Thunder at Hawks",
-        "date": "2026-12-20",
+        "game": "Knicks at Cavaliers",
+        "date": "2026-12-21",
         "start_time": "7:00 PM ET",
         "market": "Moneyline",
-        "odds": "+107",
-        "book": "BetRivers",
-        "estimated_probability": 0.52,
-        "reason": "Near pick'em with Atlanta 7-5 at home while OKC is 6-9 on the road and without Jalen Williams."
+        "odds": "+105",
+        "estimated_probability": 0.51,
+        "book": "DraftKings",
+        "reason": "Cavs without Clarkson; this is close to a coin flip at plus money."
       },
       {
-        "selection": "Under 3.5 goals",
-        "sport": "Soccer",
-        "game": "Manchester United at Arsenal",
-        "date": "2026-12-20",
-        "start_time": "11:30 AM ET",
-        "market": "Total",
-        "odds": "-152",
-        "book": "BetRivers",
-        "estimated_probability": 0.64,
-        "reason": "Arsenal concede 0.8 goals a game and their matches average under 2.5 goals."
-      },
-      {
-        "selection": "Anthony Richardson over 46.5 rushing yards",
-        "sport": "NFL",
-        "game": "Colts at Titans",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Player prop",
-        "odds": "-120",
-        "book": "BetMGM",
-        "estimated_probability": 0.58,
-        "reason": "Richardson has 53+ rushing yards in both starts and Tennessee is 25th in EPA per rush against."
-      },
-      {
-        "selection": "Texans moneyline",
-        "sport": "NFL",
-        "game": "Jaguars at Texans",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-200",
-        "book": "FanDuel",
-        "estimated_probability": 0.7,
-        "reason": "C.J. Stroud is hot and Jacksonville's Quinn Ewers plays behind a banged-up line on the road."
-      },
-      {
-        "selection": "Saints +6.5",
-        "sport": "NFL",
-        "game": "Saints at Buccaneers",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Spread",
-        "odds": "-108",
-        "book": "BetMGM",
-        "estimated_probability": 0.55,
-        "reason": "Tampa Bay is missing Bucky Irving and Kenneth Gainwell and has struggled to cover as a favorite."
-      },
-      {
-        "selection": "Dolphins +13.5",
-        "sport": "NFL",
-        "game": "Dolphins at Packers",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Spread",
-        "odds": "-108",
-        "book": "BetMGM",
-        "estimated_probability": 0.55,
-        "reason": "Thirteen and a half is a lot for a Packers offense that scores the fewest fourth-quarter points in the league."
-      },
-      {
-        "selection": "Clippers moneyline",
-        "sport": "NBA",
-        "game": "Pacers at Clippers",
-        "date": "2026-12-20",
+        "selection": "Hurricanes moneyline",
+        "sport": "NHL",
+        "game": "Hurricanes at Golden Knights",
+        "date": "2026-12-21",
         "start_time": "10:00 PM ET",
         "market": "Moneyline",
-        "odds": "+143",
-        "book": "BetRivers",
-        "estimated_probability": 0.44,
-        "reason": "Indiana is without Tyrese Haliburton and the Clippers are home."
+        "odds": "-162",
+        "estimated_probability": 0.64,
+        "book": "DraftKings",
+        "reason": "Carolina has been the stronger team all season in this Cup Final rematch."
       },
       {
-        "selection": "Raptors moneyline",
+        "selection": "Hornets moneyline",
         "sport": "NBA",
-        "game": "Rockets at Raptors",
-        "date": "2026-12-20",
-        "start_time": "3:30 PM ET",
+        "game": "76ers at Hornets",
+        "date": "2026-12-21",
+        "start_time": "7:00 PM ET",
         "market": "Moneyline",
-        "odds": "+255",
-        "book": "BetRivers",
-        "estimated_probability": 0.31,
-        "reason": "Toronto at home is undervalued at +255 against a Rockets team on the road."
+        "odds": "+118",
+        "estimated_probability": 0.48,
+        "book": "DraftKings",
+        "reason": "Model projections lean Charlotte at home, and the home dog gets +118."
       },
       {
-        "selection": "Cowboys +3.5",
-        "sport": "NFL",
-        "game": "Cowboys at Rams",
-        "date": "2026-12-20",
-        "start_time": "4:25 PM ET",
-        "market": "Spread",
-        "odds": "-105",
-        "book": "FanDuel",
-        "estimated_probability": 0.54,
-        "reason": "Rams are without Puka Nacua and Stafford is playing through an elbow injury; Dallas scores 29.6 a game."
-      },
-      {
-        "selection": "Steelers -2.5",
-        "sport": "NFL",
-        "game": "Ravens at Steelers",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Spread",
-        "odds": "-115",
-        "book": "FanDuel",
-        "estimated_probability": 0.56,
-        "reason": "Lamar Jackson is out, Baltimore has lost eight straight, and Pittsburgh is 6-0 at home."
-      },
-      {
-        "selection": "Pistons moneyline",
+        "selection": "Nuggets moneyline",
         "sport": "NBA",
-        "game": "Pistons at Celtics",
-        "date": "2026-12-20",
+        "game": "Nuggets at Clippers",
+        "date": "2026-12-21",
+        "start_time": "10:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-335",
+        "estimated_probability": 0.79,
+        "book": "DraftKings",
+        "reason": "Clippers are on the second night of a back-to-back and lost Derrick Jones Jr. and Kris Dunn to Denver."
+      },
+      {
+        "selection": "Timberwolves moneyline",
+        "sport": "NBA",
+        "game": "Suns at Timberwolves",
+        "date": "2026-12-21",
         "start_time": "8:00 PM ET",
         "market": "Moneyline",
-        "odds": "+235",
-        "book": "BetRivers",
+        "odds": "-355",
+        "estimated_probability": 0.8,
+        "book": "DraftKings",
+        "reason": "Phoenix is without Collin Gillespie and may lose Dillon Brooks and Luke Kennard."
+      },
+      {
+        "selection": "Travis Kelce anytime TD",
+        "sport": "NFL",
+        "game": "Patriots at Chiefs",
+        "date": "2026-12-21",
+        "start_time": "8:15 PM ET",
+        "market": "Anytime touchdown",
+        "odds": "+230",
         "estimated_probability": 0.32,
-        "reason": "Detroit is a live underdog in Boston at +235."
+        "book": "FanDuel",
+        "reason": "Kelce is the Chiefs' top red-zone target in a game KC is favored by double digits."
       },
       {
-        "selection": "Lions +4.5",
+        "selection": "Chiefs -10.5",
         "sport": "NFL",
-        "game": "Lions at Vikings",
-        "date": "2026-12-20",
-        "start_time": "8:20 PM ET",
+        "game": "Patriots at Chiefs",
+        "date": "2026-12-21",
+        "start_time": "8:15 PM ET",
         "market": "Spread",
         "odds": "-110",
-        "book": "BetRivers",
-        "estimated_probability": 0.545,
-        "reason": "Detroit's offense (28.8 ppg) keeps it close against a Vikings offense that ranks 27th in scoring."
-      },
-      {
-        "selection": "Falcons +5.5",
-        "sport": "NFL",
-        "game": "Falcons at Commanders",
-        "date": "2026-12-20",
-        "start_time": "1:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "BetMGM",
-        "estimated_probability": 0.545,
-        "reason": "Washington has the league's worst sack rate, and +5.5 covers most close-game outcomes."
-      },
-      {
-        "selection": "Jets -5.5",
-        "sport": "NFL",
-        "game": "Jets at Cardinals",
-        "date": "2026-12-20",
-        "start_time": "4:05 PM ET",
-        "market": "Spread",
-        "odds": "-109",
-        "book": "BetMGM",
         "estimated_probability": 0.54,
-        "reason": "Arizona allows a league-worst EPA per pass play and Geno Smith has 17 TD to 3 INT."
+        "book": "BetMGM",
+        "reason": "New England's Tommy DeVito is playing through bruised ribs against a strong Chiefs defense."
       },
       {
-        "selection": "Broncos -6.5",
-        "sport": "NFL",
-        "game": "Broncos at Raiders",
-        "date": "2026-12-20",
-        "start_time": "4:25 PM ET",
-        "market": "Spread",
-        "odds": "-116",
-        "book": "Fanatics",
+        "selection": "Panthers moneyline",
+        "sport": "NHL",
+        "game": "Blues at Panthers",
+        "date": "2026-12-21",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-198",
+        "estimated_probability": 0.68,
+        "book": "DraftKings",
+        "reason": "Florida beat St. Louis in the earlier meeting and the Blues' goaltending has been shaky."
+      },
+      {
+        "selection": "Blue Jackets moneyline",
+        "sport": "NHL",
+        "game": "Blue Jackets at Flyers",
+        "date": "2026-12-21",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-115",
         "estimated_probability": 0.55,
-        "reason": "Denver has scored 24+ in six of seven and beat Las Vegas by 14 in Week 11."
+        "book": "DraftKings",
+        "reason": "Columbus is a short favorite in a low-total game against a Flyers team it matches up well with."
+      },
+      {
+        "selection": "Mammoth moneyline",
+        "sport": "NHL",
+        "game": "Mammoth at Canucks",
+        "date": "2026-12-21",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-278",
+        "estimated_probability": 0.75,
+        "book": "DraftKings",
+        "reason": "Vancouver may be without Elias Pettersson; Utah could get Logan Cooley back."
+      },
+      {
+        "selection": "Heat moneyline",
+        "sport": "NBA",
+        "game": "Bulls at Heat",
+        "date": "2026-12-21",
+        "start_time": "7:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-303",
+        "estimated_probability": 0.765,
+        "book": "DraftKings",
+        "reason": "Chicago may be without Jalen Smith, offsetting Miami's back-to-back."
       }
     ],
     "sources": [
       {
-        "title": "RG.org: Best Bets Today, Dec. 20 (Lions-Vikings, Ravens-Steelers, multi-book odds)",
-        "url": "https://rg.org/news/gambling-industry/best-bets-today-lions-vikings-ravens-steelers-december-20-2026"
+        "title": "DraftKings Sportsbook betting splits and odds, NBA Monday 12/21",
+        "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648&itm_content=NBA&tb_edate=n30days&tb_emt=Moneyline&tb_page=1"
       },
       {
-        "title": "Covers: Week 15 NFL Picks for Sunday, Dec. 20 (BetMGM lines)",
-        "url": "https://www.covers.com/nfl/week-15-top-picks-sunday-dec-20-2026"
+        "title": "ESPN: NHL Tonight, five-game Monday schedule (DraftKings odds)",
+        "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
       },
       {
-        "title": "Covers: NBA Predictions and Moneyline Picks, Sunday Dec. 20",
-        "url": "https://covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+        "title": "Covers: Patriots vs Chiefs prediction, picks and odds (BetMGM)",
+        "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026"
       },
       {
-        "title": "Predictem: Week 15 NFL Player Props for Dec. 20",
-        "url": "https://www.predictem.com/nfl/week-15-nfl-player-props-best-sunday-bets-for-dec-20/"
+        "title": "Bleacher Nation: Patriots vs Chiefs touchdown scorer odds (FanDuel)",
+        "url": "https://www.bleachernation.com/betting/2026/12/21/pats-chiefs-td-odds/"
       },
       {
-        "title": "Basketballsphere: NBA Player Props Dec. 20, 2026",
-        "url": "https://basketballsphere.com/en/nba-player-props-dec-20-2026/"
+        "title": "Covers: NBA predictions and moneyline picks, Monday Dec. 21",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026"
+      },
+      {
+        "title": "FantasyData: NBA Vegas implied team totals, Dec 21 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-21"
+      },
+      {
+        "title": "Bleacher Nation: 76ers vs Hornets predictions, Dec 21 2026",
+        "url": "https://bleachernation.com/picks/2026/12/21/76ers-vs-hornets-predictions-best-bets-and-odds-monday-december-21-2026"
+      },
+      {
+        "title": "BettingPros: Pacers vs Lakers props and predictions, Dec 21 2026",
+        "url": "https://www.bettingpros.com/articles/best-pacers-vs-lakers-nba-props-picks-predictions-monday-december-21-2026/"
       }
     ],
-    "note": "Edges are small, as real edges are; check NFL inactives about 90 minutes before kickoff."
+    "note": "NBA and NHL prices are DraftKings moneylines; NFL prices are BetMGM (spread, total) and FanDuel (touchdown props)."
   },
   "handsfree": {
     "singles": [
@@ -353,19 +357,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Lions +4.5",
+              "selection": "Chiefs -10.5",
               "sport": "NFL",
-              "game": "Lions at Vikings",
-              "date": "2026-12-20",
-              "start_time": "8:20 PM ET",
+              "game": "Patriots at Chiefs",
+              "date": "2026-12-21",
+              "start_time": "8:15 PM ET",
               "market": "Spread",
               "odds": "-110",
-              "estimated_probability": 0.545
+              "estimated_probability": 0.54
             }
           ],
-          "book": "BetRivers",
-          "risk": "Medium",
-          "reasoning": "Detroit's top-five offense getting 4.5 points against a Vikings offense ranked 27th in scoring."
+          "book": "BetMGM",
+          "reasoning": "DeVito is playing hurt against a top Chiefs defense, and the line has moved toward Kansas City.",
+          "risk": "Medium"
         }
       },
       {
@@ -373,19 +377,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Giants -3",
-              "sport": "NFL",
-              "game": "Browns at Giants",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
-              "market": "Spread",
-              "odds": "+100",
-              "estimated_probability": 0.52
+              "selection": "Knicks moneyline",
+              "sport": "NBA",
+              "game": "Knicks at Cavaliers",
+              "date": "2026-12-21",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+105",
+              "estimated_probability": 0.51
             }
           ],
-          "book": "BetMGM",
-          "risk": "Medium",
-          "reasoning": "Cleveland plays its first road game without Deshaun Watson and has lost LB Carson Schwesinger for the season."
+          "book": "DraftKings",
+          "reasoning": "Cleveland is short Jordan Clarkson; the Knicks at plus money are close to fair or better.",
+          "risk": "Medium"
         }
       },
       {
@@ -393,19 +397,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Clippers moneyline",
-              "sport": "NBA",
-              "game": "Pacers at Clippers",
-              "date": "2026-12-20",
-              "start_time": "10:00 PM ET",
-              "market": "Moneyline",
-              "odds": "+143",
-              "estimated_probability": 0.44
+              "selection": "Rhamondre Stevenson anytime TD",
+              "sport": "NFL",
+              "game": "Patriots at Chiefs",
+              "date": "2026-12-21",
+              "start_time": "8:15 PM ET",
+              "market": "Anytime touchdown",
+              "odds": "+165",
+              "estimated_probability": 0.4
             }
           ],
-          "book": "BetRivers",
-          "risk": "Medium",
-          "reasoning": "The Pacers are without Tyrese Haliburton and the Clippers are at home."
+          "book": "FanDuel",
+          "reasoning": "Stevenson is New England's main back and the likeliest Patriot to score in a low-scoring game.",
+          "risk": "Medium"
         }
       },
       {
@@ -413,19 +417,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Cowboys moneyline",
+              "selection": "Travis Kelce anytime TD",
               "sport": "NFL",
-              "game": "Cowboys at Rams",
-              "date": "2026-12-20",
-              "start_time": "4:25 PM ET",
-              "market": "Moneyline",
-              "odds": "+180",
-              "estimated_probability": 0.38
+              "game": "Patriots at Chiefs",
+              "date": "2026-12-21",
+              "start_time": "8:15 PM ET",
+              "market": "Anytime touchdown",
+              "odds": "+230",
+              "estimated_probability": 0.32
             }
           ],
-          "book": "DraftKings",
-          "risk": "High",
-          "reasoning": "The Rams are missing Puka Nacua and Stafford is playing through an elbow injury, while Dallas scores 29.6 a game."
+          "book": "FanDuel",
+          "reasoning": "Kelce leads the Chiefs in red-zone looks and Kansas City is expected to score the most points.",
+          "risk": "High"
         }
       },
       {
@@ -433,19 +437,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Raptors moneyline",
+              "selection": "Pacers moneyline",
               "sport": "NBA",
-              "game": "Rockets at Raptors",
-              "date": "2026-12-20",
-              "start_time": "3:30 PM ET",
+              "game": "Pacers at Lakers",
+              "date": "2026-12-21",
+              "start_time": "10:00 PM ET",
               "market": "Moneyline",
-              "odds": "+255",
-              "estimated_probability": 0.31
+              "odds": "+311",
+              "estimated_probability": 0.25
             }
           ],
-          "book": "BetRivers",
-          "risk": "High",
-          "reasoning": "Toronto at home is priced as a bigger underdog than its chance suggests."
+          "book": "DraftKings",
+          "reasoning": "Luka Doncic missed Saturday and the 10-point spread leaves room if he is limited or out.",
+          "risk": "High"
         }
       }
     ],
@@ -455,29 +459,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Steelers -2.5",
-              "sport": "NFL",
-              "game": "Ravens at Steelers",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
-              "market": "Spread",
-              "odds": "-115",
-              "estimated_probability": 0.56
+              "selection": "Nuggets moneyline",
+              "sport": "NBA",
+              "game": "Nuggets at Clippers",
+              "date": "2026-12-21",
+              "start_time": "10:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-335",
+              "estimated_probability": 0.79
             },
             {
-              "selection": "Texans moneyline",
-              "sport": "NFL",
-              "game": "Jaguars at Texans",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
+              "selection": "Hurricanes moneyline",
+              "sport": "NHL",
+              "game": "Hurricanes at Golden Knights",
+              "date": "2026-12-21",
+              "start_time": "10:00 PM ET",
               "market": "Moneyline",
-              "odds": "-200",
-              "estimated_probability": 0.7
+              "odds": "-162",
+              "estimated_probability": 0.64
             }
           ],
-          "book": "FanDuel",
-          "risk": "Medium",
-          "reasoning": "Two 1 PM AFC favorites in good spots: Pittsburgh against a Lamar-less Baltimore and Houston against a rookie QB."
+          "book": "DraftKings",
+          "reasoning": "Two strong road favorites in separate late games.",
+          "risk": "Medium"
         }
       },
       {
@@ -485,39 +489,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Hawks moneyline",
-              "sport": "NBA",
-              "game": "Thunder at Hawks",
-              "date": "2026-12-20",
-              "start_time": "7:00 PM ET",
+              "selection": "Capitals moneyline",
+              "sport": "NHL",
+              "game": "Capitals at Maple Leafs",
+              "date": "2026-12-21",
+              "start_time": "2:00 PM ET",
               "market": "Moneyline",
-              "odds": "+107",
-              "estimated_probability": 0.52
+              "odds": "-148",
+              "estimated_probability": 0.62
             },
             {
-              "selection": "Lions +4.5",
-              "sport": "NFL",
-              "game": "Lions at Vikings",
-              "date": "2026-12-20",
-              "start_time": "8:20 PM ET",
-              "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.545
+              "selection": "Heat moneyline",
+              "sport": "NBA",
+              "game": "Bulls at Heat",
+              "date": "2026-12-21",
+              "start_time": "7:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-303",
+              "estimated_probability": 0.765
             },
             {
-              "selection": "Under 3.5 goals",
-              "sport": "Soccer",
-              "game": "Manchester United at Arsenal",
-              "date": "2026-12-20",
-              "start_time": "11:30 AM ET",
-              "market": "Total",
-              "odds": "-152",
-              "estimated_probability": 0.64
+              "selection": "Timberwolves moneyline",
+              "sport": "NBA",
+              "game": "Suns at Timberwolves",
+              "date": "2026-12-21",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-355",
+              "estimated_probability": 0.8
             }
           ],
-          "book": "BetRivers",
-          "risk": "High",
-          "reasoning": "Three of our edges, all priced at BetRivers."
+          "book": "DraftKings",
+          "reasoning": "Capitals in the afternoon, then two home NBA favorites facing short-handed opponents.",
+          "risk": "Medium"
         }
       },
       {
@@ -525,49 +529,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Falcons +5.5",
-              "sport": "NFL",
-              "game": "Falcons at Commanders",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
-              "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.545
+              "selection": "Nuggets moneyline",
+              "sport": "NBA",
+              "game": "Nuggets at Clippers",
+              "date": "2026-12-21",
+              "start_time": "10:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-335",
+              "estimated_probability": 0.79
             },
             {
-              "selection": "Dolphins +13.5",
-              "sport": "NFL",
-              "game": "Dolphins at Packers",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
-              "market": "Spread",
-              "odds": "-108",
-              "estimated_probability": 0.55
+              "selection": "Timberwolves moneyline",
+              "sport": "NBA",
+              "game": "Suns at Timberwolves",
+              "date": "2026-12-21",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-355",
+              "estimated_probability": 0.8
             },
             {
-              "selection": "Saints +6.5",
-              "sport": "NFL",
-              "game": "Saints at Buccaneers",
-              "date": "2026-12-20",
-              "start_time": "1:00 PM ET",
-              "market": "Spread",
-              "odds": "-108",
-              "estimated_probability": 0.55
+              "selection": "Panthers moneyline",
+              "sport": "NHL",
+              "game": "Blues at Panthers",
+              "date": "2026-12-21",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-198",
+              "estimated_probability": 0.68
             },
             {
-              "selection": "Jets -5.5",
-              "sport": "NFL",
-              "game": "Jets at Cardinals",
-              "date": "2026-12-20",
-              "start_time": "4:05 PM ET",
-              "market": "Spread",
-              "odds": "-109",
-              "estimated_probability": 0.54
+              "selection": "Hurricanes moneyline",
+              "sport": "NHL",
+              "game": "Hurricanes at Golden Knights",
+              "date": "2026-12-21",
+              "start_time": "10:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-162",
+              "estimated_probability": 0.64
             }
           ],
-          "book": "BetMGM",
-          "risk": "High",
-          "reasoning": "Four NFL spreads backed by Covers' game previews, all at BetMGM."
+          "book": "DraftKings",
+          "reasoning": "Four favorites from four games with clear injury or schedule edges.",
+          "risk": "High"
         }
       }
     ],
@@ -580,76 +584,76 @@
             "stake": 8.75,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "-335",
+                "estimated_probability": 0.79
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "reason": "Clippers on a back-to-back."
           },
           {
             "stake": 7.5,
             "legs": [
               {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal at home against 19th-place Manchester United."
+            "reason": "Suns are short-handed."
           },
           {
-            "stake": 6.25,
+            "stake": 5.0,
             "legs": [
               {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
                 "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal's defense keeps this match low-scoring."
+            "reason": "Carolina is the better team."
           },
           {
-            "stake": 2.5,
+            "stake": 3.75,
             "legs": [
               {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "Small stake on the best plus-money side."
           }
         ],
-        "note": "Mostly favorites we rate 64% or better, with a small spread bet."
+        "note": "Mostly strong favorites with a small plus-money kicker."
       },
       {
         "amount": 25,
@@ -659,251 +663,243 @@
             "stake": 7.5,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Best value single on the board."
           },
           {
             "stake": 6.25,
             "legs": [
               {
-                "selection": "Steelers -2.5",
+                "selection": "Chiefs -10.5",
                 "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
                 "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-110",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "FanDuel",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "DeVito is playing hurt."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "Capitals moneyline",
+                "sport": "NHL",
+                "game": "Capitals at Maple Leafs",
+                "date": "2026-12-21",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-148",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Washington is the stronger team."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
-          },
-          {
-            "stake": 3.75,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
-            "stake": 2.5,
-            "legs": [
-              {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-335",
+                "estimated_probability": 0.79
               },
               {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Pistons at Celtics",
-                "date": "2026-12-20",
-                "start_time": "8:00 PM ET",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-278",
-                "estimated_probability": 0.75
-              },
-              {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "Lay of the Day parlay on FanDuel."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two-leg parlay of strong road favorites."
           }
         ],
-        "note": "A mix of a strong favorite, our best spreads, and one parlay."
+        "note": "Mix of value singles and one short parlay."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 7.5,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
             "stake": 6.25,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Lay of the Day three-leg parlay."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Clippers moneyline",
-                "sport": "NBA",
-                "game": "Pacers at Clippers",
-                "date": "2026-12-20",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+143",
-                "estimated_probability": 0.44
+                "selection": "Travis Kelce anytime TD",
+                "sport": "NFL",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
+                "market": "Anytime touchdown",
+                "odds": "+230",
+                "estimated_probability": 0.32
               }
             ],
-            "book": "BetRivers",
+            "book": "FanDuel",
             "risk": "High",
-            "reason": "Pacers without Haliburton."
+            "reason": "Kelce is KC's top red-zone target."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Hornets moneyline",
+                "sport": "NBA",
+                "game": "76ers at Hornets",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+118",
+                "estimated_probability": 0.48
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Home underdog the models like."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Pacers moneyline",
+                "sport": "NBA",
+                "game": "Pacers at Lakers",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+311",
+                "estimated_probability": 0.25
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot if Luka is limited."
           },
           {
             "stake": 3.75,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Knicks moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "+105",
+                "estimated_probability": 0.51
               },
               {
-                "selection": "Lions +4.5",
-                "sport": "NFL",
-                "game": "Lions at Vikings",
-                "date": "2026-12-20",
-                "start_time": "8:20 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
-                "estimated_probability": 0.64
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three of our edges on one BetRivers ticket."
-          },
-          {
-            "stake": 2.5,
-            "legs": [
-              {
-                "selection": "Steelers moneyline",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Heat moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-21",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-141",
-                "estimated_probability": 0.61
+                "odds": "-303",
+                "estimated_probability": 0.765
               },
               {
-                "selection": "Oilers moneyline",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hurricanes moneyline",
                 "sport": "NHL",
-                "game": "Ducks at Oilers",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-143",
-                "estimated_probability": 0.6
+                "odds": "-162",
+                "estimated_probability": 0.64
               },
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Cowboys at Rams",
-                "date": "2026-12-20",
-                "start_time": "4:25 PM ET",
+                "selection": "Mammoth moneyline",
+                "sport": "NHL",
+                "game": "Mammoth at Canucks",
+                "date": "2026-12-21",
+                "start_time": "9:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+180",
-                "estimated_probability": 0.38
+                "odds": "-278",
+                "estimated_probability": 0.75
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay at DraftKings."
+            "reason": "Home Run parlay."
           }
         ],
-        "note": "Biggest stakes on our best-value singles, plus two parlays."
+        "note": "Parlays and long shots, with the biggest stake on the best-supported parlay."
       },
       {
         "amount": 50,
@@ -913,76 +909,76 @@
             "stake": 17.5,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "-335",
+                "estimated_probability": 0.79
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "reason": "Clippers on a back-to-back."
           },
           {
             "stake": 15.0,
             "legs": [
               {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal at home against 19th-place Manchester United."
+            "reason": "Suns are short-handed."
           },
           {
-            "stake": 12.5,
+            "stake": 10.0,
             "legs": [
               {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
                 "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal's defense keeps this match low-scoring."
+            "reason": "Carolina is the better team."
           },
           {
-            "stake": 5.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "Small stake on the best plus-money side."
           }
         ],
-        "note": "Mostly favorites we rate 64% or better, with a small spread bet."
+        "note": "Mostly strong favorites with a small plus-money kicker."
       },
       {
         "amount": 50,
@@ -992,251 +988,243 @@
             "stake": 15.0,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Best value single on the board."
           },
           {
             "stake": 12.5,
             "legs": [
               {
-                "selection": "Steelers -2.5",
+                "selection": "Chiefs -10.5",
                 "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
                 "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-110",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "FanDuel",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "DeVito is playing hurt."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "Capitals moneyline",
+                "sport": "NHL",
+                "game": "Capitals at Maple Leafs",
+                "date": "2026-12-21",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-148",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Washington is the stronger team."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
-          },
-          {
-            "stake": 7.5,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-335",
+                "estimated_probability": 0.79
               },
               {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Pistons at Celtics",
-                "date": "2026-12-20",
-                "start_time": "8:00 PM ET",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-278",
-                "estimated_probability": 0.75
-              },
-              {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "Lay of the Day parlay on FanDuel."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two-leg parlay of strong road favorites."
           }
         ],
-        "note": "A mix of a strong favorite, our best spreads, and one parlay."
+        "note": "Mix of value singles and one short parlay."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 15.0,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
             "stake": 12.5,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Lay of the Day three-leg parlay."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Clippers moneyline",
-                "sport": "NBA",
-                "game": "Pacers at Clippers",
-                "date": "2026-12-20",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+143",
-                "estimated_probability": 0.44
+                "selection": "Travis Kelce anytime TD",
+                "sport": "NFL",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
+                "market": "Anytime touchdown",
+                "odds": "+230",
+                "estimated_probability": 0.32
               }
             ],
-            "book": "BetRivers",
+            "book": "FanDuel",
             "risk": "High",
-            "reason": "Pacers without Haliburton."
+            "reason": "Kelce is KC's top red-zone target."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Hornets moneyline",
+                "sport": "NBA",
+                "game": "76ers at Hornets",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+118",
+                "estimated_probability": 0.48
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Home underdog the models like."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Pacers moneyline",
+                "sport": "NBA",
+                "game": "Pacers at Lakers",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+311",
+                "estimated_probability": 0.25
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot if Luka is limited."
           },
           {
             "stake": 7.5,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Knicks moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "+105",
+                "estimated_probability": 0.51
               },
               {
-                "selection": "Lions +4.5",
-                "sport": "NFL",
-                "game": "Lions at Vikings",
-                "date": "2026-12-20",
-                "start_time": "8:20 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
-                "estimated_probability": 0.64
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three of our edges on one BetRivers ticket."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Steelers moneyline",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Heat moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-21",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-141",
-                "estimated_probability": 0.61
+                "odds": "-303",
+                "estimated_probability": 0.765
               },
               {
-                "selection": "Oilers moneyline",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hurricanes moneyline",
                 "sport": "NHL",
-                "game": "Ducks at Oilers",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-143",
-                "estimated_probability": 0.6
+                "odds": "-162",
+                "estimated_probability": 0.64
               },
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Cowboys at Rams",
-                "date": "2026-12-20",
-                "start_time": "4:25 PM ET",
+                "selection": "Mammoth moneyline",
+                "sport": "NHL",
+                "game": "Mammoth at Canucks",
+                "date": "2026-12-21",
+                "start_time": "9:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+180",
-                "estimated_probability": 0.38
+                "odds": "-278",
+                "estimated_probability": 0.75
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay at DraftKings."
+            "reason": "Home Run parlay."
           }
         ],
-        "note": "Biggest stakes on our best-value singles, plus two parlays."
+        "note": "Parlays and long shots, with the biggest stake on the best-supported parlay."
       },
       {
         "amount": 100,
@@ -1246,76 +1234,76 @@
             "stake": 35.0,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "-335",
+                "estimated_probability": 0.79
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "reason": "Clippers on a back-to-back."
           },
           {
             "stake": 30.0,
             "legs": [
               {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal at home against 19th-place Manchester United."
+            "reason": "Suns are short-handed."
           },
           {
-            "stake": 25.0,
+            "stake": 20.0,
             "legs": [
               {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
                 "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Arsenal's defense keeps this match low-scoring."
+            "reason": "Carolina is the better team."
           },
           {
-            "stake": 10.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "Small stake on the best plus-money side."
           }
         ],
-        "note": "Mostly favorites we rate 64% or better, with a small spread bet."
+        "note": "Mostly strong favorites with a small plus-money kicker."
       },
       {
         "amount": 100,
@@ -1325,273 +1313,277 @@
             "stake": 30.0,
             "legs": [
               {
-                "selection": "Texans moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Texans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Knicks moneyline",
+                "sport": "NBA",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-200",
-                "estimated_probability": 0.7
+                "odds": "+105",
+                "estimated_probability": 0.51
               }
             ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Stroud at home against a rookie QB behind a hurt line."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Best value single on the board."
           },
           {
             "stake": 25.0,
             "legs": [
               {
-                "selection": "Steelers -2.5",
+                "selection": "Chiefs -10.5",
                 "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
                 "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-110",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "FanDuel",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Lamar is out and Pittsburgh is unbeaten at home."
+            "reason": "DeVito is playing hurt."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "Capitals moneyline",
+                "sport": "NHL",
+                "game": "Capitals at Maple Leafs",
+                "date": "2026-12-21",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-148",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Washington is the stronger team."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
-          },
-          {
-            "stake": 15.0,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Steelers -2.5",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.56
+                "odds": "-335",
+                "estimated_probability": 0.79
               },
               {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Pistons at Celtics",
-                "date": "2026-12-20",
-                "start_time": "8:00 PM ET",
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-278",
-                "estimated_probability": 0.75
-              },
-              {
-                "selection": "Arsenal moneyline",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Moneyline (90 min)",
-                "odds": "-263",
-                "estimated_probability": 0.75
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "Lay of the Day parlay on FanDuel."
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two-leg parlay of strong road favorites."
           }
         ],
-        "note": "A mix of a strong favorite, our best spreads, and one parlay."
+        "note": "Mix of value singles and one short parlay."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 30.0,
-            "legs": [
-              {
-                "selection": "Anthony Richardson over 46.5 rushing yards",
-                "sport": "NFL",
-                "game": "Colts at Titans",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
-                "market": "Player prop",
-                "odds": "-120",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetMGM",
-            "risk": "Medium",
-            "reason": "Rushing QB against a weak run defense."
-          },
-          {
             "stake": 25.0,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Timberwolves moneyline",
+                "sport": "NBA",
+                "game": "Suns at Timberwolves",
+                "date": "2026-12-21",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-355",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Hurricanes moneyline",
+                "sport": "NHL",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-162",
+                "estimated_probability": 0.64
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Short home underdog against a depleted Thunder."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Lay of the Day three-leg parlay."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Clippers moneyline",
-                "sport": "NBA",
-                "game": "Pacers at Clippers",
-                "date": "2026-12-20",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+143",
-                "estimated_probability": 0.44
+                "selection": "Travis Kelce anytime TD",
+                "sport": "NFL",
+                "game": "Patriots at Chiefs",
+                "date": "2026-12-21",
+                "start_time": "8:15 PM ET",
+                "market": "Anytime touchdown",
+                "odds": "+230",
+                "estimated_probability": 0.32
               }
             ],
-            "book": "BetRivers",
+            "book": "FanDuel",
             "risk": "High",
-            "reason": "Pacers without Haliburton."
+            "reason": "Kelce is KC's top red-zone target."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Hornets moneyline",
+                "sport": "NBA",
+                "game": "76ers at Hornets",
+                "date": "2026-12-21",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+118",
+                "estimated_probability": 0.48
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Home underdog the models like."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Pacers moneyline",
+                "sport": "NBA",
+                "game": "Pacers at Lakers",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+311",
+                "estimated_probability": 0.25
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot if Luka is limited."
           },
           {
             "stake": 15.0,
             "legs": [
               {
-                "selection": "Hawks moneyline",
+                "selection": "Knicks moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Hawks",
-                "date": "2026-12-20",
+                "game": "Knicks at Cavaliers",
+                "date": "2026-12-21",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+107",
-                "estimated_probability": 0.52
+                "odds": "+105",
+                "estimated_probability": 0.51
               },
               {
-                "selection": "Lions +4.5",
-                "sport": "NFL",
-                "game": "Lions at Vikings",
-                "date": "2026-12-20",
-                "start_time": "8:20 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Under 3.5 goals",
-                "sport": "Soccer",
-                "game": "Manchester United at Arsenal",
-                "date": "2026-12-20",
-                "start_time": "11:30 AM ET",
-                "market": "Total",
-                "odds": "-152",
-                "estimated_probability": 0.64
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three of our edges on one BetRivers ticket."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Steelers moneyline",
-                "sport": "NFL",
-                "game": "Ravens at Steelers",
-                "date": "2026-12-20",
-                "start_time": "1:00 PM ET",
+                "selection": "Heat moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-21",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-141",
-                "estimated_probability": 0.61
+                "odds": "-303",
+                "estimated_probability": 0.765
               },
               {
-                "selection": "Oilers moneyline",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Clippers",
+                "date": "2026-12-21",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-335",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hurricanes moneyline",
                 "sport": "NHL",
-                "game": "Ducks at Oilers",
-                "date": "2026-12-20",
-                "start_time": "7:00 PM ET",
+                "game": "Hurricanes at Golden Knights",
+                "date": "2026-12-21",
+                "start_time": "10:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-143",
-                "estimated_probability": 0.6
+                "odds": "-162",
+                "estimated_probability": 0.64
               },
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Cowboys at Rams",
-                "date": "2026-12-20",
-                "start_time": "4:25 PM ET",
+                "selection": "Mammoth moneyline",
+                "sport": "NHL",
+                "game": "Mammoth at Canucks",
+                "date": "2026-12-21",
+                "start_time": "9:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+180",
-                "estimated_probability": 0.38
+                "odds": "-278",
+                "estimated_probability": 0.75
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay at DraftKings."
+            "reason": "Home Run parlay."
           }
         ],
-        "note": "Biggest stakes on our best-value singles, plus two parlays."
+        "note": "Parlays and long shots, with the biggest stake on the best-supported parlay."
       }
     ],
     "sources": [
       {
-        "title": "RG.org: Best Bets Today, Dec. 20 (Lions-Vikings, Ravens-Steelers, multi-book odds)",
-        "url": "https://rg.org/news/gambling-industry/best-bets-today-lions-vikings-ravens-steelers-december-20-2026"
+        "title": "DraftKings Sportsbook betting splits and odds, NBA Monday 12/21",
+        "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=42648&itm_content=NBA&tb_edate=n30days&tb_emt=Moneyline&tb_page=1"
       },
       {
-        "title": "Covers: Week 15 NFL Picks for Sunday, Dec. 20 (BetMGM lines)",
-        "url": "https://www.covers.com/nfl/week-15-top-picks-sunday-dec-20-2026"
+        "title": "ESPN: NHL Tonight, five-game Monday schedule (DraftKings odds)",
+        "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
       },
       {
-        "title": "Covers: NBA Predictions and Moneyline Picks, Sunday Dec. 20",
-        "url": "https://covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+        "title": "Covers: Patriots vs Chiefs prediction, picks and odds (BetMGM)",
+        "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026"
       },
       {
-        "title": "Predictem: Week 15 NFL Player Props for Dec. 20",
-        "url": "https://www.predictem.com/nfl/week-15-nfl-player-props-best-sunday-bets-for-dec-20/"
+        "title": "Bleacher Nation: Patriots vs Chiefs touchdown scorer odds (FanDuel)",
+        "url": "https://www.bleachernation.com/betting/2026/12/21/pats-chiefs-td-odds/"
       },
       {
-        "title": "Basketballsphere: NBA Player Props Dec. 20, 2026",
-        "url": "https://basketballsphere.com/en/nba-player-props-dec-20-2026/"
+        "title": "Covers: NBA predictions and moneyline picks, Monday Dec. 21",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026"
+      },
+      {
+        "title": "FantasyData: NBA Vegas implied team totals, Dec 21 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-21"
+      },
+      {
+        "title": "Bleacher Nation: 76ers vs Hornets predictions, Dec 21 2026",
+        "url": "https://bleachernation.com/picks/2026/12/21/76ers-vs-hornets-predictions-best-bets-and-odds-monday-december-21-2026"
+      },
+      {
+        "title": "BettingPros: Pacers vs Lakers props and predictions, Dec 21 2026",
+        "url": "https://www.bettingpros.com/articles/best-pacers-vs-lakers-nba-props-picks-predictions-monday-december-21-2026/"
       }
     ]
   }

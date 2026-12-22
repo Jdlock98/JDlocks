@@ -483,7 +483,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 </style>
 <footer class="band" style="padding-top:0">
   <div class="wrap">
-    <p>Analytics chances are estimates from news and lines it finds online, not guarantees. Parlay chances multiply each leg's estimate, and the book's margin stacks with every leg you add. Lines move, so check the price at your book before betting. The Daily Drop, Locks and Top edges refresh every morning at 10 AM Eastern. Live searches on Bet finder and Bankroll plan run on JDLock Live with a free Claude account.</p>
+    <p>Analytics chances are estimates from news and lines it finds online, not guarantees. Parlay chances multiply each leg's estimate, and the book's margin stacks with every leg you add. Lines move, so check the price at your book before betting. The Daily Drop, Locks and Top edges refresh every morning by 9 AM Eastern. Live searches on Bet finder and Bankroll plan run on JDLock Live with a free Claude account.</p>
     <p>For entertainment only. Must be 21+ (18+ where allowed) and in a state where sports betting is legal. Bet only what you can afford to lose. If gambling stops being fun, call or text 1-800-GAMBLER.</p>
   </div>
 </footer>
@@ -764,7 +764,7 @@ function renderLocks(r,when){
 let PICKS=null;
 function loadCached(){
   const r=PICKS&&PICKS.locks;
-  if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop at 10 AM Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
+  if(!r||!(r.locks||[]).length){$('lList').innerHTML='<p class="empty">Today’s locks drop by 9 AM Eastern. Check back soon.</p>';$('lSrc').innerHTML='';$('lMsg').textContent='';return}
   const sp=$('lSport').value.toLowerCase();
   renderLocks(sp==='any'?r:{...r,locks:r.locks.filter(x=>String(x.sport||'').toLowerCase()===sp)},PICKS.updated);
   if(PICKS.day<dropKey())$('lMsg').textContent='These are the locks from '+PICKS.day+'. Today’s list is on its way.';
@@ -846,7 +846,7 @@ function renderEdges(r,when){
   renderSrc(r&&r.sources,'eSrc');
   $('eMsg').textContent=(list.length?`Top ${list.length} edges today${when?' · loaded '+when:''}. Check each line at your book before betting.`:'')+(eHid>0?` Hid ${eHid} that already started or weren\u2019t for today.`:'');
 }
-try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop at 10 AM Eastern. Check back soon.</p>'}
+try{throw 0}catch(e){$('eList').innerHTML='<p class="empty">Today’s top edges drop by 9 AM Eastern. Check back soon.</p>'}
 $('eGo').addEventListener('click',async()=>{
   if(!sample){$('eMsg').textContent='Analytics searches aren’t available in this view. Open the page on claude.ai while signed in.';return}
   const prompt=`Today is ${today()} (US Eastern time). Find today's best-value single bets across every sport with games today that have not started (NBA, NFL, NHL, MLB, college basketball, college football, soccer, UFC, tennis, golf, boxing, cricket, darts, rugby, esports, motorsports and any other sport with games or matches today).

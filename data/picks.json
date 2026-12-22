@@ -1,6 +1,6 @@
 {
   "day": "2026-12-22",
-  "updated": "9:21 AM",
+  "updated": "10:59 AM",
   "drop": {
     "play": {
       "legs": [
@@ -155,21 +155,141 @@
         "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
       }
     ],
-    "note": "No locks today: prop lines and game-log hit rates for tonight's three NBA games couldn't be confirmed at -200 to -600 before the 10 AM reset, so none are listed rather than loosening the rules."
+    "note": "No locks today: after checking game logs and prop prices across NBA and NHL, no prop had both a 90%+ hit rate and a confirmed -200 to -600 price at a licensed US book."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Thunder -2.5",
+        "selection": "Canadiens ML",
+        "sport": "NHL",
+        "game": "Canadiens at Blue Jackets",
+        "date": "2026-12-22",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-162",
+        "book": "DraftKings",
+        "estimated_probability": 0.655,
+        "reason": "Columbus is on a back-to-back and winless on zero rest; Montreal is 11-4-3 on the road and beat CBJ 5-2 recently."
+      },
+      {
+        "selection": "St. Louis Blues ML",
+        "sport": "NHL",
+        "game": "Blues at Lightning",
+        "date": "2026-12-22",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+200",
+        "book": "DraftKings",
+        "estimated_probability": 0.37,
+        "reason": "Tampa Bay is without Vasilevskiy, Hagel and Gourde, so backup Hildeby (.883) faces confirmed Blues starter Hofer (.918)."
+      },
+      {
+        "selection": "Duncan Robinson 4+ made 3-pointers",
         "sport": "NBA",
         "game": "Pistons at Thunder",
         "date": "2026-12-22",
         "start_time": "8:00 PM ET",
-        "market": "Spread",
-        "odds": "-109",
-        "estimated_probability": 0.56,
+        "market": "Player prop",
+        "odds": "+154",
         "book": "DraftKings",
-        "reason": "Detroit is without Cade Cunningham and Taurean Prince, and Shai Gilgeous-Alexander still drives OKC despite its injuries."
+        "estimated_probability": 0.43,
+        "reason": "OKC allows the most made threes in the NBA, and with Cunningham and Duren out Robinson (3.3 per game, 3+ in 5 of 6) gets more volume."
+      },
+      {
+        "selection": "Marist/Cincinnati Over 134.5",
+        "sport": "College basketball",
+        "game": "Marist at Cincinnati",
+        "date": "2026-12-22",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "+112",
+        "book": "BetRivers",
+        "estimated_probability": 0.505,
+        "reason": "Plus money on a total that a model makes a slight favorite to go over."
+      },
+      {
+        "selection": "Thunder ML",
+        "sport": "NBA",
+        "game": "Pistons at Thunder",
+        "date": "2026-12-22",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-131",
+        "book": "DraftKings",
+        "estimated_probability": 0.6,
+        "reason": "Detroit is now without Cunningham, Duren and Prince and has lost 4 of 5, while OKC has won 4 of 5 behind Gilgeous-Alexander."
+      },
+      {
+        "selection": "Golden Knights ML",
+        "sport": "NHL",
+        "game": "Golden Knights at Ducks",
+        "date": "2026-12-22",
+        "start_time": "9:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-122",
+        "book": "DraftKings",
+        "estimated_probability": 0.58,
+        "reason": "Projected goalies are Adin Hill (10-2-5) against Ville Husso (.868), a big mismatch at a near coin-flip price."
+      },
+      {
+        "selection": "American +3.5",
+        "sport": "College basketball",
+        "game": "American at Pennsylvania",
+        "date": "2026-12-22",
+        "start_time": "6:00 PM ET",
+        "market": "Spread",
+        "odds": "+100",
+        "book": "FanDuel",
+        "estimated_probability": 0.53,
+        "reason": "Even money on a spread a model rates near 56% to cover, trimmed for caution."
+      },
+      {
+        "selection": "Sabres/Penguins Over 6.5",
+        "sport": "NHL",
+        "game": "Sabres at Penguins",
+        "date": "2026-12-22",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-125",
+        "book": "DraftKings",
+        "estimated_probability": 0.585,
+        "reason": "Both teams are 21-15 to the over, Buffalo has gone over four straight, and both projected goalies sit under .880."
+      },
+      {
+        "selection": "Eastern Washington +5",
+        "sport": "College basketball",
+        "game": "Eastern Washington at Washington State",
+        "date": "2026-12-22",
+        "start_time": "10:00 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "Caesars",
+        "estimated_probability": 0.55,
+        "reason": "A model makes the underdog about 58% to cover; trimmed to a modest edge."
+      },
+      {
+        "selection": "Brown +5.5",
+        "sport": "College basketball",
+        "game": "Stony Brook at Brown",
+        "date": "2026-12-22",
+        "start_time": "4:00 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "FanDuel",
+        "estimated_probability": 0.55,
+        "reason": "Home underdog that a model rates about 58% to cover; trimmed to a modest edge."
+      },
+      {
+        "selection": "Sharks/Kraken Over 6.5",
+        "sport": "NHL",
+        "game": "Sharks at Kraken",
+        "date": "2026-12-22",
+        "start_time": "9:40 PM ET",
+        "market": "Total",
+        "odds": "-130",
+        "book": "DraftKings",
+        "estimated_probability": 0.59,
+        "reason": "Seattle is 23-12 to the over with 35 goals in its last four, and both earlier meetings went over."
       },
       {
         "selection": "Wild ML",
@@ -179,9 +299,9 @@
         "start_time": "8:00 PM ET",
         "market": "Moneyline",
         "odds": "-192",
-        "estimated_probability": 0.69,
         "book": "DraftKings",
-        "reason": "Minnesota is 24-7 and hosts a 14-17 Los Angeles team with a low-scoring profile."
+        "estimated_probability": 0.68,
+        "reason": "Wallstedt is confirmed (2.33 goals against) and the Kings are projected to start Anton Forsberg (3-8-2)."
       },
       {
         "selection": "Devils ML",
@@ -191,9 +311,21 @@
         "start_time": "7:00 PM ET",
         "market": "Moneyline",
         "odds": "-162",
-        "estimated_probability": 0.65,
         "book": "DraftKings",
-        "reason": "New Jersey is 27-10 and faces an 18-16 Rangers team on the road at a modest price."
+        "estimated_probability": 0.64,
+        "reason": "Projected Hellebuyck (16-3-0, .912) against Dylan Garand (.899) is a clear goaltending edge for the 27-10 Devils."
+      },
+      {
+        "selection": "Raptors +1.5",
+        "sport": "NBA",
+        "game": "Raptors at Wizards",
+        "date": "2026-12-22",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-117",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Even without Barnes, Toronto has won two straight and faces a 10-19 Wizards team under an interim coach."
       },
       {
         "selection": "Mavericks/Warriors Over 227.5",
@@ -203,9 +335,9 @@
         "start_time": "10:30 PM ET",
         "market": "Total",
         "odds": "-108",
-        "estimated_probability": 0.55,
         "book": "DraftKings",
-        "reason": "Golden State has scored 112+ in all six games since Stephen Curry returned and has allowed 115+ in three of its last four."
+        "estimated_probability": 0.54,
+        "reason": "Golden State has scored 112+ in all six games since Curry returned and has allowed 115+ in three of four."
       },
       {
         "selection": "Stars ML",
@@ -215,110 +347,66 @@
         "start_time": "8:00 PM ET",
         "market": "Moneyline",
         "odds": "-245",
-        "estimated_probability": 0.74,
         "book": "DraftKings",
-        "reason": "Dallas (21-12) hosts a 14-19 Calgary team that projects for the lowest implied total on the board."
-      },
-      {
-        "selection": "Villanova ML",
-        "sport": "College basketball",
-        "game": "Providence at Villanova",
-        "date": "2026-12-22",
-        "start_time": "6:30 PM ET",
-        "market": "Moneyline",
-        "odds": "-128",
-        "estimated_probability": 0.59,
-        "book": "DraftKings",
-        "reason": "Villanova at home against Providence is priced near a coin flip, and home court is worth more than the line suggests."
-      },
-      {
-        "selection": "Raptors ML",
-        "sport": "NBA",
-        "game": "Raptors at Wizards",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-105",
-        "estimated_probability": 0.54,
-        "book": "DraftKings",
-        "reason": "Toronto is the better team at 12-16 against a 10-19 Washington side and is close to a pick'em price."
-      },
-      {
-        "selection": "Red Wings ML",
-        "sport": "NHL",
-        "game": "Maple Leafs at Red Wings",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-155",
-        "estimated_probability": 0.635,
-        "book": "DraftKings",
-        "reason": "Toronto is 12-20 and has struggled, while Detroit is at home."
-      },
-      {
-        "selection": "Canadiens ML",
-        "sport": "NHL",
-        "game": "Canadiens at Blue Jackets",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-162",
-        "estimated_probability": 0.645,
-        "book": "DraftKings",
-        "reason": "Montreal (18-12) is the stronger side against a 16-17 Columbus team."
-      },
-      {
-        "selection": "Lightning ML",
-        "sport": "NHL",
-        "game": "Blues at Lightning",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-245",
-        "estimated_probability": 0.735,
-        "book": "DraftKings",
-        "reason": "Tampa Bay at home projects for nearly 3.8 goals against a St. Louis team allowing plenty."
-      },
-      {
-        "selection": "Predators ML",
-        "sport": "NHL",
-        "game": "Jets at Predators",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-155",
-        "estimated_probability": 0.63,
-        "book": "DraftKings",
-        "reason": "Nashville is 19-10 at home against an 18-15 Winnipeg team."
+        "estimated_probability": 0.73,
+        "reason": "Calgary is last in the league in scoring and faces Oettinger; edge kept small with Rantanen, Seguin and Duchene out for Dallas."
       }
     ],
+    "note": "Rebuilt at 11 AM with injury and goalie news. Goalies were mostly unconfirmed then, so recheck them before puck drop.",
     "sources": [
-      {
-        "title": "ESPN NBA odds (DraftKings)",
-        "url": "https://www.espn.com/nba/odds"
-      },
       {
         "title": "ESPN NHL odds (DraftKings)",
         "url": "https://www.espn.com/nhl/odds"
       },
       {
-        "title": "ESPN men's college basketball lines (DraftKings)",
-        "url": "https://www.espn.com/mens-college-basketball/lines"
+        "title": "ESPN NBA odds (DraftKings)",
+        "url": "https://www.espn.com/nba/odds"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions: Tuesday (12/22)",
+        "title": "Daily Faceoff starting goalies Dec 22",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+      },
+      {
+        "title": "BettingPros NBA picks Tuesday 12/22",
         "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/"
       },
       {
-        "title": "TeamRankings Pistons at Thunder injury report",
-        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
+        "title": "Dimers best bets 12/22/2026",
+        "url": "https://www.dimers.com/news/best-bets-12-22-2026-ac"
       },
       {
-        "title": "FantasyData NHL implied team totals Dec 22, 2026",
-        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
+        "title": "Dimers NBA best bets 12/22/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-22-2026-ac"
+      },
+      {
+        "title": "SI NHL best bets: Canadiens-Blue Jackets, Sabres-Penguins, Sharks-Kraken",
+        "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-canadiens-blue-jackets-sabres-penguins-sharks-kraken-01maecn07m0g"
+      },
+      {
+        "title": "Bleacher Nation Lightning vs Blues",
+        "url": "https://www.bleachernation.com/picks/2026/12/22/lightning-vs-blues-prediction-odds-picks-best-bets-tuesday-december-22-2026/"
+      },
+      {
+        "title": "Bleacher Nation Stars vs Flames",
+        "url": "https://www.bleachernation.com/picks/2026/12/22/stars-vs-flames-prediction-odds-picks-best-bets-tuesday-december-22-2026/"
+      },
+      {
+        "title": "Bleacher Nation Sabres vs Penguins",
+        "url": "https://www.bleachernation.com/picks/2026/12/22/sabres-vs-penguins-prediction-picks-live-odds-and-moneyline-tuesday-december-22-2026/"
+      },
+      {
+        "title": "Lineups.com Mavericks-Warriors",
+        "url": "https://www.lineups.com/articles/mavericks-warriors-nba-picks-predictions-odds-for-tuesday-december-22-2026/"
+      },
+      {
+        "title": "TeamRankings Raptors-Wizards simulation",
+        "url": "https://www.teamrankings.com/nba/matchup/raptors-wizards-2026-12-22/simulation"
+      },
+      {
+        "title": "Rotowire college basketball best bets Dec 22",
+        "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-22-152861"
       }
-    ],
-    "note": "Small edges on DraftKings lines; NBA has only three games tonight, so the NHL slate fills most of the list."
+    ]
   },
   "handsfree": {
     "singles": [
@@ -519,14 +607,14 @@
               "estimated_probability": 0.69
             },
             {
-              "selection": "Lightning ML",
+              "selection": "Devils ML",
               "sport": "NHL",
-              "game": "Blues at Lightning",
+              "game": "Devils at Rangers",
               "date": "2026-12-22",
               "start_time": "7:00 PM ET",
               "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.735
+              "odds": "-162",
+              "estimated_probability": 0.64
             },
             {
               "selection": "Canadiens ML",
@@ -541,7 +629,7 @@
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Four NHL favorites in different games at about +390."
+          "reasoning": "Four NHL favorites in different games: Stars, Wild, Devils and Canadiens."
         }
       }
     ],
@@ -572,19 +660,19 @@
             "stake": 8.0,
             "legs": [
               {
-                "selection": "Lightning ML",
+                "selection": "Canadiens ML",
                 "sport": "NHL",
-                "game": "Blues at Lightning",
+                "game": "Canadiens at Blue Jackets",
                 "date": "2026-12-22",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.735
+                "odds": "-162",
+                "estimated_probability": 0.655
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay projects for a big scoring edge at home."
+            "reason": "Columbus is on a back-to-back against a strong road team."
           },
           {
             "stake": 8.0,
@@ -605,7 +693,7 @@
             "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
           }
         ],
-        "note": "Three favorites we rate at about 69-74%."
+        "note": "Three favorites we rate at about 65-74%."
       },
       {
         "amount": 25,
@@ -851,19 +939,19 @@
             "stake": 16.0,
             "legs": [
               {
-                "selection": "Lightning ML",
+                "selection": "Canadiens ML",
                 "sport": "NHL",
-                "game": "Blues at Lightning",
+                "game": "Canadiens at Blue Jackets",
                 "date": "2026-12-22",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.735
+                "odds": "-162",
+                "estimated_probability": 0.655
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay projects for a big scoring edge at home."
+            "reason": "Columbus is on a back-to-back against a strong road team."
           },
           {
             "stake": 16.0,
@@ -884,7 +972,7 @@
             "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
           }
         ],
-        "note": "Three favorites we rate at about 69-74%."
+        "note": "Three favorites we rate at about 65-74%."
       },
       {
         "amount": 50,
@@ -1130,19 +1218,19 @@
             "stake": 32.0,
             "legs": [
               {
-                "selection": "Lightning ML",
+                "selection": "Canadiens ML",
                 "sport": "NHL",
-                "game": "Blues at Lightning",
+                "game": "Canadiens at Blue Jackets",
                 "date": "2026-12-22",
                 "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.735
+                "odds": "-162",
+                "estimated_probability": 0.655
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Tampa Bay projects for a big scoring edge at home."
+            "reason": "Columbus is on a back-to-back against a strong road team."
           },
           {
             "stake": 32.0,
@@ -1163,7 +1251,7 @@
             "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
           }
         ],
-        "note": "Three favorites we rate at about 69-74%."
+        "note": "Three favorites we rate at about 65-74%."
       },
       {
         "amount": 100,
@@ -1408,6 +1496,10 @@
       {
         "title": "FantasyData NHL implied team totals Dec 22, 2026",
         "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
+      },
+      {
+        "title": "Daily Faceoff starting goalies Dec 22",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
       }
     ]
   }

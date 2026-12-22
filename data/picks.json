@@ -1,6 +1,6 @@
 {
   "day": "2026-12-22",
-  "updated": "10:59 AM",
+  "updated": "11:56 AM",
   "drop": {
     "play": {
       "legs": [
@@ -128,34 +128,55 @@
     ]
   },
   "locks": {
-    "locks": [],
-    "sources": [
+    "locks": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
-        "url": "https://www.espn.com/nba/odds"
+        "player": "Duncan Robinson",
+        "team": "Detroit Pistons",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Pistons at Thunder",
+        "date": "2026-12-22",
+        "start_time": "8:00 PM ET",
+        "odds": "-333",
+        "book": "bet365",
+        "hit": "19/20",
+        "hit_rate": 0.95,
+        "games": 20
       },
       {
-        "title": "ESPN NHL odds (DraftKings)",
-        "url": "https://www.espn.com/nhl/odds"
-      },
-      {
-        "title": "ESPN men's college basketball lines (DraftKings)",
-        "url": "https://www.espn.com/mens-college-basketball/lines"
-      },
-      {
-        "title": "BettingPros NBA Picks & Predictions: Tuesday (12/22)",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/"
-      },
-      {
-        "title": "TeamRankings Pistons at Thunder injury report",
-        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
-      },
-      {
-        "title": "FantasyData NHL implied team totals Dec 22, 2026",
-        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
+        "player": "Aday Mara",
+        "team": "Oklahoma City Thunder",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Pistons at Thunder",
+        "date": "2026-12-22",
+        "start_time": "8:00 PM ET",
+        "odds": "-222",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
       }
     ],
-    "note": "No locks today: after checking game logs and prop prices across NBA and NHL, no prop had both a 90%+ hit rate and a confirmed -200 to -600 price at a licensed US book."
+    "sources": [
+      {
+        "title": "statz.ai NBA hit rates (bet365 10+ points prices)",
+        "url": "https://statz.ai/nba/hit-rates"
+      },
+      {
+        "title": "ESPN Duncan Robinson game log",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/3157465"
+      },
+      {
+        "title": "FOX Sports Aday Mara game log",
+        "url": "https://www.foxsports.com/nba/aday-mara-player-game-log"
+      },
+      {
+        "title": "TeamRankings Pistons at Thunder injuries",
+        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
+      }
+    ],
+    "note": "Only two props qualified today; NHL alternate-line prices couldn't be found. Both are 10+ point milestones priced at bet365."
   },
   "edges": {
     "edges": [

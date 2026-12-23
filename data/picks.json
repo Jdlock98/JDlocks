@@ -1,6 +1,6 @@
 {
   "day": "2026-12-23",
-  "updated": "8:24 AM",
+  "updated": "8:31 AM",
   "drop": {
     "play": {
       "legs": [
@@ -145,6 +145,10 @@
     "locks": [],
     "sources": [
       {
+        "title": "statz.ai NBA rebounds hit rates (8+)",
+        "url": "https://statz.ai/nba/nba-props?at=8&stat=reb"
+      },
+      {
         "title": "statz.ai NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
       },
@@ -153,7 +157,7 @@
         "url": "https://statz.ai/nba/nba-props"
       }
     ],
-    "note": "No locks today: statz.ai and the other hit-rate pages we could reach still showed last night's slate, and we found no -200 to -600 prop for tonight we could verify at 90%+ against game logs before the 9 AM deadline. We won't post unverified locks."
+    "note": "No locks today: tonight's 90%+ hit-rate props on statz.ai (e.g., Towns, Davis, Kessler 8+ rebounds) were priced only at non-US books or shorter than -600 at DraftKings and BetRivers, and we could not confirm a US-book price from -200 to -600 for any of them before 9 AM."
   },
   "edges": {
     "edges": [

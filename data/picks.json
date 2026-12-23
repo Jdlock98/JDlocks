@@ -1,433 +1,370 @@
 {
-  "day": "2026-12-22",
-  "updated": "11:56 AM",
+  "day": "2026-12-23",
+  "updated": "8:24 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Thunder -2.5",
-          "sport": "NBA",
-          "game": "Pistons at Thunder",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
+          "selection": "Louisiana -3.5",
+          "sport": "College football",
+          "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+          "date": "2026-12-23",
+          "start_time": "2:00 PM ET",
           "market": "Spread",
-          "odds": "-109",
-          "estimated_probability": 0.56
+          "odds": "-104",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "DraftKings",
-      "reasoning": "Detroit is without Cade Cunningham and Taurean Prince, and Jalen Duren is day to day. Oklahoma City is banged up too, but Shai Gilgeous-Alexander is playing and the Thunder have won four of five, three by 10 or more."
+      "book": "FanDuel",
+      "reasoning": "Jacksonville State's starting quarterback Caden Creel opted out for the transfer portal, so backup Jack Moran starts and their top receiver is questionable. Louisiana is the healthier side, VSIN and numberFire both back the Cajuns, and -3.5 at -104 is close to the Circa number of -3."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Stars ML",
-          "sport": "NHL",
-          "game": "Flames at Stars",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-245",
-          "estimated_probability": 0.74
-        },
-        {
-          "selection": "Wild ML",
-          "sport": "NHL",
-          "game": "Kings at Wild",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-192",
-          "estimated_probability": 0.69
-        },
-        {
-          "selection": "Devils ML",
-          "sport": "NHL",
-          "game": "Devils at Rangers",
-          "date": "2026-12-22",
-          "start_time": "7:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-162",
-          "estimated_probability": 0.65
-        },
-        {
-          "selection": "Thunder -2.5",
+          "selection": "Spurs/Nets Over 216.5",
           "sport": "NBA",
-          "game": "Pistons at Thunder",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
+          "game": "Spurs at Nets",
+          "date": "2026-12-23",
+          "start_time": "7:30 PM ET",
+          "market": "Total",
+          "odds": "-105",
+          "estimated_probability": 0.545
+        },
+        {
+          "selection": "Luka Doncic Over 4.5 made threes",
+          "sport": "NBA",
+          "game": "Nuggets at Lakers",
+          "date": "2026-12-23",
+          "start_time": "10:00 PM ET",
+          "market": "Player prop",
+          "odds": "-105",
+          "estimated_probability": 0.54
+        },
+        {
+          "selection": "Celtics -10.5",
+          "sport": "NBA",
+          "game": "Trail Blazers at Celtics",
+          "date": "2026-12-23",
+          "start_time": "7:30 PM ET",
           "market": "Spread",
-          "odds": "-109",
-          "estimated_probability": 0.56
+          "odds": "-104",
+          "estimated_probability": 0.54
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Three NHL favorites with strong records against weaker opponents, plus our Play of the Day, priced at about +560 at DraftKings. We estimate it hits close to 19% of the time against about 15% implied."
+      "reasoning": "Three DraftKings legs we like on their own: Spurs-Nets over 216.5 (a BettingPros pick), Luka Doncic 5+ threes against a Denver team that gives up the 5th-most made threes, and Boston -10.5 against a Portland team missing Lillard and Sharpe. Pays about +647."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Thunder -2.5",
+          "selection": "Louisiana moneyline",
+          "sport": "College football",
+          "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+          "date": "2026-12-23",
+          "start_time": "2:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-164",
+          "estimated_probability": 0.65
+        },
+        {
+          "selection": "Spurs moneyline",
           "sport": "NBA",
-          "game": "Pistons at Thunder",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
-          "market": "Spread",
-          "odds": "-109",
-          "estimated_probability": 0.56
+          "game": "Spurs at Nets",
+          "date": "2026-12-23",
+          "start_time": "7:30 PM ET",
+          "market": "Moneyline",
+          "odds": "-524",
+          "estimated_probability": 0.86
         },
         {
-          "selection": "Stars ML",
-          "sport": "NHL",
-          "game": "Flames at Stars",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
+          "selection": "Celtics moneyline",
+          "sport": "NBA",
+          "game": "Trail Blazers at Celtics",
+          "date": "2026-12-23",
+          "start_time": "7:30 PM ET",
           "market": "Moneyline",
-          "odds": "-245",
-          "estimated_probability": 0.74
-        },
-        {
-          "selection": "Wild ML",
-          "sport": "NHL",
-          "game": "Kings at Wild",
-          "date": "2026-12-22",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-192",
-          "estimated_probability": 0.69
+          "odds": "-413",
+          "estimated_probability": 0.83
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Our top NBA side paired with the two NHL favorites we like most, in three different games across two sports, at about +310."
+      "reasoning": "Three favorites in different games across two sports: Louisiana against a Jacksonville State side missing its starting QB, San Antonio with Wembanyama back against thin Brooklyn, and Boston against a depleted Portland. The Louisiana price is FanDuel's -164; check DraftKings' price for that leg before betting."
     },
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
+        "title": "ESPN NBA odds (DraftKings lines)",
         "url": "https://www.espn.com/nba/odds"
       },
       {
-        "title": "ESPN NHL odds (DraftKings)",
-        "url": "https://www.espn.com/nhl/odds"
+        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
+        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
       },
       {
-        "title": "ESPN men's college basketball lines (DraftKings)",
-        "url": "https://www.espn.com/mens-college-basketball/lines"
+        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions: Tuesday (12/22)",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/"
+        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "TeamRankings Pistons at Thunder injury report",
-        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
+        "title": "Dimers NBA player props 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
       },
       {
-        "title": "FantasyData NHL implied team totals Dec 22, 2026",
-        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
+        "title": "Dimers NBA best bets 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
+      },
+      {
+        "title": "Covers NBA injuries",
+        "url": "https://www.covers.com/sport/basketball/nba/injuries"
+      },
+      {
+        "title": "Sportsmole NBA picks 23 December 2026",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
+      },
+      {
+        "title": "SI: Jazz-Knicks injury report, Brunson status",
+        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
+      },
+      {
+        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
+        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+      },
+      {
+        "title": "VSIN New Orleans Bowl prediction 2026",
+        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+      },
+      {
+        "title": "Covers bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
     ]
   },
   "locks": {
-    "locks": [
-      {
-        "player": "Duncan Robinson",
-        "team": "Detroit Pistons",
-        "sport": "NBA",
-        "prop": "Over 9.5 points",
-        "game": "Pistons at Thunder",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "odds": "-333",
-        "book": "bet365",
-        "hit": "19/20",
-        "hit_rate": 0.95,
-        "games": 20
-      },
-      {
-        "player": "Aday Mara",
-        "team": "Oklahoma City Thunder",
-        "sport": "NBA",
-        "prop": "Over 9.5 points",
-        "game": "Pistons at Thunder",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "odds": "-222",
-        "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
-      }
-    ],
+    "locks": [],
     "sources": [
       {
-        "title": "statz.ai NBA hit rates (bet365 10+ points prices)",
+        "title": "statz.ai NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
       },
       {
-        "title": "ESPN Duncan Robinson game log",
-        "url": "https://www.espn.com/nba/player/gamelog/_/id/3157465"
-      },
-      {
-        "title": "FOX Sports Aday Mara game log",
-        "url": "https://www.foxsports.com/nba/aday-mara-player-game-log"
-      },
-      {
-        "title": "TeamRankings Pistons at Thunder injuries",
-        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
+        "title": "statz.ai NBA props",
+        "url": "https://statz.ai/nba/nba-props"
       }
     ],
-    "note": "Only two props qualified today; NHL alternate-line prices couldn't be found. Both are 10+ point milestones priced at bet365."
+    "note": "No locks today: statz.ai and the other hit-rate pages we could reach still showed last night's slate, and we found no -200 to -600 prop for tonight we could verify at 90%+ against game logs before the 9 AM deadline. We won't post unverified locks."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Canadiens ML",
-        "sport": "NHL",
-        "game": "Canadiens at Blue Jackets",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-162",
-        "book": "DraftKings",
-        "estimated_probability": 0.655,
-        "reason": "Columbus is on a back-to-back and winless on zero rest; Montreal is 11-4-3 on the road and beat CBJ 5-2 recently."
-      },
-      {
-        "selection": "St. Louis Blues ML",
-        "sport": "NHL",
-        "game": "Blues at Lightning",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+200",
-        "book": "DraftKings",
-        "estimated_probability": 0.37,
-        "reason": "Tampa Bay is without Vasilevskiy, Hagel and Gourde, so backup Hildeby (.883) faces confirmed Blues starter Hofer (.918)."
-      },
-      {
-        "selection": "Duncan Robinson 4+ made 3-pointers",
+        "selection": "Kevin Porter Jr. Over 3.5 assists",
         "sport": "NBA",
-        "game": "Pistons at Thunder",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
+        "game": "Hornets at Magic",
+        "date": "2026-12-23",
+        "start_time": "7:00 PM ET",
         "market": "Player prop",
-        "odds": "+154",
-        "book": "DraftKings",
-        "estimated_probability": 0.43,
-        "reason": "OKC allows the most made threes in the NBA, and with Cunningham and Duren out Robinson (3.3 per game, 3+ in 5 of 6) gets more volume."
+        "odds": "+135",
+        "book": "ESPN BET",
+        "estimated_probability": 0.49,
+        "reason": "Dimers model gives 52.8% for 4+ assists against a +135 price; Charlotte is without Knueppel."
       },
       {
-        "selection": "Marist/Cincinnati Over 134.5",
-        "sport": "College basketball",
-        "game": "Marist at Cincinnati",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Total",
-        "odds": "+112",
-        "book": "BetRivers",
-        "estimated_probability": 0.505,
-        "reason": "Plus money on a total that a model makes a slight favorite to go over."
-      },
-      {
-        "selection": "Thunder ML",
-        "sport": "NBA",
-        "game": "Pistons at Thunder",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-131",
-        "book": "DraftKings",
-        "estimated_probability": 0.6,
-        "reason": "Detroit is now without Cunningham, Duren and Prince and has lost 4 of 5, while OKC has won 4 of 5 behind Gilgeous-Alexander."
-      },
-      {
-        "selection": "Golden Knights ML",
-        "sport": "NHL",
-        "game": "Golden Knights at Ducks",
-        "date": "2026-12-22",
-        "start_time": "9:30 PM ET",
-        "market": "Moneyline",
-        "odds": "-122",
-        "book": "DraftKings",
-        "estimated_probability": 0.58,
-        "reason": "Projected goalies are Adin Hill (10-2-5) against Ville Husso (.868), a big mismatch at a near coin-flip price."
-      },
-      {
-        "selection": "American +3.5",
-        "sport": "College basketball",
-        "game": "American at Pennsylvania",
-        "date": "2026-12-22",
-        "start_time": "6:00 PM ET",
+        "selection": "Louisiana -3.5",
+        "sport": "College football",
+        "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+        "date": "2026-12-23",
+        "start_time": "2:00 PM ET",
         "market": "Spread",
-        "odds": "+100",
+        "odds": "-104",
+        "book": "FanDuel",
+        "estimated_probability": 0.55,
+        "reason": "Jacksonville State lost starting QB Caden Creel to the portal, and Circa sits at -3, so -3.5 at -104 is fair value on the stronger side."
+      },
+      {
+        "selection": "Josh Giddey Over 8.5 assists",
+        "sport": "NBA",
+        "game": "Bulls at Heat",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Player prop",
+        "odds": "+104",
         "book": "FanDuel",
         "estimated_probability": 0.53,
-        "reason": "Even money on a spread a model rates near 56% to cover, trimmed for caution."
+        "reason": "Giddey is Chicago's primary creator and Dimers backs 9+ assists at even money."
       },
       {
-        "selection": "Sabres/Penguins Over 6.5",
-        "sport": "NHL",
-        "game": "Sabres at Penguins",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Total",
-        "odds": "-125",
-        "book": "DraftKings",
-        "estimated_probability": 0.585,
-        "reason": "Both teams are 21-15 to the over, Buffalo has gone over four straight, and both projected goalies sit under .880."
-      },
-      {
-        "selection": "Eastern Washington +5",
-        "sport": "College basketball",
-        "game": "Eastern Washington at Washington State",
-        "date": "2026-12-22",
-        "start_time": "10:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "Caesars",
-        "estimated_probability": 0.55,
-        "reason": "A model makes the underdog about 58% to cover; trimmed to a modest edge."
-      },
-      {
-        "selection": "Brown +5.5",
-        "sport": "College basketball",
-        "game": "Stony Brook at Brown",
-        "date": "2026-12-22",
-        "start_time": "4:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
+        "selection": "Matas Buzelis Over 5.5 rebounds",
+        "sport": "NBA",
+        "game": "Bulls at Heat",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Player prop",
+        "odds": "+122",
         "book": "FanDuel",
-        "estimated_probability": 0.55,
-        "reason": "Home underdog that a model rates about 58% to cover; trimmed to a modest edge."
+        "estimated_probability": 0.49,
+        "reason": "Dimers flags Buzelis rebounds at plus money in a high-possession game."
       },
       {
-        "selection": "Sharks/Kraken Over 6.5",
-        "sport": "NHL",
-        "game": "Sharks at Kraken",
-        "date": "2026-12-22",
-        "start_time": "9:40 PM ET",
+        "selection": "Spurs/Nets Over 216.5",
+        "sport": "NBA",
+        "game": "Spurs at Nets",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
         "market": "Total",
-        "odds": "-130",
+        "odds": "-105",
         "book": "DraftKings",
-        "estimated_probability": 0.59,
-        "reason": "Seattle is 23-12 to the over with 35 goals in its last four, and both earlier meetings went over."
+        "estimated_probability": 0.545,
+        "reason": "BettingPros (DraftKings) likes the over; Wembanyama is back and Brooklyn plays fast at home."
       },
       {
-        "selection": "Wild ML",
-        "sport": "NHL",
-        "game": "Kings at Wild",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-192",
-        "book": "DraftKings",
-        "estimated_probability": 0.68,
-        "reason": "Wallstedt is confirmed (2.33 goals against) and the Kings are projected to start Anton Forsberg (3-8-2)."
-      },
-      {
-        "selection": "Devils ML",
-        "sport": "NHL",
-        "game": "Devils at Rangers",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-162",
-        "book": "DraftKings",
-        "estimated_probability": 0.64,
-        "reason": "Projected Hellebuyck (16-3-0, .912) against Dylan Garand (.899) is a clear goaltending edge for the 27-10 Devils."
-      },
-      {
-        "selection": "Raptors +1.5",
-        "sport": "NBA",
-        "game": "Raptors at Wizards",
-        "date": "2026-12-22",
-        "start_time": "7:00 PM ET",
-        "market": "Spread",
-        "odds": "-117",
-        "book": "DraftKings",
-        "estimated_probability": 0.56,
-        "reason": "Even without Barnes, Toronto has won two straight and faces a 10-19 Wizards team under an interim coach."
-      },
-      {
-        "selection": "Mavericks/Warriors Over 227.5",
-        "sport": "NBA",
-        "game": "Mavericks at Warriors",
-        "date": "2026-12-22",
-        "start_time": "10:30 PM ET",
+        "selection": "Under 48.5",
+        "sport": "College football",
+        "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+        "date": "2026-12-23",
+        "start_time": "2:00 PM ET",
         "market": "Total",
         "odds": "-108",
+        "book": "FanDuel",
+        "estimated_probability": 0.55,
+        "reason": "Jacksonville State turns to backup Jack Moran at QB, which should slow the game."
+      },
+      {
+        "selection": "Celtics -10.5",
+        "sport": "NBA",
+        "game": "Trail Blazers at Celtics",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-104",
         "book": "DraftKings",
         "estimated_probability": 0.54,
-        "reason": "Golden State has scored 112+ in all six games since Curry returned and has allowed 115+ in three of four."
+        "reason": "Portland is without Lillard and Sharpe, with Morant doubtful."
       },
       {
-        "selection": "Stars ML",
-        "sport": "NHL",
-        "game": "Flames at Stars",
-        "date": "2026-12-22",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-245",
+        "selection": "Luka Doncic Over 4.5 made threes",
+        "sport": "NBA",
+        "game": "Nuggets at Lakers",
+        "date": "2026-12-23",
+        "start_time": "10:00 PM ET",
+        "market": "Player prop",
+        "odds": "-105",
         "book": "DraftKings",
-        "estimated_probability": 0.73,
-        "reason": "Calgary is last in the league in scoring and faces Oettinger; edge kept small with Rantanen, Seguin and Duchene out for Dallas."
+        "estimated_probability": 0.54,
+        "reason": "Doncic hit 5+ threes in 4 of his last 5 on 15 attempts a game; Denver allows the 5th-most made threes."
+      },
+      {
+        "selection": "Bulls/Heat Under 237.5",
+        "sport": "NBA",
+        "game": "Bulls at Heat",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Total",
+        "odds": "-112",
+        "book": "DraftKings",
+        "estimated_probability": 0.555,
+        "reason": "Dimers model leans to the under at a high 237.5 total."
+      },
+      {
+        "selection": "Bulls +8.5",
+        "sport": "NBA",
+        "game": "Bulls at Heat",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Miami at -8.5 is a lot against a Bulls team that plays at pace; Sportsmole leans to Chicago."
+      },
+      {
+        "selection": "Jazz/Knicks Under 223.5",
+        "sport": "NBA",
+        "game": "Jazz at Knicks",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Total",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Brunson's wrist leaves New York without its main scorer; Sportsmole leans to the under."
+      },
+      {
+        "selection": "Spurs -11.5",
+        "sport": "NBA",
+        "game": "Spurs at Nets",
+        "date": "2026-12-23",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-106",
+        "book": "DraftKings",
+        "estimated_probability": 0.54,
+        "reason": "Brooklyn is thin and San Antonio has Wembanyama back; Sportsmole and BettingPros both lean to San Antonio."
+      },
+      {
+        "selection": "Lakers -4.5",
+        "sport": "NBA",
+        "game": "Nuggets at Lakers",
+        "date": "2026-12-23",
+        "start_time": "10:00 PM ET",
+        "market": "Spread",
+        "odds": "-115",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "The Lakers have Doncic back after he missed the first meeting, and Denver's Brazile is day to day."
       }
     ],
-    "note": "Rebuilt at 11 AM with injury and goalie news. Goalies were mostly unconfirmed then, so recheck them before puck drop.",
     "sources": [
       {
-        "title": "ESPN NHL odds (DraftKings)",
-        "url": "https://www.espn.com/nhl/odds"
-      },
-      {
-        "title": "ESPN NBA odds (DraftKings)",
+        "title": "ESPN NBA odds (DraftKings lines)",
         "url": "https://www.espn.com/nba/odds"
       },
       {
-        "title": "Daily Faceoff starting goalies Dec 22",
-        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
+        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
       },
       {
-        "title": "BettingPros NBA picks Tuesday 12/22",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/"
+        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "Dimers best bets 12/22/2026",
-        "url": "https://www.dimers.com/news/best-bets-12-22-2026-ac"
+        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "Dimers NBA best bets 12/22/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-22-2026-ac"
+        "title": "Dimers NBA player props 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
       },
       {
-        "title": "SI NHL best bets: Canadiens-Blue Jackets, Sabres-Penguins, Sharks-Kraken",
-        "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-canadiens-blue-jackets-sabres-penguins-sharks-kraken-01maecn07m0g"
+        "title": "Dimers NBA best bets 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
       },
       {
-        "title": "Bleacher Nation Lightning vs Blues",
-        "url": "https://www.bleachernation.com/picks/2026/12/22/lightning-vs-blues-prediction-odds-picks-best-bets-tuesday-december-22-2026/"
+        "title": "Covers NBA injuries",
+        "url": "https://www.covers.com/sport/basketball/nba/injuries"
       },
       {
-        "title": "Bleacher Nation Stars vs Flames",
-        "url": "https://www.bleachernation.com/picks/2026/12/22/stars-vs-flames-prediction-odds-picks-best-bets-tuesday-december-22-2026/"
+        "title": "Sportsmole NBA picks 23 December 2026",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
       },
       {
-        "title": "Bleacher Nation Sabres vs Penguins",
-        "url": "https://www.bleachernation.com/picks/2026/12/22/sabres-vs-penguins-prediction-picks-live-odds-and-moneyline-tuesday-december-22-2026/"
+        "title": "SI: Jazz-Knicks injury report, Brunson status",
+        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
       },
       {
-        "title": "Lineups.com Mavericks-Warriors",
-        "url": "https://www.lineups.com/articles/mavericks-warriors-nba-picks-predictions-odds-for-tuesday-december-22-2026/"
+        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
+        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
       },
       {
-        "title": "TeamRankings Raptors-Wizards simulation",
-        "url": "https://www.teamrankings.com/nba/matchup/raptors-wizards-2026-12-22/simulation"
+        "title": "VSIN New Orleans Bowl prediction 2026",
+        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
       },
       {
-        "title": "Rotowire college basketball best bets Dec 22",
-        "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-22-152861"
+        "title": "Covers bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
-    ]
+    ],
+    "note": "13 edges: 12 NBA and 1 college football (New Orleans Bowl). The NHL is on its holiday break, and we couldn't confirm US-book prices for the other bowls in time."
   },
   "handsfree": {
     "singles": [
@@ -436,19 +373,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Mavericks/Warriors Over 227.5",
+              "selection": "Spurs/Nets Over 216.5",
               "sport": "NBA",
-              "game": "Mavericks at Warriors",
-              "date": "2026-12-22",
-              "start_time": "10:30 PM ET",
+              "game": "Spurs at Nets",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
               "market": "Total",
-              "odds": "-108",
-              "estimated_probability": 0.55
+              "odds": "-105",
+              "estimated_probability": 0.545
             }
           ],
           "book": "DraftKings",
-          "risk": "Medium",
-          "reasoning": "Golden State has scored 112+ in six straight with Curry back."
+          "risk": "Low",
+          "reasoning": "BettingPros (DraftKings) likes the over; Wembanyama is back and Brooklyn plays fast at home."
         }
       },
       {
@@ -456,19 +393,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Raptors ML",
+              "selection": "Josh Giddey Over 8.5 assists",
               "sport": "NBA",
-              "game": "Raptors at Wizards",
-              "date": "2026-12-22",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-105",
-              "estimated_probability": 0.54
+              "game": "Bulls at Heat",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Player prop",
+              "odds": "+104",
+              "estimated_probability": 0.53
             }
           ],
-          "book": "DraftKings",
+          "book": "FanDuel",
           "risk": "Medium",
-          "reasoning": "Toronto is the better team at near even money."
+          "reasoning": "Giddey is Chicago's primary creator and Dimers backs 9+ assists at even money."
         }
       },
       {
@@ -476,19 +413,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Devils -1.5",
-              "sport": "NHL",
-              "game": "Devils at Rangers",
-              "date": "2026-12-22",
+              "selection": "Kevin Porter Jr. Over 3.5 assists",
+              "sport": "NBA",
+              "game": "Hornets at Magic",
+              "date": "2026-12-23",
               "start_time": "7:00 PM ET",
-              "market": "Puck line",
-              "odds": "+160",
-              "estimated_probability": 0.39
+              "market": "Player prop",
+              "odds": "+135",
+              "estimated_probability": 0.49
             }
           ],
-          "book": "DraftKings",
-          "risk": "High",
-          "reasoning": "New Jersey is 27-10 and projects for about 3.5 goals against the Rangers."
+          "book": "ESPN BET",
+          "risk": "Medium",
+          "reasoning": "Dimers model gives 52.8% for 4+ assists against a +135 price; Charlotte is without Knueppel."
         }
       },
       {
@@ -496,19 +433,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Sabres -1.5",
-              "sport": "NHL",
-              "game": "Sabres at Penguins",
-              "date": "2026-12-22",
-              "start_time": "7:00 PM ET",
-              "market": "Puck line",
-              "odds": "+200",
-              "estimated_probability": 0.34
+              "selection": "76ers moneyline",
+              "sport": "NBA",
+              "game": "Rockets at 76ers",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+186",
+              "estimated_probability": 0.36
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Buffalo projects as the higher-scoring team in Pittsburgh."
+          "reasoning": "Houston is without Jabari Smith Jr. with Eason questionable, and the Rockets are on the road; a +186 home dog is a fair long shot even with Embiid and LeBron out."
         }
       },
       {
@@ -516,19 +453,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Norfolk State ML",
-              "sport": "College basketball",
-              "game": "Norfolk State at Drexel",
-              "date": "2026-12-22",
-              "start_time": "6:00 PM ET",
+              "selection": "Bulls moneyline",
+              "sport": "NBA",
+              "game": "Bulls at Heat",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
               "market": "Moneyline",
-              "odds": "+271",
-              "estimated_probability": 0.28
+              "odds": "+268",
+              "estimated_probability": 0.29
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "A plus-money underdog in a 7.5-point game, the best fit near +300 on tonight's board."
+          "reasoning": "Chicago plays fast and Miami has struggled to pull away; at +268 the Bulls only need one hot night."
         }
       }
     ],
@@ -538,29 +475,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Stars ML",
-              "sport": "NHL",
-              "game": "Flames at Stars",
-              "date": "2026-12-22",
-              "start_time": "8:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.74
+              "selection": "Louisiana -3.5",
+              "sport": "College football",
+              "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+              "date": "2026-12-23",
+              "start_time": "2:00 PM ET",
+              "market": "Spread",
+              "odds": "-104",
+              "estimated_probability": 0.55
             },
             {
-              "selection": "Wild ML",
-              "sport": "NHL",
-              "game": "Kings at Wild",
-              "date": "2026-12-22",
-              "start_time": "8:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-192",
-              "estimated_probability": 0.69
+              "selection": "Celtics -10.5",
+              "sport": "NBA",
+              "game": "Trail Blazers at Celtics",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Spread",
+              "odds": "-104",
+              "estimated_probability": 0.54
             }
           ],
           "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Two strong NHL home favorites at about +114."
+          "reasoning": "Louisiana's QB edge and Boston's health edge, in different games. The Louisiana price is FanDuel's."
         }
       },
       {
@@ -568,39 +505,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Thunder -2.5",
+              "selection": "Spurs/Nets Over 216.5",
               "sport": "NBA",
-              "game": "Pistons at Thunder",
-              "date": "2026-12-22",
-              "start_time": "8:00 PM ET",
+              "game": "Spurs at Nets",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Total",
+              "odds": "-105",
+              "estimated_probability": 0.545
+            },
+            {
+              "selection": "Lakers -4.5",
+              "sport": "NBA",
+              "game": "Nuggets at Lakers",
+              "date": "2026-12-23",
+              "start_time": "10:00 PM ET",
               "market": "Spread",
-              "odds": "-109",
+              "odds": "-115",
               "estimated_probability": 0.56
             },
             {
-              "selection": "Devils ML",
-              "sport": "NHL",
-              "game": "Devils at Rangers",
-              "date": "2026-12-22",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-162",
-              "estimated_probability": 0.65
-            },
-            {
-              "selection": "Mavericks/Warriors Over 227.5",
+              "selection": "Jazz/Knicks Under 223.5",
               "sport": "NBA",
-              "game": "Mavericks at Warriors",
-              "date": "2026-12-22",
-              "start_time": "10:30 PM ET",
+              "game": "Jazz at Knicks",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
               "market": "Total",
-              "odds": "-108",
+              "odds": "-110",
               "estimated_probability": 0.55
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Our top NBA side, the Devils, and the Dallas-Golden State over."
+          "reasoning": "Three DraftKings lines in three different NBA games, each backed by expert leans and injury news."
         }
       },
       {
@@ -608,49 +545,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Stars ML",
-              "sport": "NHL",
-              "game": "Flames at Stars",
-              "date": "2026-12-22",
-              "start_time": "8:00 PM ET",
+              "selection": "Louisiana moneyline",
+              "sport": "College football",
+              "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+              "date": "2026-12-23",
+              "start_time": "2:00 PM ET",
               "market": "Moneyline",
-              "odds": "-245",
-              "estimated_probability": 0.74
+              "odds": "-164",
+              "estimated_probability": 0.65
             },
             {
-              "selection": "Wild ML",
-              "sport": "NHL",
-              "game": "Kings at Wild",
-              "date": "2026-12-22",
-              "start_time": "8:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-192",
-              "estimated_probability": 0.69
+              "selection": "Celtics -10.5",
+              "sport": "NBA",
+              "game": "Trail Blazers at Celtics",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Spread",
+              "odds": "-104",
+              "estimated_probability": 0.54
             },
             {
-              "selection": "Devils ML",
-              "sport": "NHL",
-              "game": "Devils at Rangers",
-              "date": "2026-12-22",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-162",
-              "estimated_probability": 0.64
+              "selection": "Spurs/Nets Over 216.5",
+              "sport": "NBA",
+              "game": "Spurs at Nets",
+              "date": "2026-12-23",
+              "start_time": "7:30 PM ET",
+              "market": "Total",
+              "odds": "-105",
+              "estimated_probability": 0.545
             },
             {
-              "selection": "Canadiens ML",
-              "sport": "NHL",
-              "game": "Canadiens at Blue Jackets",
-              "date": "2026-12-22",
-              "start_time": "7:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-162",
-              "estimated_probability": 0.645
+              "selection": "Luka Doncic Over 4.5 made threes",
+              "sport": "NBA",
+              "game": "Nuggets at Lakers",
+              "date": "2026-12-23",
+              "start_time": "10:00 PM ET",
+              "market": "Player prop",
+              "odds": "-105",
+              "estimated_probability": 0.54
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Four NHL favorites in different games: Stars, Wild, Devils and Canadiens."
+          "reasoning": "Louisiana to win, Boston to cover, a Spurs-Nets over and Luka threes, across three games. The Louisiana price is FanDuel's."
         }
       }
     ],
@@ -660,867 +597,929 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 9.0,
+            "stake": 8.75,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana moneyline",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
+                "odds": "-164",
+                "estimated_probability": 0.65
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
+            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
           },
           {
-            "stake": 8.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.655
+                "odds": "-413",
+                "estimated_probability": 0.83
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Columbus is on a back-to-back against a strong road team."
+            "reason": "Portland is without Lillard and Sharpe."
           },
           {
-            "stake": 8.0,
+            "stake": 5.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
+            "risk": "Medium",
+            "reason": "BettingPros' best bet on a Spurs-Nets over."
+          },
+          {
+            "stake": 3.75,
+            "legs": [
+              {
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Our Play of the Day."
           }
         ],
-        "note": "Three favorites we rate at about 65-74%."
+        "note": "Most money on the two strongest favorites."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Thunder -2.5",
-                "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Detroit is missing Cade Cunningham."
+            "reason": "Our Play of the Day."
           },
           {
-            "stake": 6.0,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "New Jersey is the far better team."
+            "reason": "Expert-backed over with Wembanyama back."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two strong favorites against weaker teams."
+            "reason": "Denver allows the 5th-most made threes."
+          },
+          {
+            "stake": 3.75,
+            "legs": [
+              {
+                "selection": "Jazz/Knicks Under 223.5",
+                "sport": "NBA",
+                "game": "Jazz at Knicks",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+          },
+          {
+            "stake": 2.5,
+            "legs": [
+              {
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
+                "sport": "NBA",
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
+              }
+            ],
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Plus-money model edge on Porter's assists."
           }
         ],
-        "note": "Mostly singles with one short parlay."
+        "note": "Mix of our best single-game edges."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Thunder -2.5",
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Our top play of the day."
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Biggest model edge on the board at +135."
           },
           {
-            "stake": 7.0,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Mavericks/Warriors Over 227.5",
-                "sport": "NBA",
-                "game": "Mavericks at Warriors",
-                "date": "2026-12-22",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-108",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Curry's return has pushed Warriors scoring up."
+            "reason": "Our Play of the Day."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Three favorites we rate above their prices."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              },
-              {
-                "selection": "Thunder -2.5",
+                "selection": "Josh Giddey Over 8.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Player prop",
+                "odds": "+104",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Even-money assists prop with a model edge."
+          },
+          {
+            "stake": 3.75,
+            "legs": [
+              {
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              },
+              {
+                "selection": "Celtics -10.5",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +560."
+            "reason": "Our Home Run parlay at about +647."
+          },
+          {
+            "stake": 2.5,
+            "legs": [
+              {
+                "selection": "Bulls moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+268",
+                "estimated_probability": 0.29
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +268."
           }
         ],
-        "note": "Biggest stakes on the best-value singles, plus two parlays."
+        "note": "Plus-money edges and the Home Run parlay."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 18.0,
+            "stake": 17.5,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana moneyline",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
+                "odds": "-164",
+                "estimated_probability": 0.65
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
+            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
           },
           {
-            "stake": 16.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.655
+                "odds": "-413",
+                "estimated_probability": 0.83
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Columbus is on a back-to-back against a strong road team."
+            "reason": "Portland is without Lillard and Sharpe."
           },
           {
-            "stake": 16.0,
+            "stake": 10.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
+            "risk": "Medium",
+            "reason": "BettingPros' best bet on a Spurs-Nets over."
+          },
+          {
+            "stake": 7.5,
+            "legs": [
+              {
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Our Play of the Day."
           }
         ],
-        "note": "Three favorites we rate at about 65-74%."
+        "note": "Most money on the two strongest favorites."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Thunder -2.5",
-                "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Detroit is missing Cade Cunningham."
+            "reason": "Our Play of the Day."
           },
           {
-            "stake": 12.0,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "New Jersey is the far better team."
+            "reason": "Expert-backed over with Wembanyama back."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two strong favorites against weaker teams."
+            "reason": "Denver allows the 5th-most made threes."
+          },
+          {
+            "stake": 7.5,
+            "legs": [
+              {
+                "selection": "Jazz/Knicks Under 223.5",
+                "sport": "NBA",
+                "game": "Jazz at Knicks",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
+                "sport": "NBA",
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
+              }
+            ],
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Plus-money model edge on Porter's assists."
           }
         ],
-        "note": "Mostly singles with one short parlay."
+        "note": "Mix of our best single-game edges."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Thunder -2.5",
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Our top play of the day."
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Biggest model edge on the board at +135."
           },
           {
-            "stake": 14.0,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Mavericks/Warriors Over 227.5",
-                "sport": "NBA",
-                "game": "Mavericks at Warriors",
-                "date": "2026-12-22",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-108",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Curry's return has pushed Warriors scoring up."
+            "reason": "Our Play of the Day."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Three favorites we rate above their prices."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              },
-              {
-                "selection": "Thunder -2.5",
+                "selection": "Josh Giddey Over 8.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Player prop",
+                "odds": "+104",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Even-money assists prop with a model edge."
+          },
+          {
+            "stake": 7.5,
+            "legs": [
+              {
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              },
+              {
+                "selection": "Celtics -10.5",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +560."
+            "reason": "Our Home Run parlay at about +647."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Bulls moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+268",
+                "estimated_probability": 0.29
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +268."
           }
         ],
-        "note": "Biggest stakes on the best-value singles, plus two parlays."
+        "note": "Plus-money edges and the Home Run parlay."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 36.0,
+            "stake": 35.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana moneyline",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
+                "odds": "-164",
+                "estimated_probability": 0.65
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
+            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
           },
           {
-            "stake": 32.0,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.655
+                "odds": "-413",
+                "estimated_probability": 0.83
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Columbus is on a back-to-back against a strong road team."
+            "reason": "Portland is without Lillard and Sharpe."
           },
           {
-            "stake": 32.0,
+            "stake": 20.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Minnesota is 24-7 hosting a 14-17 Kings team."
+            "risk": "Medium",
+            "reason": "BettingPros' best bet on a Spurs-Nets over."
+          },
+          {
+            "stake": 15.0,
+            "legs": [
+              {
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Our Play of the Day."
           }
         ],
-        "note": "Three favorites we rate at about 65-74%."
+        "note": "Most money on the two strongest favorites."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Dallas hosts a weak Calgary team."
-          },
-          {
-            "stake": 24.0,
-            "legs": [
-              {
-                "selection": "Thunder -2.5",
-                "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Detroit is missing Cade Cunningham."
+            "reason": "Our Play of the Day."
           },
           {
-            "stake": 24.0,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "New Jersey is the far better team."
+            "reason": "Expert-backed over with Wembanyama back."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Canadiens ML",
-                "sport": "NHL",
-                "game": "Canadiens at Blue Jackets",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two strong favorites against weaker teams."
+            "reason": "Denver allows the 5th-most made threes."
+          },
+          {
+            "stake": 15.0,
+            "legs": [
+              {
+                "selection": "Jazz/Knicks Under 223.5",
+                "sport": "NBA",
+                "game": "Jazz at Knicks",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-110",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
+                "sport": "NBA",
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
+              }
+            ],
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Plus-money model edge on Porter's assists."
           }
         ],
-        "note": "Mostly singles with one short parlay."
+        "note": "Mix of our best single-game edges."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Thunder -2.5",
+                "selection": "Kevin Porter Jr. Over 3.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "game": "Hornets at Magic",
+                "date": "2026-12-23",
+                "start_time": "7:00 PM ET",
+                "market": "Player prop",
+                "odds": "+135",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Our top play of the day."
+            "book": "ESPN BET",
+            "risk": "High",
+            "reason": "Biggest model edge on the board at +135."
           },
           {
-            "stake": 28.0,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Mavericks/Warriors Over 227.5",
-                "sport": "NBA",
-                "game": "Mavericks at Warriors",
-                "date": "2026-12-22",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-108",
+                "selection": "Louisiana -3.5",
+                "sport": "College football",
+                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
+                "date": "2026-12-23",
+                "start_time": "2:00 PM ET",
+                "market": "Spread",
+                "odds": "-104",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "DraftKings",
+            "book": "FanDuel",
             "risk": "Medium",
-            "reason": "Curry's return has pushed Warriors scoring up."
+            "reason": "Our Play of the Day."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Three favorites we rate above their prices."
-          },
-          {
-            "stake": 20.0,
-            "legs": [
-              {
-                "selection": "Stars ML",
-                "sport": "NHL",
-                "game": "Flames at Stars",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-245",
-                "estimated_probability": 0.74
-              },
-              {
-                "selection": "Wild ML",
-                "sport": "NHL",
-                "game": "Kings at Wild",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-192",
-                "estimated_probability": 0.69
-              },
-              {
-                "selection": "Devils ML",
-                "sport": "NHL",
-                "game": "Devils at Rangers",
-                "date": "2026-12-22",
-                "start_time": "7:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.65
-              },
-              {
-                "selection": "Thunder -2.5",
+                "selection": "Josh Giddey Over 8.5 assists",
                 "sport": "NBA",
-                "game": "Pistons at Thunder",
-                "date": "2026-12-22",
-                "start_time": "8:00 PM ET",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Player prop",
+                "odds": "+104",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Even-money assists prop with a model edge."
+          },
+          {
+            "stake": 15.0,
+            "legs": [
+              {
+                "selection": "Spurs/Nets Over 216.5",
+                "sport": "NBA",
+                "game": "Spurs at Nets",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Luka Doncic Over 4.5 made threes",
+                "sport": "NBA",
+                "game": "Nuggets at Lakers",
+                "date": "2026-12-23",
+                "start_time": "10:00 PM ET",
+                "market": "Player prop",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              },
+              {
+                "selection": "Celtics -10.5",
+                "sport": "NBA",
+                "game": "Trail Blazers at Celtics",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-109",
-                "estimated_probability": 0.56
+                "odds": "-104",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +560."
+            "reason": "Our Home Run parlay at about +647."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Bulls moneyline",
+                "sport": "NBA",
+                "game": "Bulls at Heat",
+                "date": "2026-12-23",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+268",
+                "estimated_probability": 0.29
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +268."
           }
         ],
-        "note": "Biggest stakes on the best-value singles, plus two parlays."
+        "note": "Plus-money edges and the Home Run parlay."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
+        "title": "ESPN NBA odds (DraftKings lines)",
         "url": "https://www.espn.com/nba/odds"
       },
       {
-        "title": "ESPN NHL odds (DraftKings)",
-        "url": "https://www.espn.com/nhl/odds"
+        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
+        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
       },
       {
-        "title": "ESPN men's college basketball lines (DraftKings)",
-        "url": "https://www.espn.com/mens-college-basketball/lines"
+        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions: Tuesday (12/22)",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/"
+        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
+        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
       },
       {
-        "title": "TeamRankings Pistons at Thunder injury report",
-        "url": "https://www.teamrankings.com/nba/matchup/pistons-thunder-2026-12-22/injuries"
+        "title": "Dimers NBA player props 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
       },
       {
-        "title": "FantasyData NHL implied team totals Dec 22, 2026",
-        "url": "https://fantasydata.com/nhl/vegas-implied-team-totals?date=2026-12-22"
+        "title": "Dimers NBA best bets 12/23/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
       },
       {
-        "title": "Daily Faceoff starting goalies Dec 22",
-        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+        "title": "Covers NBA injuries",
+        "url": "https://www.covers.com/sport/basketball/nba/injuries"
+      },
+      {
+        "title": "Sportsmole NBA picks 23 December 2026",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
+      },
+      {
+        "title": "SI: Jazz-Knicks injury report, Brunson status",
+        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
+      },
+      {
+        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
+        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+      },
+      {
+        "title": "VSIN New Orleans Bowl prediction 2026",
+        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+      },
+      {
+        "title": "Covers bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
     ]
   }

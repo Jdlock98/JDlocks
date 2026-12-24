@@ -1,143 +1,154 @@
 {
-  "day": "2026-12-23",
-  "updated": "8:31 AM",
+  "day": "2026-12-24",
+  "updated": "8:17 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Louisiana -3.5",
+          "selection": "Tulane moneyline",
           "sport": "College football",
-          "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-          "date": "2026-12-23",
-          "start_time": "2:00 PM ET",
-          "market": "Spread",
-          "odds": "-104",
-          "estimated_probability": 0.55
+          "game": "Wyoming vs Tulane (New Mexico Bowl)",
+          "date": "2026-12-24",
+          "start_time": "2:30 PM ET",
+          "market": "Moneyline",
+          "odds": "+105",
+          "estimated_probability": 0.53
         }
       ],
-      "book": "FanDuel",
-      "reasoning": "Jacksonville State's starting quarterback Caden Creel opted out for the transfer portal, so backup Jack Moran starts and their top receiver is questionable. Louisiana is the healthier side, VSIN and numberFire both back the Cajuns, and -3.5 at -104 is close to the Circa number of -3."
+      "book": "DraftKings",
+      "risk": "Medium",
+      "reasoning": "Tulane is the healthier team for the New Mexico Bowl while Wyoming expects QB Tyler Hughes back but is missing several backfield contributors. Statz's model gives Tulane 54% and VSIN also takes Tulane, so +105 is value."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Spurs/Nets Over 216.5",
-          "sport": "NBA",
-          "game": "Spurs at Nets",
-          "date": "2026-12-23",
-          "start_time": "7:30 PM ET",
-          "market": "Total",
-          "odds": "-105",
-          "estimated_probability": 0.545
-        },
-        {
-          "selection": "Luka Doncic Over 4.5 made threes",
-          "sport": "NBA",
-          "game": "Nuggets at Lakers",
-          "date": "2026-12-23",
-          "start_time": "10:00 PM ET",
+          "selection": "Marvin Harrison Jr. Over 2.5 receptions",
+          "sport": "NFL",
+          "game": "Texans at Eagles",
+          "date": "2026-12-24",
+          "start_time": "8:15 PM ET",
           "market": "Player prop",
-          "odds": "-105",
-          "estimated_probability": 0.54
+          "odds": "-114",
+          "estimated_probability": 0.6
         },
         {
-          "selection": "Celtics -10.5",
-          "sport": "NBA",
-          "game": "Trail Blazers at Celtics",
-          "date": "2026-12-23",
-          "start_time": "7:30 PM ET",
-          "market": "Spread",
-          "odds": "-104",
-          "estimated_probability": 0.54
+          "selection": "Tank Bigsby Over 57.5 rushing yards",
+          "sport": "NFL",
+          "game": "Texans at Eagles",
+          "date": "2026-12-24",
+          "start_time": "8:15 PM ET",
+          "market": "Player prop",
+          "odds": "-114",
+          "estimated_probability": 0.55
+        },
+        {
+          "selection": "Texans 2nd half -3.5",
+          "sport": "NFL",
+          "game": "Texans at Eagles",
+          "date": "2026-12-24",
+          "start_time": "8:15 PM ET",
+          "market": "2nd half spread",
+          "odds": "-110",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "DraftKings",
-      "reasoning": "Three DraftKings legs we like on their own: Spurs-Nets over 216.5 (a BettingPros pick), Luka Doncic 5+ threes against a Denver team that gives up the 5th-most made threes, and Boston -10.5 against a Portland team missing Lillard and Sharpe. Pays about +647."
+      "book": "FanDuel",
+      "risk": "High",
+      "reasoning": "Three FanDuel legs from Yahoo's Texans-Eagles card: Harrison has four catches in each of his last four, Bigsby leads the backfield against the 29th-ranked run defense, and the Eagles have lost the second half by 7+ in 11 of 12. Pays about +572."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Louisiana moneyline",
+          "selection": "Texans moneyline",
+          "sport": "NFL",
+          "game": "Texans at Eagles",
+          "date": "2026-12-24",
+          "start_time": "8:15 PM ET",
+          "market": "Moneyline",
+          "odds": "-359",
+          "estimated_probability": 0.8
+        },
+        {
+          "selection": "Tulane moneyline",
           "sport": "College football",
-          "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-          "date": "2026-12-23",
-          "start_time": "2:00 PM ET",
+          "game": "Wyoming vs Tulane (New Mexico Bowl)",
+          "date": "2026-12-24",
+          "start_time": "2:30 PM ET",
           "market": "Moneyline",
-          "odds": "-164",
-          "estimated_probability": 0.65
+          "odds": "+105",
+          "estimated_probability": 0.53
         },
         {
-          "selection": "Spurs moneyline",
-          "sport": "NBA",
-          "game": "Spurs at Nets",
-          "date": "2026-12-23",
-          "start_time": "7:30 PM ET",
+          "selection": "San Diego State moneyline",
+          "sport": "College football",
+          "game": "San Diego State vs UNLV (Hawaii Bowl)",
+          "date": "2026-12-24",
+          "start_time": "7:00 PM ET",
           "market": "Moneyline",
-          "odds": "-524",
-          "estimated_probability": 0.86
-        },
-        {
-          "selection": "Celtics moneyline",
-          "sport": "NBA",
-          "game": "Trail Blazers at Celtics",
-          "date": "2026-12-23",
-          "start_time": "7:30 PM ET",
-          "market": "Moneyline",
-          "odds": "-413",
-          "estimated_probability": 0.83
+          "odds": "+110",
+          "estimated_probability": 0.49
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Three favorites in different games across two sports: Louisiana against a Jacksonville State side missing its starting QB, San Antonio with Wembanyama back against thin Brooklyn, and Boston against a depleted Portland. The Louisiana price is FanDuel's -164; check DraftKings' price for that leg before betting."
+      "risk": "High",
+      "reasoning": "Houston should handle a third-string Eagles QB, Tulane is the healthier bowl team, and San Diego State is a near coin flip at plus money in Honolulu. Pays about +450 at DraftKings."
     },
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "BettingPros: Texans vs. Eagles player props (Christmas Eve)",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-football-player-props-christmas-eve-week-16-2026/"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
+        "title": "BettingPros: Texans vs. Eagles betting primer",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-christmas-eve-football-betting-primer-predictions-week-16-2026/"
       },
       {
-        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "Yahoo Sports: Texans at Eagles Christmas Eve best bets and props",
+        "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
       },
       {
-        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "ClutchPoints: Texans vs. Eagles prediction, odds, pick",
+        "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"
       },
       {
-        "title": "Dimers NBA player props 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
+        "title": "SI: Texans vs. Eagles prediction, odds, injuries, trends",
+        "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
       },
       {
-        "title": "Dimers NBA best bets 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
+        "title": "VSIN: Texans vs. Eagles predictions and props",
+        "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
       },
       {
-        "title": "Covers NBA injuries",
-        "url": "https://www.covers.com/sport/basketball/nba/injuries"
+        "title": "Statz: Texans vs. Eagles prediction and odds",
+        "url": "https://statz.ai/nfl/news/texans-vs-eagles-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Sportsmole NBA picks 23 December 2026",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
+        "title": "Statz NFL hit rates",
+        "url": "https://statz.ai/nfl/hit-rates"
       },
       {
-        "title": "SI: Jazz-Knicks injury report, Brunson status",
-        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
+        "title": "Statz: Wyoming vs. Tulane prediction and odds",
+        "url": "https://statz.ai/college-football/news/wyoming-vs-tulane-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
-        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+        "title": "VSIN: Wyoming vs. Tulane New Mexico Bowl prediction",
+        "url": "https://vsin.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-december-24-2026/"
       },
       {
-        "title": "VSIN New Orleans Bowl prediction 2026",
-        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+        "title": "Statz: San Diego State vs. UNLV prediction and odds",
+        "url": "https://statz.ai/college-football/news/san-diego-state-vs-unlv-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Covers bowl game odds",
-        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
+        "title": "Predictem: San Diego State vs. UNLV Hawaii Bowl preview",
+        "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
+      },
+      {
+        "title": "DK Network: Holiday week sports schedule",
+        "url": "https://dknetwork.draftkings.com/2026/12/21/holiday-week-2026-sports-on-tv-what-to-watch-and-when/"
+      },
+      {
+        "title": "Covers: Jake Paul vs. Cedric Doumbe predictions and odds",
+        "url": "https://www.covers.com/boxing/jake-paul-vs-cedric-doumbe-predictions-picks-odds-dec-24-2026"
       }
     ]
   },
@@ -145,230 +156,270 @@
     "locks": [],
     "sources": [
       {
-        "title": "statz.ai NBA rebounds hit rates (8+)",
-        "url": "https://statz.ai/nba/nba-props?at=8&stat=reb"
+        "title": "BettingPros: Texans vs. Eagles player props (Christmas Eve)",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-football-player-props-christmas-eve-week-16-2026/"
       },
       {
-        "title": "statz.ai NBA hit rates",
-        "url": "https://statz.ai/nba/hit-rates"
+        "title": "BettingPros: Texans vs. Eagles betting primer",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-christmas-eve-football-betting-primer-predictions-week-16-2026/"
       },
       {
-        "title": "statz.ai NBA props",
-        "url": "https://statz.ai/nba/nba-props"
+        "title": "Yahoo Sports: Texans at Eagles Christmas Eve best bets and props",
+        "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
+      },
+      {
+        "title": "ClutchPoints: Texans vs. Eagles prediction, odds, pick",
+        "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"
+      },
+      {
+        "title": "SI: Texans vs. Eagles prediction, odds, injuries, trends",
+        "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
+      },
+      {
+        "title": "VSIN: Texans vs. Eagles predictions and props",
+        "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
+      },
+      {
+        "title": "Statz: Texans vs. Eagles prediction and odds",
+        "url": "https://statz.ai/nfl/news/texans-vs-eagles-prediction-picks-odds-december-24-2026"
+      },
+      {
+        "title": "Statz NFL hit rates",
+        "url": "https://statz.ai/nfl/hit-rates"
       }
     ],
-    "note": "No locks today: tonight's 90%+ hit-rate props on statz.ai (e.g., Towns, Davis, Kessler 8+ rebounds) were priced only at non-US books or shorter than -600 at DraftKings and BetRivers, and we could not confirm a US-book price from -200 to -600 for any of them before 9 AM."
+    "note": "No NBA or NHL games on Christmas Eve. None of the Texans-Eagles props on Statz's hit-rate board hit 90% (best is 8/10) and no -200 to -600 alt line could be confirmed, so no lock qualifies today."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Kevin Porter Jr. Over 3.5 assists",
-        "sport": "NBA",
-        "game": "Hornets at Magic",
-        "date": "2026-12-23",
-        "start_time": "7:00 PM ET",
+        "selection": "Tank Dell Over 2.5 receptions",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
         "market": "Player prop",
-        "odds": "+135",
-        "book": "ESPN BET",
-        "estimated_probability": 0.49,
-        "reason": "Dimers model gives 52.8% for 4+ assists against a +135 price; Charlotte is without Knueppel."
+        "odds": "-111",
+        "estimated_probability": 0.62,
+        "book": "bet365",
+        "reason": "Over in 8 of his last 10 and all of his last 5, and Stroud is throwing 39 to 50 times a game."
       },
       {
-        "selection": "Louisiana -3.5",
+        "selection": "Marvin Harrison Jr. Over 2.5 receptions",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "Player prop",
+        "odds": "-114",
+        "estimated_probability": 0.6,
+        "book": "FanDuel",
+        "reason": "Four catches in each of his last four games (23 targets) against a thinned Eagles secondary with Riq Woolen out."
+      },
+      {
+        "selection": "C.J. Stroud Over 32.5 pass attempts",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "Player prop",
+        "odds": "-125",
+        "estimated_probability": 0.62,
+        "book": "DraftKings",
+        "reason": "Stroud threw 45, 50, 39 and 42 passes in his last four games and averages more than 37 attempts."
+      },
+      {
+        "selection": "Tulane moneyline",
         "sport": "College football",
-        "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-        "date": "2026-12-23",
-        "start_time": "2:00 PM ET",
-        "market": "Spread",
-        "odds": "-104",
-        "book": "FanDuel",
-        "estimated_probability": 0.55,
-        "reason": "Jacksonville State lost starting QB Caden Creel to the portal, and Circa sits at -3, so -3.5 at -104 is fair value on the stronger side."
-      },
-      {
-        "selection": "Josh Giddey Over 8.5 assists",
-        "sport": "NBA",
-        "game": "Bulls at Heat",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Player prop",
-        "odds": "+104",
-        "book": "FanDuel",
+        "game": "Wyoming vs Tulane (New Mexico Bowl)",
+        "date": "2026-12-24",
+        "start_time": "2:30 PM ET",
+        "market": "Moneyline",
+        "odds": "+114",
         "estimated_probability": 0.53,
-        "reason": "Giddey is Chicago's primary creator and Dimers backs 9+ assists at even money."
+        "book": "BetRivers",
+        "reason": "Statz model gives Tulane 54% and VSIN backs Tulane, the healthier roster, while Wyoming is missing several backfield pieces."
       },
       {
-        "selection": "Matas Buzelis Over 5.5 rebounds",
-        "sport": "NBA",
-        "game": "Bulls at Heat",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
+        "selection": "C.J. Stroud Over 20.5 completions",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
         "market": "Player prop",
-        "odds": "+122",
-        "book": "FanDuel",
-        "estimated_probability": 0.49,
-        "reason": "Dimers flags Buzelis rebounds at plus money in a high-possession game."
+        "odds": "-120",
+        "estimated_probability": 0.6,
+        "book": "bet365",
+        "reason": "Over in 8 of the last 10 and all of the last 5 on Statz's hit-rate board."
       },
       {
-        "selection": "Spurs/Nets Over 216.5",
-        "sport": "NBA",
-        "game": "Spurs at Nets",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Total",
-        "odds": "-105",
-        "book": "DraftKings",
-        "estimated_probability": 0.545,
-        "reason": "BettingPros (DraftKings) likes the over; Wembanyama is back and Brooklyn plays fast at home."
+        "selection": "Tanner McKee Under 0.5 passing TDs",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "Player prop",
+        "odds": "-167",
+        "estimated_probability": 0.66,
+        "book": "bet365",
+        "reason": "McKee is 0-3 as a starter at 5.6 yards per attempt, stayed under in 7 of 10, and faces rain and wind."
       },
       {
-        "selection": "Under 48.5",
-        "sport": "College football",
-        "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-        "date": "2026-12-23",
+        "selection": "Paul vs Doumbe goes the distance",
+        "sport": "Boxing",
+        "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+        "date": "2026-12-24",
         "start_time": "2:00 PM ET",
-        "market": "Total",
-        "odds": "-108",
-        "book": "FanDuel",
-        "estimated_probability": 0.55,
-        "reason": "Jacksonville State turns to backup Jack Moran at QB, which should slow the game."
+        "market": "Fight goes the distance",
+        "odds": "-125",
+        "estimated_probability": 0.59,
+        "book": "BetMGM",
+        "reason": "An eight-round fight where Paul has gone the distance often and Doumbe is durable."
       },
       {
-        "selection": "Celtics -10.5",
-        "sport": "NBA",
-        "game": "Trail Blazers at Celtics",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Spread",
-        "odds": "-104",
-        "book": "DraftKings",
-        "estimated_probability": 0.54,
-        "reason": "Portland is without Lillard and Sharpe, with Morant doubtful."
+        "selection": "Jake Paul by decision",
+        "sport": "Boxing",
+        "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+        "date": "2026-12-24",
+        "start_time": "2:00 PM ET",
+        "market": "Method of victory",
+        "odds": "+150",
+        "estimated_probability": 0.43,
+        "book": "BetMGM",
+        "reason": "Covers' pick: Paul has the size edge and Doumbe is a kickboxer in his first pro boxing fight over eight rounds."
       },
       {
-        "selection": "Luka Doncic Over 4.5 made threes",
-        "sport": "NBA",
-        "game": "Nuggets at Lakers",
-        "date": "2026-12-23",
-        "start_time": "10:00 PM ET",
+        "selection": "Tanner McKee Over 0.5 interceptions",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
         "market": "Player prop",
-        "odds": "-105",
+        "odds": "-134",
+        "estimated_probability": 0.6,
         "book": "DraftKings",
-        "estimated_probability": 0.54,
-        "reason": "Doncic hit 5+ threes in 4 of his last 5 on 15 attempts a game; Denver allows the 5th-most made threes."
+        "reason": "Third-string QB McKee in heavy rain against a Texans pass rush; BettingPros pick."
       },
       {
-        "selection": "Bulls/Heat Under 237.5",
-        "sport": "NBA",
-        "game": "Bulls at Heat",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Total",
-        "odds": "-112",
-        "book": "DraftKings",
-        "estimated_probability": 0.555,
-        "reason": "Dimers model leans to the under at a high 237.5 total."
-      },
-      {
-        "selection": "Bulls +8.5",
-        "sport": "NBA",
-        "game": "Bulls at Heat",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Spread",
+        "selection": "Texans 2nd half -3.5",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "2nd half spread",
         "odds": "-110",
-        "book": "DraftKings",
         "estimated_probability": 0.55,
-        "reason": "Miami at -8.5 is a lot against a Bulls team that plays at pace; Sportsmole leans to Chicago."
+        "book": "FanDuel",
+        "reason": "The Eagles lost the second half by at least seven in 11 of their last 12 games."
       },
       {
-        "selection": "Jazz/Knicks Under 223.5",
-        "sport": "NBA",
-        "game": "Jazz at Knicks",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
-        "market": "Total",
-        "odds": "-110",
-        "book": "DraftKings",
-        "estimated_probability": 0.55,
-        "reason": "Brunson's wrist leaves New York without its main scorer; Sportsmole leans to the under."
-      },
-      {
-        "selection": "Spurs -11.5",
-        "sport": "NBA",
-        "game": "Spurs at Nets",
-        "date": "2026-12-23",
-        "start_time": "7:30 PM ET",
+        "selection": "Eagles +7",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
         "market": "Spread",
         "odds": "-106",
-        "book": "DraftKings",
         "estimated_probability": 0.54,
-        "reason": "Brooklyn is thin and San Antonio has Wembanyama back; Sportsmole and BettingPros both lean to San Antonio."
+        "book": "DraftKings",
+        "reason": "Houston is 3-9 ATS as a favorite and eight of its nine losses were by six or less; SI and VSIN take the points."
       },
       {
-        "selection": "Lakers -4.5",
-        "sport": "NBA",
-        "game": "Nuggets at Lakers",
-        "date": "2026-12-23",
-        "start_time": "10:00 PM ET",
-        "market": "Spread",
-        "odds": "-115",
+        "selection": "Texans/Eagles Under 35.5",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "Total",
+        "odds": "-107",
+        "estimated_probability": 0.54,
         "book": "DraftKings",
-        "estimated_probability": 0.56,
-        "reason": "The Lakers have Doncic back after he missed the first meeting, and Denver's Brazile is day to day."
+        "reason": "98% chance of rain and high winds with a third-string Eagles QB; BettingPros and ClutchPoints both play the under."
+      },
+      {
+        "selection": "San Diego State moneyline",
+        "sport": "College football",
+        "game": "San Diego State vs UNLV (Hawaii Bowl)",
+        "date": "2026-12-24",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+112",
+        "estimated_probability": 0.49,
+        "book": "Caesars",
+        "reason": "SDSU +2.5 is Predictem's pick; Statz has the game near a coin flip at 46%."
+      },
+      {
+        "selection": "Tank Bigsby Over 57.5 rushing yards",
+        "sport": "NFL",
+        "game": "Texans at Eagles",
+        "date": "2026-12-24",
+        "start_time": "8:15 PM ET",
+        "market": "Player prop",
+        "odds": "-114",
+        "estimated_probability": 0.55,
+        "book": "FanDuel",
+        "reason": "With Montgomery on IR he leads the backfield against the NFL's 29th-ranked run defense (132 yards a game)."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "BettingPros: Texans vs. Eagles player props (Christmas Eve)",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-football-player-props-christmas-eve-week-16-2026/"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
+        "title": "BettingPros: Texans vs. Eagles betting primer",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-christmas-eve-football-betting-primer-predictions-week-16-2026/"
       },
       {
-        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "Yahoo Sports: Texans at Eagles Christmas Eve best bets and props",
+        "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
       },
       {
-        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "ClutchPoints: Texans vs. Eagles prediction, odds, pick",
+        "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"
       },
       {
-        "title": "Dimers NBA player props 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
+        "title": "SI: Texans vs. Eagles prediction, odds, injuries, trends",
+        "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
       },
       {
-        "title": "Dimers NBA best bets 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
+        "title": "VSIN: Texans vs. Eagles predictions and props",
+        "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
       },
       {
-        "title": "Covers NBA injuries",
-        "url": "https://www.covers.com/sport/basketball/nba/injuries"
+        "title": "Statz: Texans vs. Eagles prediction and odds",
+        "url": "https://statz.ai/nfl/news/texans-vs-eagles-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Sportsmole NBA picks 23 December 2026",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
+        "title": "Statz NFL hit rates",
+        "url": "https://statz.ai/nfl/hit-rates"
       },
       {
-        "title": "SI: Jazz-Knicks injury report, Brunson status",
-        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
+        "title": "Statz: Wyoming vs. Tulane prediction and odds",
+        "url": "https://statz.ai/college-football/news/wyoming-vs-tulane-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
-        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+        "title": "VSIN: Wyoming vs. Tulane New Mexico Bowl prediction",
+        "url": "https://vsin.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-december-24-2026/"
       },
       {
-        "title": "VSIN New Orleans Bowl prediction 2026",
-        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+        "title": "Statz: San Diego State vs. UNLV prediction and odds",
+        "url": "https://statz.ai/college-football/news/san-diego-state-vs-unlv-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Covers bowl game odds",
-        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
+        "title": "Predictem: San Diego State vs. UNLV Hawaii Bowl preview",
+        "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
+      },
+      {
+        "title": "DK Network: Holiday week sports schedule",
+        "url": "https://dknetwork.draftkings.com/2026/12/21/holiday-week-2026-sports-on-tv-what-to-watch-and-when/"
+      },
+      {
+        "title": "Covers: Jake Paul vs. Cedric Doumbe predictions and odds",
+        "url": "https://www.covers.com/boxing/jake-paul-vs-cedric-doumbe-predictions-picks-odds-dec-24-2026"
       }
     ],
-    "note": "13 edges: 12 NBA and 1 college football (New Orleans Bowl). The NHL is on its holiday break, and we couldn't confirm US-book prices for the other bowls in time."
+    "note": "Only the New Mexico Bowl, Hawaii Bowl, Texans at Eagles and Paul vs Doumbe are on today's board, so several edges share a game."
   },
   "handsfree": {
     "singles": [
@@ -377,19 +428,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Spurs/Nets Over 216.5",
-              "sport": "NBA",
-              "game": "Spurs at Nets",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
+              "selection": "Texans/Eagles Under 35.5",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
               "market": "Total",
-              "odds": "-105",
-              "estimated_probability": 0.545
+              "odds": "-107",
+              "estimated_probability": 0.54
             }
           ],
           "book": "DraftKings",
-          "risk": "Low",
-          "reasoning": "BettingPros (DraftKings) likes the over; Wembanyama is back and Brooklyn plays fast at home."
+          "risk": "Medium",
+          "reasoning": "Heavy rain, wind and a third-string Eagles QB favor a low score."
         }
       },
       {
@@ -397,19 +448,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Josh Giddey Over 8.5 assists",
-              "sport": "NBA",
-              "game": "Bulls at Heat",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Player prop",
-              "odds": "+104",
+              "selection": "Tulane moneyline",
+              "sport": "College football",
+              "game": "Wyoming vs Tulane (New Mexico Bowl)",
+              "date": "2026-12-24",
+              "start_time": "2:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+105",
               "estimated_probability": 0.53
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Giddey is Chicago's primary creator and Dimers backs 9+ assists at even money."
+          "reasoning": "Tulane is healthier and Statz's model side at 54%."
         }
       },
       {
@@ -417,19 +468,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Kevin Porter Jr. Over 3.5 assists",
-              "sport": "NBA",
-              "game": "Hornets at Magic",
-              "date": "2026-12-23",
-              "start_time": "7:00 PM ET",
-              "market": "Player prop",
-              "odds": "+135",
-              "estimated_probability": 0.49
+              "selection": "Jake Paul by decision",
+              "sport": "Boxing",
+              "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+              "date": "2026-12-24",
+              "start_time": "2:00 PM ET",
+              "market": "Method of victory",
+              "odds": "+150",
+              "estimated_probability": 0.43
             }
           ],
-          "book": "ESPN BET",
+          "book": "BetMGM",
           "risk": "Medium",
-          "reasoning": "Dimers model gives 52.8% for 4+ assists against a +135 price; Charlotte is without Knueppel."
+          "reasoning": "Covers' pick: Paul's size edge over eight rounds against a boxing debutant."
         }
       },
       {
@@ -437,19 +488,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "76ers moneyline",
-              "sport": "NBA",
-              "game": "Rockets at 76ers",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Moneyline",
-              "odds": "+186",
-              "estimated_probability": 0.36
+              "selection": "Woody Marks anytime touchdown",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
+              "market": "Player prop",
+              "odds": "+170",
+              "estimated_probability": 0.38
             }
           ],
-          "book": "DraftKings",
+          "book": "FanDuel",
           "risk": "High",
-          "reasoning": "Houston is without Jabari Smith Jr. with Eason questionable, and the Rockets are on the road; a +186 home dog is a fair long shot even with Embiid and LeBron out."
+          "reasoning": "Woody Marks gets goal-line work with Montgomery on IR against a soft Eagles run defense."
         }
       },
       {
@@ -457,19 +508,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Bulls moneyline",
-              "sport": "NBA",
-              "game": "Bulls at Heat",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
+              "selection": "Eagles moneyline",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
               "market": "Moneyline",
-              "odds": "+268",
-              "estimated_probability": 0.29
+              "odds": "+288",
+              "estimated_probability": 0.27
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Chicago plays fast and Miami has struggled to pull away; at +268 the Bulls only need one hot night."
+          "reasoning": "Houston is 3-9 ATS as a favorite and a rainy, low-scoring game keeps the Eagles in it."
         }
       }
     ],
@@ -479,29 +530,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Louisiana -3.5",
-              "sport": "College football",
-              "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-              "date": "2026-12-23",
-              "start_time": "2:00 PM ET",
-              "market": "Spread",
-              "odds": "-104",
-              "estimated_probability": 0.55
+              "selection": "Texans moneyline",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
+              "market": "Moneyline",
+              "odds": "-359",
+              "estimated_probability": 0.8
             },
             {
-              "selection": "Celtics -10.5",
-              "sport": "NBA",
-              "game": "Trail Blazers at Celtics",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Spread",
-              "odds": "-104",
-              "estimated_probability": 0.54
+              "selection": "Tulane moneyline",
+              "sport": "College football",
+              "game": "Wyoming vs Tulane (New Mexico Bowl)",
+              "date": "2026-12-24",
+              "start_time": "2:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+105",
+              "estimated_probability": 0.53
             }
           ],
           "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Louisiana's QB edge and Boston's health edge, in different games. The Louisiana price is FanDuel's."
+          "reasoning": "Texans and Tulane moneylines, about +160."
         }
       },
       {
@@ -509,39 +560,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Spurs/Nets Over 216.5",
-              "sport": "NBA",
-              "game": "Spurs at Nets",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Total",
-              "odds": "-105",
-              "estimated_probability": 0.545
-            },
-            {
-              "selection": "Lakers -4.5",
-              "sport": "NBA",
-              "game": "Nuggets at Lakers",
-              "date": "2026-12-23",
-              "start_time": "10:00 PM ET",
+              "selection": "Eagles +7",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
               "market": "Spread",
-              "odds": "-115",
-              "estimated_probability": 0.56
+              "odds": "-106",
+              "estimated_probability": 0.54
             },
             {
-              "selection": "Jazz/Knicks Under 223.5",
-              "sport": "NBA",
-              "game": "Jazz at Knicks",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Total",
-              "odds": "-110",
-              "estimated_probability": 0.55
+              "selection": "Tulane moneyline",
+              "sport": "College football",
+              "game": "Wyoming vs Tulane (New Mexico Bowl)",
+              "date": "2026-12-24",
+              "start_time": "2:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+105",
+              "estimated_probability": 0.53
+            },
+            {
+              "selection": "San Diego State moneyline",
+              "sport": "College football",
+              "game": "San Diego State vs UNLV (Hawaii Bowl)",
+              "date": "2026-12-24",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+110",
+              "estimated_probability": 0.49
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Three DraftKings lines in three different NBA games, each backed by expert leans and injury news."
+          "reasoning": "Eagles +7, Tulane and San Diego State, three value sides in three games."
         }
       },
       {
@@ -549,49 +600,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Louisiana moneyline",
-              "sport": "College football",
-              "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-              "date": "2026-12-23",
-              "start_time": "2:00 PM ET",
+              "selection": "Texans moneyline",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
               "market": "Moneyline",
-              "odds": "-164",
-              "estimated_probability": 0.65
+              "odds": "-359",
+              "estimated_probability": 0.8
             },
             {
-              "selection": "Celtics -10.5",
-              "sport": "NBA",
-              "game": "Trail Blazers at Celtics",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Spread",
-              "odds": "-104",
-              "estimated_probability": 0.54
+              "selection": "Tulane moneyline",
+              "sport": "College football",
+              "game": "Wyoming vs Tulane (New Mexico Bowl)",
+              "date": "2026-12-24",
+              "start_time": "2:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+105",
+              "estimated_probability": 0.53
             },
             {
-              "selection": "Spurs/Nets Over 216.5",
-              "sport": "NBA",
-              "game": "Spurs at Nets",
-              "date": "2026-12-23",
-              "start_time": "7:30 PM ET",
-              "market": "Total",
-              "odds": "-105",
-              "estimated_probability": 0.545
+              "selection": "San Diego State moneyline",
+              "sport": "College football",
+              "game": "San Diego State vs UNLV (Hawaii Bowl)",
+              "date": "2026-12-24",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+110",
+              "estimated_probability": 0.49
             },
             {
-              "selection": "Luka Doncic Over 4.5 made threes",
-              "sport": "NBA",
-              "game": "Nuggets at Lakers",
-              "date": "2026-12-23",
-              "start_time": "10:00 PM ET",
+              "selection": "Tanner McKee Over 0.5 interceptions",
+              "sport": "NFL",
+              "game": "Texans at Eagles",
+              "date": "2026-12-24",
+              "start_time": "8:15 PM ET",
               "market": "Player prop",
-              "odds": "-105",
-              "estimated_probability": 0.54
+              "odds": "-134",
+              "estimated_probability": 0.6
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Louisiana to win, Boston to cover, a Spurs-Nets over and Luka threes, across three games. The Louisiana price is FanDuel's."
+          "reasoning": "The Lay of the Day plus a McKee interception; only three games are on today's board, so two legs share the NFL game."
         }
       }
     ],
@@ -601,929 +652,913 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 8.75,
+            "stake": 10,
             "legs": [
               {
-                "selection": "Louisiana moneyline",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "-164",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
-          },
-          {
-            "stake": 7.5,
-            "legs": [
-              {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-413",
-                "estimated_probability": 0.83
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Portland is without Lillard and Sharpe."
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 5.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Tanner McKee Over 0.5 interceptions",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-134",
+                "estimated_probability": 0.6
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "BettingPros' best bet on a Spurs-Nets over."
+            "risk": "Low",
+            "reason": "McKee in rain and wind against a strong pass rush should throw a pick."
           },
           {
-            "stake": 3.75,
+            "stake": 7,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-125",
+                "estimated_probability": 0.62
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
           }
         ],
-        "note": "Most money on the two strongest favorites."
+        "note": "Most money on the Texans moneyline and two strong DraftKings props."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 7.5,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Expert-backed over with Wembanyama back."
+            "risk": "Low",
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 5.0,
+            "stake": 6,
             "legs": [
               {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Player prop",
-                "odds": "-105",
+                "odds": "-125",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
+          },
+          {
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Total",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Denver allows the 5th-most made threes."
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 3.75,
+            "stake": 4,
             "legs": [
               {
-                "selection": "Jazz/Knicks Under 223.5",
-                "sport": "NBA",
-                "game": "Jazz at Knicks",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.55
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 2.5,
+            "stake": 2,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
+                "selection": "Jake Paul by decision",
+                "sport": "Boxing",
+                "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+                "date": "2026-12-24",
+                "start_time": "2:00 PM ET",
+                "market": "Method of victory",
+                "odds": "+150",
+                "estimated_probability": 0.43
               }
             ],
-            "book": "ESPN BET",
+            "book": "BetMGM",
             "risk": "High",
-            "reason": "Plus-money model edge on Porter's assists."
+            "reason": "Paul's size edge over eight rounds makes a decision his likeliest path."
           }
         ],
-        "note": "Mix of our best single-game edges."
+        "note": "Mixes safe favorites with value sides and one plus-money shot."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 7.5,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "ESPN BET",
-            "risk": "High",
-            "reason": "Biggest model edge on the board at +135."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Louisiana -3.5",
+                "selection": "Tulane moneyline",
                 "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Josh Giddey Over 8.5 assists",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Player prop",
-                "odds": "+104",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
                 "estimated_probability": 0.53
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Even-money assists prop with a model edge."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 3.75,
+            "stake": 6,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
-                "market": "Player prop",
-                "odds": "-105",
-                "estimated_probability": 0.54
-              },
-              {
-                "selection": "Celtics -10.5",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Spread",
-                "odds": "-104",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Our Home Run parlay at about +647."
+            "risk": "Medium",
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 2.5,
+            "stake": 5,
             "legs": [
               {
-                "selection": "Bulls moneyline",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "+268",
-                "estimated_probability": 0.29
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two sides we like on their own, paying about +160."
+          },
+          {
+            "stake": 4,
+            "legs": [
+              {
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              },
+              {
+                "selection": "San Diego State moneyline",
+                "sport": "College football",
+                "game": "San Diego State vs UNLV (Hawaii Bowl)",
+                "date": "2026-12-24",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+110",
+                "estimated_probability": 0.49
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Long shot at +268."
+            "reason": "Texans, Tulane and San Diego State moneylines, about +450."
+          },
+          {
+            "stake": 2,
+            "legs": [
+              {
+                "selection": "Eagles moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "+288",
+                "estimated_probability": 0.27
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "A long shot on Houston's 3-9 ATS record as a favorite and a rainy, low-scoring game."
           }
         ],
-        "note": "Plus-money edges and the Home Run parlay."
+        "note": "Largest stakes on the value sides, plus parlays and an Eagles long shot."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 17.5,
+            "stake": 20,
             "legs": [
               {
-                "selection": "Louisiana moneyline",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "-164",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
-          },
-          {
-            "stake": 15.0,
-            "legs": [
-              {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-413",
-                "estimated_probability": 0.83
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Portland is without Lillard and Sharpe."
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 10.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Tanner McKee Over 0.5 interceptions",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-134",
+                "estimated_probability": 0.6
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "BettingPros' best bet on a Spurs-Nets over."
+            "risk": "Low",
+            "reason": "McKee in rain and wind against a strong pass rush should throw a pick."
           },
           {
-            "stake": 7.5,
+            "stake": 14,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-125",
+                "estimated_probability": 0.62
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
           }
         ],
-        "note": "Most money on the two strongest favorites."
+        "note": "Most money on the Texans moneyline and two strong DraftKings props."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 15.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Expert-backed over with Wembanyama back."
+            "risk": "Low",
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 10.0,
+            "stake": 12,
             "legs": [
               {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Player prop",
-                "odds": "-105",
+                "odds": "-125",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
+          },
+          {
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Total",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Denver allows the 5th-most made threes."
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 7.5,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Jazz/Knicks Under 223.5",
-                "sport": "NBA",
-                "game": "Jazz at Knicks",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.55
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 5.0,
+            "stake": 4,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
+                "selection": "Jake Paul by decision",
+                "sport": "Boxing",
+                "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+                "date": "2026-12-24",
+                "start_time": "2:00 PM ET",
+                "market": "Method of victory",
+                "odds": "+150",
+                "estimated_probability": 0.43
               }
             ],
-            "book": "ESPN BET",
+            "book": "BetMGM",
             "risk": "High",
-            "reason": "Plus-money model edge on Porter's assists."
+            "reason": "Paul's size edge over eight rounds makes a decision his likeliest path."
           }
         ],
-        "note": "Mix of our best single-game edges."
+        "note": "Mixes safe favorites with value sides and one plus-money shot."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 15.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "ESPN BET",
-            "risk": "High",
-            "reason": "Biggest model edge on the board at +135."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Louisiana -3.5",
+                "selection": "Tulane moneyline",
                 "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Josh Giddey Over 8.5 assists",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Player prop",
-                "odds": "+104",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
                 "estimated_probability": 0.53
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Even-money assists prop with a model edge."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 7.5,
+            "stake": 12,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
-                "market": "Player prop",
-                "odds": "-105",
-                "estimated_probability": 0.54
-              },
-              {
-                "selection": "Celtics -10.5",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Spread",
-                "odds": "-104",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Our Home Run parlay at about +647."
+            "risk": "Medium",
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 5.0,
+            "stake": 10,
             "legs": [
               {
-                "selection": "Bulls moneyline",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "+268",
-                "estimated_probability": 0.29
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two sides we like on their own, paying about +160."
+          },
+          {
+            "stake": 8,
+            "legs": [
+              {
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              },
+              {
+                "selection": "San Diego State moneyline",
+                "sport": "College football",
+                "game": "San Diego State vs UNLV (Hawaii Bowl)",
+                "date": "2026-12-24",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+110",
+                "estimated_probability": 0.49
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Long shot at +268."
+            "reason": "Texans, Tulane and San Diego State moneylines, about +450."
+          },
+          {
+            "stake": 4,
+            "legs": [
+              {
+                "selection": "Eagles moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "+288",
+                "estimated_probability": 0.27
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "A long shot on Houston's 3-9 ATS record as a favorite and a rainy, low-scoring game."
           }
         ],
-        "note": "Plus-money edges and the Home Run parlay."
+        "note": "Largest stakes on the value sides, plus parlays and an Eagles long shot."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 35.0,
+            "stake": 40,
             "legs": [
               {
-                "selection": "Louisiana moneyline",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "-164",
-                "estimated_probability": 0.65
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Low",
-            "reason": "Louisiana faces a Jacksonville State team missing its starting QB."
-          },
-          {
-            "stake": 30.0,
-            "legs": [
-              {
-                "selection": "Celtics moneyline",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-413",
-                "estimated_probability": 0.83
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Portland is without Lillard and Sharpe."
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 20.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Tanner McKee Over 0.5 interceptions",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-134",
+                "estimated_probability": 0.6
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "BettingPros' best bet on a Spurs-Nets over."
+            "risk": "Low",
+            "reason": "McKee in rain and wind against a strong pass rush should throw a pick."
           },
           {
-            "stake": 15.0,
+            "stake": 28,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Player prop",
+                "odds": "-125",
+                "estimated_probability": 0.62
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
           }
         ],
-        "note": "Most money on the two strongest favorites."
+        "note": "Most money on the Texans moneyline and two strong DraftKings props."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 30.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Louisiana -3.5",
-                "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
               }
             ],
             "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Expert-backed over with Wembanyama back."
+            "risk": "Low",
+            "reason": "Houston faces a third-string QB who is 0-3 as a starter."
           },
           {
-            "stake": 20.0,
+            "stake": 24,
             "legs": [
               {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
+                "selection": "C.J. Stroud Over 32.5 pass attempts",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Player prop",
-                "odds": "-105",
+                "odds": "-125",
+                "estimated_probability": 0.62
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Stroud has topped 32.5 attempts in each of his last four games."
+          },
+          {
+            "stake": 20,
+            "legs": [
+              {
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Total",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Denver allows the 5th-most made threes."
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 15.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Jazz/Knicks Under 223.5",
-                "sport": "NBA",
-                "game": "Jazz at Knicks",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Total",
-                "odds": "-110",
-                "estimated_probability": 0.55
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Brunson's wrist issue leaves the Knicks short of scoring."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 10.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
+                "selection": "Jake Paul by decision",
+                "sport": "Boxing",
+                "game": "Jake Paul vs Cedric Doumbe (Dubai)",
+                "date": "2026-12-24",
+                "start_time": "2:00 PM ET",
+                "market": "Method of victory",
+                "odds": "+150",
+                "estimated_probability": 0.43
               }
             ],
-            "book": "ESPN BET",
+            "book": "BetMGM",
             "risk": "High",
-            "reason": "Plus-money model edge on Porter's assists."
+            "reason": "Paul's size edge over eight rounds makes a decision his likeliest path."
           }
         ],
-        "note": "Mix of our best single-game edges."
+        "note": "Mixes safe favorites with value sides and one plus-money shot."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 30.0,
+            "stake": 32,
             "legs": [
               {
-                "selection": "Kevin Porter Jr. Over 3.5 assists",
-                "sport": "NBA",
-                "game": "Hornets at Magic",
-                "date": "2026-12-23",
-                "start_time": "7:00 PM ET",
-                "market": "Player prop",
-                "odds": "+135",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "ESPN BET",
-            "risk": "High",
-            "reason": "Biggest model edge on the board at +135."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Louisiana -3.5",
+                "selection": "Tulane moneyline",
                 "sport": "College football",
-                "game": "Jacksonville State vs Louisiana (New Orleans Bowl)",
-                "date": "2026-12-23",
-                "start_time": "2:00 PM ET",
-                "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.55
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Our Play of the Day."
-          },
-          {
-            "stake": 20.0,
-            "legs": [
-              {
-                "selection": "Josh Giddey Over 8.5 assists",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Player prop",
-                "odds": "+104",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
                 "estimated_probability": 0.53
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Even-money assists prop with a model edge."
+            "reason": "Tulane is the healthier team and Statz's model side."
           },
           {
-            "stake": 15.0,
+            "stake": 24,
             "legs": [
               {
-                "selection": "Spurs/Nets Over 216.5",
-                "sport": "NBA",
-                "game": "Spurs at Nets",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans/Eagles Under 35.5",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Luka Doncic Over 4.5 made threes",
-                "sport": "NBA",
-                "game": "Nuggets at Lakers",
-                "date": "2026-12-23",
-                "start_time": "10:00 PM ET",
-                "market": "Player prop",
-                "odds": "-105",
-                "estimated_probability": 0.54
-              },
-              {
-                "selection": "Celtics -10.5",
-                "sport": "NBA",
-                "game": "Trail Blazers at Celtics",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
-                "market": "Spread",
-                "odds": "-104",
+                "odds": "-107",
                 "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Our Home Run parlay at about +647."
+            "risk": "Medium",
+            "reason": "Rain, wind and a backup QB point to a low score."
           },
           {
-            "stake": 10.0,
+            "stake": 20,
             "legs": [
               {
-                "selection": "Bulls moneyline",
-                "sport": "NBA",
-                "game": "Bulls at Heat",
-                "date": "2026-12-23",
-                "start_time": "7:30 PM ET",
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
                 "market": "Moneyline",
-                "odds": "+268",
-                "estimated_probability": 0.29
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two sides we like on their own, paying about +160."
+          },
+          {
+            "stake": 16,
+            "legs": [
+              {
+                "selection": "Texans moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Tulane moneyline",
+                "sport": "College football",
+                "game": "Wyoming vs Tulane (New Mexico Bowl)",
+                "date": "2026-12-24",
+                "start_time": "2:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+105",
+                "estimated_probability": 0.53
+              },
+              {
+                "selection": "San Diego State moneyline",
+                "sport": "College football",
+                "game": "San Diego State vs UNLV (Hawaii Bowl)",
+                "date": "2026-12-24",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+110",
+                "estimated_probability": 0.49
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Long shot at +268."
+            "reason": "Texans, Tulane and San Diego State moneylines, about +450."
+          },
+          {
+            "stake": 8,
+            "legs": [
+              {
+                "selection": "Eagles moneyline",
+                "sport": "NFL",
+                "game": "Texans at Eagles",
+                "date": "2026-12-24",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "+288",
+                "estimated_probability": 0.27
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "A long shot on Houston's 3-9 ATS record as a favorite and a rainy, low-scoring game."
           }
         ],
-        "note": "Plus-money edges and the Home Run parlay."
+        "note": "Largest stakes on the value sides, plus parlays and an Eagles long shot."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "BettingPros: Texans vs. Eagles player props (Christmas Eve)",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-football-player-props-christmas-eve-week-16-2026/"
       },
       {
-        "title": "BettingPros NBA Picks & Predictions Wednesday 12/23",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/"
+        "title": "BettingPros: Texans vs. Eagles betting primer",
+        "url": "https://www.bettingpros.com/articles/texans-vs-eagles-nfl-thursday-night-christmas-eve-football-betting-primer-predictions-week-16-2026/"
       },
       {
-        "title": "BettingPros Nuggets vs Lakers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "Yahoo Sports: Texans at Eagles Christmas Eve best bets and props",
+        "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
       },
       {
-        "title": "BettingPros Rockets vs 76ers props 12/23/2026",
-        "url": "https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/"
+        "title": "ClutchPoints: Texans vs. Eagles prediction, odds, pick",
+        "url": "https://clutchpoints.com/betting/texans-vs-eagles-prediction-odds-pick-for-christmas-eve-thursday-night-football-2026"
       },
       {
-        "title": "Dimers NBA player props 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-23-2026-ac"
+        "title": "SI: Texans vs. Eagles prediction, odds, injuries, trends",
+        "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
       },
       {
-        "title": "Dimers NBA best bets 12/23/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-23-2026-ac"
+        "title": "VSIN: Texans vs. Eagles predictions and props",
+        "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
       },
       {
-        "title": "Covers NBA injuries",
-        "url": "https://www.covers.com/sport/basketball/nba/injuries"
+        "title": "Statz: Texans vs. Eagles prediction and odds",
+        "url": "https://statz.ai/nfl/news/texans-vs-eagles-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Sportsmole NBA picks 23 December 2026",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--23-december-2026_611667.html"
+        "title": "Statz NFL hit rates",
+        "url": "https://statz.ai/nfl/hit-rates"
       },
       {
-        "title": "SI: Jazz-Knicks injury report, Brunson status",
-        "url": "https://www.si.com/nba/jazz/onsi/news/jazz-knicks-injury-report-jalen-brunson-status-update"
+        "title": "Statz: Wyoming vs. Tulane prediction and odds",
+        "url": "https://statz.ai/college-football/news/wyoming-vs-tulane-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "FanDuel Research: Louisiana vs Jacksonville State New Orleans Bowl odds 12/23/2026",
-        "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+        "title": "VSIN: Wyoming vs. Tulane New Mexico Bowl prediction",
+        "url": "https://vsin.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-december-24-2026/"
       },
       {
-        "title": "VSIN New Orleans Bowl prediction 2026",
-        "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+        "title": "Statz: San Diego State vs. UNLV prediction and odds",
+        "url": "https://statz.ai/college-football/news/san-diego-state-vs-unlv-prediction-picks-odds-december-24-2026"
       },
       {
-        "title": "Covers bowl game odds",
-        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
+        "title": "Predictem: San Diego State vs. UNLV Hawaii Bowl preview",
+        "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
+      },
+      {
+        "title": "DK Network: Holiday week sports schedule",
+        "url": "https://dknetwork.draftkings.com/2026/12/21/holiday-week-2026-sports-on-tv-what-to-watch-and-when/"
+      },
+      {
+        "title": "Covers: Jake Paul vs. Cedric Doumbe predictions and odds",
+        "url": "https://www.covers.com/boxing/jake-paul-vs-cedric-doumbe-predictions-picks-odds-dec-24-2026"
       }
     ]
   }

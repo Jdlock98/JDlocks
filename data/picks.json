@@ -1,162 +1,143 @@
 {
-  "day": "2026-12-25",
-  "updated": "8:45 AM",
+  "day": "2026-12-26",
+  "updated": "8:24 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Bills -3.5",
-          "sport": "NFL",
-          "game": "Bills at Broncos",
-          "date": "2026-12-25",
-          "start_time": "4:30 PM ET",
+          "selection": "Pacers -2.5",
+          "sport": "NBA",
+          "game": "Pacers at Jazz",
+          "date": "2026-12-26",
+          "start_time": "5:00 PM ET",
           "market": "Spread",
-          "odds": "-104",
-          "estimated_probability": 0.54
+          "odds": "-117",
+          "estimated_probability": 0.57
         }
       ],
       "book": "DraftKings",
-      "risk": "Medium",
-      "reasoning": "Buffalo ranks fourth in offensive EPA per play and Denver's run defense is thinner with Alex Singleton questionable. SI and VSIN both side with the Bills, and -104 on the hook is a fair price for a team we make about 54% to cover."
+      "reasoning": "Indiana is a 2.5-point road favorite at Utah, with implied totals of 117.5 to 115, and the line has held through the week. The Jazz have been one of the league's worst defenses, so a small number on the better team is the cleanest side of the day."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Spurs -5.5",
+          "selection": "Pelicans moneyline",
           "sport": "NBA",
-          "game": "Spurs at Knicks",
-          "date": "2026-12-25",
-          "start_time": "12:00 PM ET",
-          "market": "Spread",
-          "odds": "-107",
-          "estimated_probability": 0.545
+          "game": "Pelicans at Nets",
+          "date": "2026-12-26",
+          "start_time": "6:00 PM ET",
+          "market": "Moneyline",
+          "odds": "+119",
+          "estimated_probability": 0.47
         },
         {
-          "selection": "Timberwolves -5.5",
+          "selection": "Suns moneyline",
           "sport": "NBA",
-          "game": "Thunder at Timberwolves",
-          "date": "2026-12-25",
+          "game": "Suns at Mavericks",
+          "date": "2026-12-26",
           "start_time": "8:00 PM ET",
-          "market": "Spread",
-          "odds": "-106",
-          "estimated_probability": 0.545
+          "market": "Moneyline",
+          "odds": "+135",
+          "estimated_probability": 0.44
         },
         {
-          "selection": "Rams at Seahawks Under 41.5",
-          "sport": "NFL",
-          "game": "Rams at Seahawks",
-          "date": "2026-12-25",
-          "start_time": "8:15 PM ET",
-          "market": "Total",
-          "odds": "-116",
-          "estimated_probability": 0.565
+          "selection": "Hawks moneyline",
+          "sport": "NBA",
+          "game": "Hornets at Hawks",
+          "date": "2026-12-26",
+          "start_time": "3:30 PM ET",
+          "market": "Moneyline",
+          "odds": "-178",
+          "estimated_probability": 0.665
         }
       ],
       "book": "DraftKings",
-      "risk": "High",
-      "reasoning": "Spurs to cover against a Knicks team with Brunson playing through a wrist problem, Minnesota to cover against a Thunder side missing Jalen Williams, Chet Holmgren, Cason Wallace and Ajay Mitchell, and a low-scoring night in Seattle with the Rams missing Puka Nacua and Davante Adams. Pays about +600 at DraftKings."
+      "reasoning": "Two short road underdogs that sit inside a field goal (New Orleans at Brooklyn, Phoenix at Dallas) plus a Hawks team the market keeps moving toward. All three at DraftKings pays about +700."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Bills moneyline",
-          "sport": "NFL",
-          "game": "Bills at Broncos",
-          "date": "2026-12-25",
-          "start_time": "4:30 PM ET",
-          "market": "Moneyline",
-          "odds": "-191",
-          "estimated_probability": 0.68
-        },
-        {
-          "selection": "Timberwolves moneyline",
+          "selection": "Grizzlies moneyline",
           "sport": "NBA",
-          "game": "Thunder at Timberwolves",
-          "date": "2026-12-25",
-          "start_time": "8:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-213",
-          "estimated_probability": 0.7
-        },
-        {
-          "selection": "Nuggets moneyline",
-          "sport": "NBA",
-          "game": "Nuggets at Warriors",
-          "date": "2026-12-25",
+          "game": "Grizzlies at Clippers",
+          "date": "2026-12-26",
           "start_time": "10:30 PM ET",
           "market": "Moneyline",
-          "odds": "-191",
-          "estimated_probability": 0.68
+          "odds": "-344",
+          "estimated_probability": 0.795
+        },
+        {
+          "selection": "James Madison moneyline",
+          "sport": "College football",
+          "game": "James Madison at Pittsburgh (Fenway Bowl)",
+          "date": "2026-12-26",
+          "start_time": "2:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-218",
+          "estimated_probability": 0.71
+        },
+        {
+          "selection": "Northwestern moneyline",
+          "sport": "College football",
+          "game": "Virginia at Northwestern (Pinstripe Bowl)",
+          "date": "2026-12-26",
+          "start_time": "12:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-135",
+          "estimated_probability": 0.6
         }
       ],
       "book": "DraftKings",
-      "risk": "Medium",
-      "reasoning": "Three favorites from two sports in three different games: Buffalo in Denver, Minnesota against a depleted Thunder roster, and Denver against a Warriors team missing Porzingis and Butler. Pays about +240."
+      "reasoning": "Memphis is an 8.5-point road favorite against a Clippers team implied for 106. James Madison has been bet up from -2.5 to -5.5 and is backed by Covers and ESPN. Northwestern's defense fits the low Pinstripe Bowl total."
     },
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "ESPN NFL odds (DraftKings)",
-        "url": "https://www.espn.com/nfl/odds"
+        "title": "FantasyData NBA implied team totals Dec 26 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-26"
       },
       {
-        "title": "SI: Bills vs Broncos prediction, odds, injuries",
-        "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "ESPN college football odds (DraftKings)",
+        "url": "https://www.espn.com/college-football/odds"
       },
       {
-        "title": "SI: Spurs vs Knicks Christmas prediction",
-        "url": "https://www.si.com/betting/spurs-vs-knicks-prediction-odds-and-best-prop-bets-for-nba-christmas-day-2026"
+        "title": "ESPN: one bet to make for every bowl game",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make"
       },
       {
-        "title": "SI: Rams vs Seahawks prediction and injuries",
-        "url": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
-      },
-      {
-        "title": "Covers: Rams vs Seahawks picks",
-        "url": "https://www.covers.com/nfl/rams-vs-seahawks-prediction-picks-odds-early-leans-week-16-2026"
-      },
-      {
-        "title": "VSIN: Bills vs Broncos predictions",
-        "url": "https://vsin.com/nfl/bills-vs-broncos-predictions-week-16-christmas-day-odds-picks-and-player-props/"
-      },
-      {
-        "title": "Rotowire: NBA Christmas Day preview and injuries",
-        "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070"
-      },
-      {
-        "title": "Lineups: Thunder vs Timberwolves Christmas picks",
-        "url": "https://www.lineups.com/articles/thunder-timberwolves-nba-christmas-picks-predictions-odds-for-friday-december-25-2026/"
+        "title": "Covers bowl moneyline picks Dec 21-26",
+        "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
       }
     ]
   },
   "locks": {
     "locks": [
       {
-        "player": "Isaiah Hartenstein",
-        "team": "Thunder",
+        "player": "Darius Garland",
+        "team": "LA Clippers",
         "sport": "NBA",
-        "prop": "Over 7.5 rebounds",
-        "game": "Thunder at Timberwolves",
-        "date": "2026-12-25",
-        "start_time": "8:00 PM ET",
-        "odds": "-526",
-        "book": "DraftKings",
+        "prop": "Over 4.5 assists",
+        "game": "Grizzlies at Clippers",
+        "date": "2026-12-26",
+        "start_time": "10:30 PM ET",
+        "odds": "-400",
+        "book": "bet365",
         "hit": "9/10",
         "hit_rate": 0.9,
         "games": 10
       },
       {
-        "player": "Giannis Antetokounmpo",
-        "team": "Heat",
+        "player": "Deni Avdija",
+        "team": "Portland Trail Blazers",
         "sport": "NBA",
-        "prop": "Over 19.5 points",
-        "game": "Heat at Celtics",
-        "date": "2026-12-25",
-        "start_time": "2:30 PM ET",
-        "odds": "-500",
+        "prop": "Over 4.5 assists",
+        "game": "Trail Blazers at Wizards",
+        "date": "2026-12-26",
+        "start_time": "1:00 PM ET",
+        "odds": "-357",
         "book": "bet365",
         "hit": "9/10",
         "hit_rate": 0.9,
@@ -165,226 +146,274 @@
     ],
     "sources": [
       {
-        "title": "statz.ai NBA Stat Finder (20+ points)",
-        "url": "https://statz.ai/nba/nba-props"
+        "title": "statz.ai NBA props: assists",
+        "url": "https://statz.ai/nba/nba-props?stat=ast"
       },
       {
-        "title": "statz.ai NBA Stat Finder (8+ rebounds)",
-        "url": "https://statz.ai/nba/nba-props?at=8&stat=reb"
+        "title": "statz.ai NBA props: rebounds",
+        "url": "https://statz.ai/nba/nba-props?stat=reb"
       },
       {
         "title": "statz.ai NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
       },
       {
-        "title": "Rotowire: NBA Christmas Day preview and injuries",
-        "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070"
+        "title": "ESPN Darius Garland game log",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/4396907"
+      },
+      {
+        "title": "StatMuse Deni Avdija last 10 games",
+        "url": "https://www.statmuse.com/nba/ask/d.-avdija-last-10-games"
       }
     ],
-    "note": "Only 2 qualify: most 90%+ milestone lines on today's five NBA games are priced shorter than -600 or shown without a named US book (Brunson skipped with a wrist issue); hit rates are statz.ai last-10 logs."
+    "note": "Only 2 qualify: statz.ai shows few 90%+ milestone lines for today's games at -200 to -600 with a bet365 price (Anthony Davis 8+ rebounds and Ivica Zubac 8+ rebounds were priced only at books we can't use, and Trae Young 5+ assists is shorter than -600). Hit rates are statz.ai last 10; Garland's ESPN log shows 5+ assists in 18 of 20."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Timberwolves -5.5",
+        "selection": "Pelicans +2.5",
         "sport": "NBA",
-        "game": "Thunder at Timberwolves",
-        "date": "2026-12-25",
-        "start_time": "8:00 PM ET",
-        "market": "Spread",
-        "odds": "-106",
-        "estimated_probability": 0.545,
-        "book": "DraftKings",
-        "reason": "OKC is missing Jalen Williams, Chet Holmgren, Cason Wallace and Ajay Mitchell."
-      },
-      {
-        "selection": "Bills -3.5",
-        "sport": "NFL",
-        "game": "Bills at Broncos",
-        "date": "2026-12-25",
-        "start_time": "4:30 PM ET",
-        "market": "Spread",
-        "odds": "-104",
-        "estimated_probability": 0.54,
-        "book": "DraftKings",
-        "reason": "Buffalo's top-four offense against a Denver run defense missing Singleton."
-      },
-      {
-        "selection": "Isaiah Hartenstein Over 7.5 rebounds",
-        "sport": "NBA",
-        "game": "Thunder at Timberwolves",
-        "date": "2026-12-25",
-        "start_time": "8:00 PM ET",
-        "market": "Player prop",
-        "odds": "-526",
-        "estimated_probability": 0.87,
-        "book": "DraftKings",
-        "reason": "Hartenstein has 8+ rebounds in 9 of 10 and OKC lacks Holmgren up front."
-      },
-      {
-        "selection": "Spurs -5.5",
-        "sport": "NBA",
-        "game": "Spurs at Knicks",
-        "date": "2026-12-25",
-        "start_time": "12:00 PM ET",
+        "game": "Pelicans at Nets",
+        "date": "2026-12-26",
+        "start_time": "6:00 PM ET",
         "market": "Spread",
         "odds": "-107",
-        "estimated_probability": 0.545,
+        "estimated_probability": 0.55,
         "book": "DraftKings",
-        "reason": "Knicks are 15-15 and Brunson's wrist is a concern; Spurs are 13-2 on the road."
+        "reason": "Line has held at 2.5 while New Orleans plays a Nets team that is 111.5 to 114 on implied totals, near a coin flip."
       },
       {
-        "selection": "Rams at Seahawks Under 41.5",
-        "sport": "NFL",
-        "game": "Rams at Seahawks",
-        "date": "2026-12-25",
-        "start_time": "8:15 PM ET",
+        "selection": "Under 47.5 points",
+        "sport": "College football",
+        "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+        "date": "2026-12-26",
+        "start_time": "3:30 PM ET",
         "market": "Total",
-        "odds": "-116",
+        "odds": "-112",
+        "estimated_probability": 0.56,
+        "book": "DraftKings",
+        "reason": "Illinois is without QB Katin Houser and UNC lost coordinator Bobby Petrino; Covers' best bet is the under."
+      },
+      {
+        "selection": "Pacers -2.5",
+        "sport": "NBA",
+        "game": "Pacers at Jazz",
+        "date": "2026-12-26",
+        "start_time": "5:00 PM ET",
+        "market": "Spread",
+        "odds": "-117",
+        "estimated_probability": 0.57,
+        "book": "DraftKings",
+        "reason": "Indiana is a road favorite at Utah with the Jazz implied for 115 against a 117.5 Pacers total."
+      },
+      {
+        "selection": "Suns +3.5",
+        "sport": "NBA",
+        "game": "Suns at Mavericks",
+        "date": "2026-12-26",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-108",
+        "estimated_probability": 0.55,
+        "book": "DraftKings",
+        "reason": "Phoenix is only a 3.5-point road dog and Booker has 20+ in 9 of his last 10."
+      },
+      {
+        "selection": "Hawks -4.5",
+        "sport": "NBA",
+        "game": "Hornets at Hawks",
+        "date": "2026-12-26",
+        "start_time": "3:30 PM ET",
+        "market": "Spread",
+        "odds": "-108",
+        "estimated_probability": 0.55,
+        "book": "DraftKings",
+        "reason": "Atlanta has been bet up from -4.5 to -5.5 since open, so -4.5 still has value."
+      },
+      {
+        "selection": "Minnesota +3.5",
+        "sport": "College football",
+        "game": "Minnesota at UCF (Cactus Bowl)",
+        "date": "2026-12-26",
+        "start_time": "7:30 PM ET",
+        "market": "Spread",
+        "odds": "-115",
         "estimated_probability": 0.565,
         "book": "DraftKings",
-        "reason": "Rams are without Nacua and Adams and both offenses play slowly."
+        "reason": "ESPN's bowl pick is Minnesota +3.5 in a low 41.5-total game where a field goal decides it."
       },
       {
-        "selection": "Giannis Antetokounmpo Over 19.5 points",
+        "selection": "Darius Garland Over 4.5 assists",
         "sport": "NBA",
-        "game": "Heat at Celtics",
-        "date": "2026-12-25",
-        "start_time": "2:30 PM ET",
+        "game": "Grizzlies at Clippers",
+        "date": "2026-12-26",
+        "start_time": "10:30 PM ET",
         "market": "Player prop",
-        "odds": "-500",
-        "estimated_probability": 0.86,
+        "odds": "-400",
+        "estimated_probability": 0.83,
         "book": "bet365",
-        "reason": "Giannis has 20+ in 9 of 10 and leads the NBA in paint points."
+        "reason": "Garland has 5+ assists in 9 of his last 10 as the Clippers' lead guard."
       },
       {
-        "selection": "Heat +6.5",
+        "selection": "Deni Avdija Over 4.5 assists",
         "sport": "NBA",
-        "game": "Heat at Celtics",
-        "date": "2026-12-25",
-        "start_time": "2:30 PM ET",
+        "game": "Trail Blazers at Wizards",
+        "date": "2026-12-26",
+        "start_time": "1:00 PM ET",
+        "market": "Player prop",
+        "odds": "-357",
+        "estimated_probability": 0.81,
+        "book": "bet365",
+        "reason": "Avdija has 5+ assists in 9 of his last 10 as Portland's primary creator."
+      },
+      {
+        "selection": "Marshall -3.5",
+        "sport": "College football",
+        "game": "Marshall at Central Michigan (68 Ventures Bowl)",
+        "date": "2026-12-26",
+        "start_time": "5:30 PM ET",
         "market": "Spread",
         "odds": "-110",
         "estimated_probability": 0.55,
         "book": "DraftKings",
-        "reason": "Two 20-win teams; 6.5 points is a lot for Giannis and Miami to take."
+        "reason": "Marshall is the stronger team; the line opened higher and the total dropped from 49.5."
       },
       {
-        "selection": "Nuggets -4.5",
+        "selection": "Grizzlies -8.5",
         "sport": "NBA",
-        "game": "Nuggets at Warriors",
-        "date": "2026-12-25",
+        "game": "Grizzlies at Clippers",
+        "date": "2026-12-26",
         "start_time": "10:30 PM ET",
         "market": "Spread",
-        "odds": "-113",
-        "estimated_probability": 0.555,
+        "odds": "-117",
+        "estimated_probability": 0.565,
         "book": "DraftKings",
-        "reason": "Warriors are without Porzingis and Butler."
+        "reason": "Memphis is implied for 114.5 against a Clippers side implied for only 106."
       },
       {
-        "selection": "Packers at Bears Over 47.5",
-        "sport": "NFL",
-        "game": "Packers at Bears",
-        "date": "2026-12-25",
-        "start_time": "1:00 PM ET",
-        "market": "Total",
-        "odds": "-114",
-        "estimated_probability": 0.555,
+        "selection": "Northwestern moneyline",
+        "sport": "College football",
+        "game": "Virginia at Northwestern (Pinstripe Bowl)",
+        "date": "2026-12-26",
+        "start_time": "12:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-135",
+        "estimated_probability": 0.6,
         "book": "DraftKings",
-        "reason": "Four Bears defensive backs missed practice; SI and Covers both like the over."
+        "reason": "Northwestern's defense fits a low 42.5 total and Covers' Paul backs the Wildcats."
       },
       {
-        "selection": "Rams +4.5",
-        "sport": "NFL",
-        "game": "Rams at Seahawks",
-        "date": "2026-12-25",
-        "start_time": "8:15 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "estimated_probability": 0.545,
+        "selection": "James Madison moneyline",
+        "sport": "College football",
+        "game": "James Madison at Pittsburgh (Fenway Bowl)",
+        "date": "2026-12-26",
+        "start_time": "2:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-218",
+        "estimated_probability": 0.71,
         "book": "DraftKings",
-        "reason": "Two top defenses and Charbonnet in concussion protocol; SI and Covers both take the Rams."
+        "reason": "Both Covers analysts and ESPN back JMU, and the line moved from -2.5 to -5.5."
       },
       {
-        "selection": "Heat at Celtics Under 226.5",
+        "selection": "Magic moneyline",
         "sport": "NBA",
-        "game": "Heat at Celtics",
-        "date": "2026-12-25",
-        "start_time": "2:30 PM ET",
-        "market": "Total",
-        "odds": "-111",
-        "estimated_probability": 0.545,
+        "game": "Raptors at Magic",
+        "date": "2026-12-26",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-148",
+        "estimated_probability": 0.62,
         "book": "DraftKings",
-        "reason": "Both defenses rank well and Christmas games often start slow."
+        "reason": "Orlando at home in a 215.5-total grind is worth more than the 59.7% the price implies."
       },
       {
-        "selection": "Bills at Broncos Under 49.5",
-        "sport": "NFL",
-        "game": "Bills at Broncos",
-        "date": "2026-12-25",
-        "start_time": "4:30 PM ET",
-        "market": "Total",
-        "odds": "-110",
-        "estimated_probability": 0.54,
+        "selection": "Trail Blazers -5.5",
+        "sport": "NBA",
+        "game": "Trail Blazers at Wizards",
+        "date": "2026-12-26",
+        "start_time": "1:00 PM ET",
+        "market": "Spread",
+        "odds": "-112",
+        "estimated_probability": 0.55,
         "book": "DraftKings",
-        "reason": "The total dropped from 52.5 and both teams lean on the run in Denver."
+        "reason": "Portland is a road favorite against a Wizards team implied for just 109."
+      },
+      {
+        "selection": "Commanders +7",
+        "sport": "NFL",
+        "game": "Commanders at Vikings",
+        "date": "2026-12-26",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-112",
+        "estimated_probability": 0.55,
+        "book": "FanDuel",
+        "reason": "Dimers prices the 7.5 near 50/50 and the 42.5 total keeps a touchdown spread live for Washington."
+      },
+      {
+        "selection": "Bengals moneyline",
+        "sport": "NFL",
+        "game": "Bengals at Colts",
+        "date": "2026-12-26",
+        "start_time": "4:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-390",
+        "estimated_probability": 0.815,
+        "book": "bet365",
+        "reason": "Burrow and Cincinnati are projected for 31 points against Anthony Richardson's Colts."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "ESPN NFL odds (DraftKings)",
-        "url": "https://www.espn.com/nfl/odds"
+        "title": "FantasyData NBA implied team totals Dec 26 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-26"
       },
       {
-        "title": "SI: Bills vs Broncos prediction, odds, injuries",
-        "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "ESPN college football odds (DraftKings)",
+        "url": "https://www.espn.com/college-football/odds"
       },
       {
-        "title": "SI: Spurs vs Knicks Christmas prediction",
-        "url": "https://www.si.com/betting/spurs-vs-knicks-prediction-odds-and-best-prop-bets-for-nba-christmas-day-2026"
+        "title": "ESPN: one bet to make for every bowl game",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make"
       },
       {
-        "title": "SI: Rams vs Seahawks prediction and injuries",
-        "url": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "Covers bowl moneyline picks Dec 21-26",
+        "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
       },
       {
-        "title": "SI: Packers vs Bears prediction and injuries",
-        "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "Covers Illinois vs North Carolina prediction",
+        "url": "https://www.covers.com/ncaaf/illinois-vs-north-carolina-prediction-picks-odds-dec-26-2026"
       },
       {
-        "title": "Covers: Packers vs Bears odds by sportsbook",
-        "url": "https://www.covers.com/sport/football/nfl/matchup/380134/odds"
+        "title": "FOX Sports NFL Week 16 odds",
+        "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
       },
       {
-        "title": "Covers: Rams vs Seahawks picks",
-        "url": "https://www.covers.com/nfl/rams-vs-seahawks-prediction-picks-odds-early-leans-week-16-2026"
+        "title": "FanDuel Research Vikings vs Commanders",
+        "url": "https://fanduel.com/research/vikings-vs-commanders-predictions-odds-picks-best-bets-for-nfl-week-16-2026"
       },
       {
-        "title": "Lineups: Thunder vs Timberwolves Christmas picks",
-        "url": "https://www.lineups.com/articles/thunder-timberwolves-nba-christmas-picks-predictions-odds-for-friday-december-25-2026/"
+        "title": "Dimers Commanders vs Vikings prediction",
+        "url": "https://www.dimers.com/nfl/predictions/2026_16_min_was"
       },
       {
-        "title": "Rotowire: NBA Christmas Day preview and injuries",
-        "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070"
+        "title": "TeamRankings Bengals vs Colts",
+        "url": "https://www.teamrankings.com/nfl/matchup/bengals-colts-week-16-2026"
       },
       {
-        "title": "NBA.com: Doncic injury news",
-        "url": "https://www.nba.com/news/luka-doncic-leg-injury"
+        "title": "Squawka Bengals vs Colts preview",
+        "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/"
       },
       {
-        "title": "statz.ai NBA Stat Finder (20+ points)",
-        "url": "https://statz.ai/nba/nba-props"
-      },
-      {
-        "title": "statz.ai NBA Stat Finder (8+ rebounds)",
-        "url": "https://statz.ai/nba/nba-props?at=8&stat=reb"
+        "title": "statz.ai NBA props: assists",
+        "url": "https://statz.ai/nba/nba-props?stat=ast"
       }
     ],
-    "note": "Christmas slate: five NBA games and three NFL games; no NHL. Lakers picks avoided after news that Luka Doncic is out."
+    "note": "NBA and bowl prices are DraftKings lines from ESPN and can move; Bengals and props are bet365, Commanders +7 is FanDuel."
   },
   "handsfree": {
     "singles": [
@@ -393,19 +422,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Rams +4.5",
-              "sport": "NFL",
-              "game": "Rams at Seahawks",
-              "date": "2026-12-25",
-              "start_time": "8:15 PM ET",
+              "selection": "Trail Blazers -5.5",
+              "sport": "NBA",
+              "game": "Trail Blazers at Wizards",
+              "date": "2026-12-26",
+              "start_time": "1:00 PM ET",
               "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.545
+              "odds": "-112",
+              "estimated_probability": 0.55
             }
           ],
           "book": "DraftKings",
-          "risk": "Medium",
-          "reasoning": "Both defenses rank near the top in EPA per play and Seattle's Zach Charbonnet is in concussion protocol, so 4.5 points has value; SI and Covers both like the Rams."
+          "reasoning": "Portland is a 5.5-point road favorite against a Wizards team implied for only 109 points.",
+          "risk": "Medium"
         }
       },
       {
@@ -413,19 +442,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Bills -3.5",
-              "sport": "NFL",
-              "game": "Bills at Broncos",
-              "date": "2026-12-25",
-              "start_time": "4:30 PM ET",
-              "market": "Spread",
-              "odds": "-104",
-              "estimated_probability": 0.54
+              "selection": "Pelicans moneyline",
+              "sport": "NBA",
+              "game": "Pelicans at Nets",
+              "date": "2026-12-26",
+              "start_time": "6:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+119",
+              "estimated_probability": 0.47
             }
           ],
           "book": "DraftKings",
-          "risk": "Medium",
-          "reasoning": "Same as the Play of the Day: Buffalo's top-four offense against a Denver run defense missing Alex Singleton."
+          "reasoning": "New Orleans is a short road dog in a game the implied totals price close to even.",
+          "risk": "Medium"
         }
       },
       {
@@ -433,19 +462,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Packers moneyline",
-              "sport": "NFL",
-              "game": "Packers at Bears",
-              "date": "2026-12-25",
-              "start_time": "1:00 PM ET",
+              "selection": "Minnesota moneyline",
+              "sport": "College football",
+              "game": "Minnesota at UCF (Cactus Bowl)",
+              "date": "2026-12-26",
+              "start_time": "7:30 PM ET",
               "market": "Moneyline",
-              "odds": "+155",
-              "estimated_probability": 0.41
+              "odds": "+142",
+              "estimated_probability": 0.43
             }
           ],
-          "book": "Hard Rock Bet",
-          "risk": "High",
-          "reasoning": "Four Chicago defensive backs missed practice and Green Bay has scored 32.7 points a game over the last three weeks; +155 is the best price for a team the market makes about a 37% shot."
+          "book": "DraftKings",
+          "reasoning": "Minnesota is ESPN's bowl pick in a 41.5-total game that should come down to one score.",
+          "risk": "High"
         }
       },
       {
@@ -453,19 +482,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Pat Bryant anytime touchdown",
-              "sport": "NFL",
-              "game": "Bills at Broncos",
-              "date": "2026-12-25",
-              "start_time": "4:30 PM ET",
-              "market": "Player prop",
-              "odds": "+215",
+              "selection": "Illinois moneyline",
+              "sport": "College football",
+              "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+              "date": "2026-12-26",
+              "start_time": "3:30 PM ET",
+              "market": "Moneyline",
+              "odds": "+210",
               "estimated_probability": 0.34
             }
           ],
           "book": "DraftKings",
-          "risk": "High",
-          "reasoning": "Pat Bryant has four touchdowns in his last three games and gets a Bills defense without Greg Rousseau."
+          "reasoning": "The UNC line jumped from -4 to -7 after Bobby Petrino left, which looks like too big a move.",
+          "risk": "High"
         }
       },
       {
@@ -473,19 +502,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Savion Williams anytime touchdown",
+              "selection": "Commanders moneyline",
               "sport": "NFL",
-              "game": "Packers at Bears",
-              "date": "2026-12-25",
-              "start_time": "1:00 PM ET",
-              "market": "Player prop",
-              "odds": "+310",
-              "estimated_probability": 0.26
+              "game": "Commanders at Vikings",
+              "date": "2026-12-26",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+265",
+              "estimated_probability": 0.29
             }
           ],
-          "book": "BetMGM",
-          "risk": "High",
-          "reasoning": "Green Bay's gadget weapon gets extra work with Christian Watson limited by a quad injury, against a Bears secondary missing four defensive backs at practice."
+          "book": "FanDuel",
+          "reasoning": "A 42.5 total keeps Washington within one score and gives the long shot a live path.",
+          "risk": "High"
         }
       }
     ],
@@ -495,29 +524,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Bills -3.5",
-              "sport": "NFL",
-              "game": "Bills at Broncos",
-              "date": "2026-12-25",
-              "start_time": "4:30 PM ET",
-              "market": "Spread",
-              "odds": "-104",
-              "estimated_probability": 0.54
+              "selection": "Grizzlies moneyline",
+              "sport": "NBA",
+              "game": "Grizzlies at Clippers",
+              "date": "2026-12-26",
+              "start_time": "10:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-344",
+              "estimated_probability": 0.795
             },
             {
-              "selection": "Rams at Seahawks Under 41.5",
-              "sport": "NFL",
-              "game": "Rams at Seahawks",
-              "date": "2026-12-25",
-              "start_time": "8:15 PM ET",
-              "market": "Total",
-              "odds": "-116",
-              "estimated_probability": 0.565
+              "selection": "James Madison moneyline",
+              "sport": "College football",
+              "game": "James Madison at Pittsburgh (Fenway Bowl)",
+              "date": "2026-12-26",
+              "start_time": "2:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-218",
+              "estimated_probability": 0.71
             }
           ],
           "book": "DraftKings",
-          "risk": "Medium",
-          "reasoning": "Bills to cover in Denver plus the under in a Rams-Seahawks game missing key skill players."
+          "reasoning": "Two favorites the market keeps backing: Memphis by 8.5 and James Madison, bet from -2.5 to -5.5.",
+          "risk": "Medium"
         }
       },
       {
@@ -525,39 +554,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Bills moneyline",
-              "sport": "NFL",
-              "game": "Bills at Broncos",
-              "date": "2026-12-25",
-              "start_time": "4:30 PM ET",
-              "market": "Moneyline",
-              "odds": "-191",
-              "estimated_probability": 0.68
+              "selection": "Pacers -2.5",
+              "sport": "NBA",
+              "game": "Pacers at Jazz",
+              "date": "2026-12-26",
+              "start_time": "5:00 PM ET",
+              "market": "Spread",
+              "odds": "-117",
+              "estimated_probability": 0.57
             },
             {
-              "selection": "Timberwolves moneyline",
+              "selection": "Pelicans +2.5",
               "sport": "NBA",
-              "game": "Thunder at Timberwolves",
-              "date": "2026-12-25",
-              "start_time": "8:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-213",
-              "estimated_probability": 0.7
+              "game": "Pelicans at Nets",
+              "date": "2026-12-26",
+              "start_time": "6:00 PM ET",
+              "market": "Spread",
+              "odds": "-107",
+              "estimated_probability": 0.55
             },
             {
-              "selection": "Nuggets moneyline",
-              "sport": "NBA",
-              "game": "Nuggets at Warriors",
-              "date": "2026-12-25",
-              "start_time": "10:30 PM ET",
-              "market": "Moneyline",
-              "odds": "-191",
-              "estimated_probability": 0.68
+              "selection": "Minnesota +3.5",
+              "sport": "College football",
+              "game": "Minnesota at UCF (Cactus Bowl)",
+              "date": "2026-12-26",
+              "start_time": "7:30 PM ET",
+              "market": "Spread",
+              "odds": "-115",
+              "estimated_probability": 0.565
             }
           ],
           "book": "DraftKings",
-          "risk": "Medium",
-          "reasoning": "Same as the Lay of the Day: three favorites in three games."
+          "reasoning": "Three short numbers from today's edges list in three different games.",
+          "risk": "High"
         }
       },
       {
@@ -565,49 +594,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Spurs -5.5",
+              "selection": "Magic moneyline",
               "sport": "NBA",
-              "game": "Spurs at Knicks",
-              "date": "2026-12-25",
+              "game": "Raptors at Magic",
+              "date": "2026-12-26",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-148",
+              "estimated_probability": 0.62
+            },
+            {
+              "selection": "Hawks moneyline",
+              "sport": "NBA",
+              "game": "Hornets at Hawks",
+              "date": "2026-12-26",
+              "start_time": "3:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-178",
+              "estimated_probability": 0.665
+            },
+            {
+              "selection": "Northwestern moneyline",
+              "sport": "College football",
+              "game": "Virginia at Northwestern (Pinstripe Bowl)",
+              "date": "2026-12-26",
               "start_time": "12:00 PM ET",
-              "market": "Spread",
-              "odds": "-107",
-              "estimated_probability": 0.545
+              "market": "Moneyline",
+              "odds": "-135",
+              "estimated_probability": 0.6
             },
             {
-              "selection": "Timberwolves -5.5",
+              "selection": "Grizzlies moneyline",
               "sport": "NBA",
-              "game": "Thunder at Timberwolves",
-              "date": "2026-12-25",
-              "start_time": "8:00 PM ET",
-              "market": "Spread",
-              "odds": "-106",
-              "estimated_probability": 0.545
-            },
-            {
-              "selection": "Rams at Seahawks Under 41.5",
-              "sport": "NFL",
-              "game": "Rams at Seahawks",
-              "date": "2026-12-25",
-              "start_time": "8:15 PM ET",
-              "market": "Total",
-              "odds": "-116",
-              "estimated_probability": 0.565
-            },
-            {
-              "selection": "Packers at Bears Over 47.5",
-              "sport": "NFL",
-              "game": "Packers at Bears",
-              "date": "2026-12-25",
-              "start_time": "1:00 PM ET",
-              "market": "Total",
-              "odds": "-114",
-              "estimated_probability": 0.555
+              "game": "Grizzlies at Clippers",
+              "date": "2026-12-26",
+              "start_time": "10:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-344",
+              "estimated_probability": 0.795
             }
           ],
           "book": "DraftKings",
-          "risk": "High",
-          "reasoning": "Four legs from four games where injuries or matchups tilt the line."
+          "reasoning": "Four moneyline favorites in separate games, each priced shorter than we think it should be.",
+          "risk": "High"
         }
       }
     ],
@@ -617,871 +646,887 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 10,
+            "stake": 8.75,
             "legs": [
               {
-                "selection": "Isaiah Hartenstein Over 7.5 rebounds",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Player prop",
-                "odds": "-526",
-                "estimated_probability": 0.87
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Hartenstein has 8+ rebounds in 9 of his last 10."
-          },
-          {
-            "stake": 8,
-            "legs": [
-              {
-                "selection": "Timberwolves moneyline",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
+                "odds": "-344",
+                "estimated_probability": 0.795
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Minnesota faces a Thunder team missing four rotation players."
+            "reason": "Memphis is an 8.5-point road favorite against a weak Clippers offense."
           },
           {
-            "stake": 7,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Bills moneyline",
+                "selection": "Bengals moneyline",
                 "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
+                "game": "Bengals at Colts",
+                "date": "2026-12-26",
                 "start_time": "4:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-390",
+                "estimated_probability": 0.815
+              }
+            ],
+            "book": "bet365",
+            "risk": "Low",
+            "reason": "Cincinnati is projected for 31 points against the Colts."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Buffalo is the stronger team and a 3.5-point road favorite."
+            "reason": "JMU is backed by Covers and ESPN and the line keeps moving its way."
+          },
+          {
+            "stake": 3.75,
+            "legs": [
+              {
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Indiana is the better team as a small road favorite at Utah."
           }
         ],
-        "note": "Most money on the two safest favorites."
+        "note": "Most money on the three biggest favorites, a small stake on the Play of the Day."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 8,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Bills -3.5",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
                 "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.54
+                "odds": "-117",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Play of the Day."
+            "reason": "The Play of the Day: Indiana -2.5 at Utah."
           },
           {
-            "stake": 7,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
+                "selection": "Under 47.5 points",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
                 "market": "Total",
-                "odds": "-116",
-                "estimated_probability": 0.565
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Rams are without their top two receivers."
+            "reason": "Illinois is without its starting QB and UNC lost its offensive coordinator."
           },
           {
-            "stake": 6,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Rams +4.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Two top defenses make 4.5 points valuable."
-          },
-          {
-            "stake": 4,
-            "legs": [
-              {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              },
-              {
-                "selection": "Timberwolves moneyline",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
                 "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-344",
+                "estimated_probability": 0.795
+              },
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
+            "risk": "Medium",
+            "reason": "Two of the day's strongest favorites together."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Pelicans +2.5",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Spread",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "New Orleans +2.5 in a near coin-flip game."
           }
         ],
-        "note": "Mix of spreads and one parlay."
+        "note": "Spread and total singles plus one two-leg parlay."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Spurs -5.5",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Biggest edge on the card."
+            "reason": "Our biggest edge of the day sized as the largest stake."
           },
           {
-            "stake": 7,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
               },
               {
-                "selection": "Timberwolves moneyline",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
-          },
-          {
-            "stake": 6,
-            "legs": [
-              {
-                "selection": "Spurs -5.5",
-                "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Timberwolves -5.5",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "selection": "Minnesota +3.5",
+                "sport": "College football",
+                "game": "Minnesota at UCF (Cactus Bowl)",
+                "date": "2026-12-26",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-106",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Total",
-                "odds": "-116",
+                "odds": "-115",
                 "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay."
+            "reason": "Three short numbers from the edges list."
           },
           {
-            "stake": 4,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Pat Bryant anytime touchdown",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Player prop",
-                "odds": "+215",
+                "selection": "Pelicans moneyline",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+119",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Suns moneyline",
+                "sport": "NBA",
+                "game": "Suns at Mavericks",
+                "date": "2026-12-26",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+135",
+                "estimated_probability": 0.44
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Hornets at Hawks",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-178",
+                "estimated_probability": 0.665
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "The Home Run parlay at about +700."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Illinois moneyline",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+210",
                 "estimated_probability": 0.34
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Bryant has scored in three straight."
+            "reason": "Illinois at +210 after the UNC line moved three points."
           }
         ],
-        "note": "Biggest stakes on the best-value spread, plus parlays and a long shot."
+        "note": "Biggest stake on the top edge, the rest on parlays and a long shot."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 20,
+            "stake": 17.5,
             "legs": [
               {
-                "selection": "Isaiah Hartenstein Over 7.5 rebounds",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Player prop",
-                "odds": "-526",
-                "estimated_probability": 0.87
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Hartenstein has 8+ rebounds in 9 of his last 10."
-          },
-          {
-            "stake": 16,
-            "legs": [
-              {
-                "selection": "Timberwolves moneyline",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
+                "odds": "-344",
+                "estimated_probability": 0.795
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Minnesota faces a Thunder team missing four rotation players."
+            "reason": "Memphis is an 8.5-point road favorite against a weak Clippers offense."
           },
           {
-            "stake": 14,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Bills moneyline",
+                "selection": "Bengals moneyline",
                 "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
+                "game": "Bengals at Colts",
+                "date": "2026-12-26",
                 "start_time": "4:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-390",
+                "estimated_probability": 0.815
+              }
+            ],
+            "book": "bet365",
+            "risk": "Low",
+            "reason": "Cincinnati is projected for 31 points against the Colts."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Buffalo is the stronger team and a 3.5-point road favorite."
+            "reason": "JMU is backed by Covers and ESPN and the line keeps moving its way."
+          },
+          {
+            "stake": 7.5,
+            "legs": [
+              {
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Indiana is the better team as a small road favorite at Utah."
           }
         ],
-        "note": "Most money on the two safest favorites."
+        "note": "Most money on the three biggest favorites, a small stake on the Play of the Day."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 16,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Bills -3.5",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
                 "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.54
+                "odds": "-117",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Play of the Day."
+            "reason": "The Play of the Day: Indiana -2.5 at Utah."
           },
           {
-            "stake": 14,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
+                "selection": "Under 47.5 points",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
                 "market": "Total",
-                "odds": "-116",
-                "estimated_probability": 0.565
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Rams are without their top two receivers."
+            "reason": "Illinois is without its starting QB and UNC lost its offensive coordinator."
           },
           {
-            "stake": 12,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Rams +4.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Two top defenses make 4.5 points valuable."
-          },
-          {
-            "stake": 8,
-            "legs": [
-              {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              },
-              {
-                "selection": "Timberwolves moneyline",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
                 "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-344",
+                "estimated_probability": 0.795
+              },
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
+            "risk": "Medium",
+            "reason": "Two of the day's strongest favorites together."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Pelicans +2.5",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Spread",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "New Orleans +2.5 in a near coin-flip game."
           }
         ],
-        "note": "Mix of spreads and one parlay."
+        "note": "Spread and total singles plus one two-leg parlay."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Spurs -5.5",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Biggest edge on the card."
+            "reason": "Our biggest edge of the day sized as the largest stake."
           },
           {
-            "stake": 14,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
               },
               {
-                "selection": "Timberwolves moneyline",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
-          },
-          {
-            "stake": 12,
-            "legs": [
-              {
-                "selection": "Spurs -5.5",
-                "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Timberwolves -5.5",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "selection": "Minnesota +3.5",
+                "sport": "College football",
+                "game": "Minnesota at UCF (Cactus Bowl)",
+                "date": "2026-12-26",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-106",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Total",
-                "odds": "-116",
+                "odds": "-115",
                 "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay."
+            "reason": "Three short numbers from the edges list."
           },
           {
-            "stake": 8,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Pat Bryant anytime touchdown",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Player prop",
-                "odds": "+215",
+                "selection": "Pelicans moneyline",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+119",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Suns moneyline",
+                "sport": "NBA",
+                "game": "Suns at Mavericks",
+                "date": "2026-12-26",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+135",
+                "estimated_probability": 0.44
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Hornets at Hawks",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-178",
+                "estimated_probability": 0.665
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "The Home Run parlay at about +700."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Illinois moneyline",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+210",
                 "estimated_probability": 0.34
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Bryant has scored in three straight."
+            "reason": "Illinois at +210 after the UNC line moved three points."
           }
         ],
-        "note": "Biggest stakes on the best-value spread, plus parlays and a long shot."
+        "note": "Biggest stake on the top edge, the rest on parlays and a long shot."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 40,
+            "stake": 35.0,
             "legs": [
               {
-                "selection": "Isaiah Hartenstein Over 7.5 rebounds",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Player prop",
-                "odds": "-526",
-                "estimated_probability": 0.87
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Low",
-            "reason": "Hartenstein has 8+ rebounds in 9 of his last 10."
-          },
-          {
-            "stake": 32,
-            "legs": [
-              {
-                "selection": "Timberwolves moneyline",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
+                "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
+                "odds": "-344",
+                "estimated_probability": 0.795
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Minnesota faces a Thunder team missing four rotation players."
+            "reason": "Memphis is an 8.5-point road favorite against a weak Clippers offense."
           },
           {
-            "stake": 28,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Bills moneyline",
+                "selection": "Bengals moneyline",
                 "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
+                "game": "Bengals at Colts",
+                "date": "2026-12-26",
                 "start_time": "4:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-390",
+                "estimated_probability": 0.815
+              }
+            ],
+            "book": "bet365",
+            "risk": "Low",
+            "reason": "Cincinnati is projected for 31 points against the Colts."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Buffalo is the stronger team and a 3.5-point road favorite."
+            "reason": "JMU is backed by Covers and ESPN and the line keeps moving its way."
+          },
+          {
+            "stake": 15.0,
+            "legs": [
+              {
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Indiana is the better team as a small road favorite at Utah."
           }
         ],
-        "note": "Most money on the two safest favorites."
+        "note": "Most money on the three biggest favorites, a small stake on the Play of the Day."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 32,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Bills -3.5",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
                 "market": "Spread",
-                "odds": "-104",
-                "estimated_probability": 0.54
+                "odds": "-117",
+                "estimated_probability": 0.57
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Play of the Day."
+            "reason": "The Play of the Day: Indiana -2.5 at Utah."
           },
           {
-            "stake": 28,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
+                "selection": "Under 47.5 points",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
                 "market": "Total",
-                "odds": "-116",
-                "estimated_probability": 0.565
+                "odds": "-112",
+                "estimated_probability": 0.56
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Rams are without their top two receivers."
+            "reason": "Illinois is without its starting QB and UNC lost its offensive coordinator."
           },
           {
-            "stake": 24,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Rams +4.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Spread",
-                "odds": "-110",
-                "estimated_probability": 0.545
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Two top defenses make 4.5 points valuable."
-          },
-          {
-            "stake": 16,
-            "legs": [
-              {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              },
-              {
-                "selection": "Timberwolves moneyline",
+                "selection": "Grizzlies moneyline",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
+                "game": "Grizzlies at Clippers",
+                "date": "2026-12-26",
                 "start_time": "10:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "odds": "-344",
+                "estimated_probability": 0.795
+              },
+              {
+                "selection": "James Madison moneyline",
+                "sport": "College football",
+                "game": "James Madison at Pittsburgh (Fenway Bowl)",
+                "date": "2026-12-26",
+                "start_time": "2:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-218",
+                "estimated_probability": 0.71
               }
             ],
             "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
+            "risk": "Medium",
+            "reason": "Two of the day's strongest favorites together."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Pelicans +2.5",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Spread",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "New Orleans +2.5 in a near coin-flip game."
           }
         ],
-        "note": "Mix of spreads and one parlay."
+        "note": "Spread and total singles plus one two-leg parlay."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Spurs -5.5",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Biggest edge on the card."
+            "reason": "Our biggest edge of the day sized as the largest stake."
           },
           {
-            "stake": 28,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Bills moneyline",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
+                "selection": "Pacers -2.5",
+                "sport": "NBA",
+                "game": "Pacers at Jazz",
+                "date": "2026-12-26",
+                "start_time": "5:00 PM ET",
+                "market": "Spread",
+                "odds": "-117",
+                "estimated_probability": 0.57
               },
               {
-                "selection": "Timberwolves moneyline",
+                "selection": "Pelicans +2.5",
                 "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-213",
-                "estimated_probability": 0.7
-              },
-              {
-                "selection": "Nuggets moneyline",
-                "sport": "NBA",
-                "game": "Nuggets at Warriors",
-                "date": "2026-12-25",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-191",
-                "estimated_probability": 0.68
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Lay of the Day parlay."
-          },
-          {
-            "stake": 24,
-            "legs": [
-              {
-                "selection": "Spurs -5.5",
-                "sport": "NBA",
-                "game": "Spurs at Knicks",
-                "date": "2026-12-25",
-                "start_time": "12:00 PM ET",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
                 "market": "Spread",
                 "odds": "-107",
-                "estimated_probability": 0.545
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Timberwolves -5.5",
-                "sport": "NBA",
-                "game": "Thunder at Timberwolves",
-                "date": "2026-12-25",
-                "start_time": "8:00 PM ET",
+                "selection": "Minnesota +3.5",
+                "sport": "College football",
+                "game": "Minnesota at UCF (Cactus Bowl)",
+                "date": "2026-12-26",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "-106",
-                "estimated_probability": 0.545
-              },
-              {
-                "selection": "Rams at Seahawks Under 41.5",
-                "sport": "NFL",
-                "game": "Rams at Seahawks",
-                "date": "2026-12-25",
-                "start_time": "8:15 PM ET",
-                "market": "Total",
-                "odds": "-116",
+                "odds": "-115",
                 "estimated_probability": 0.565
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Home Run parlay."
+            "reason": "Three short numbers from the edges list."
           },
           {
-            "stake": 16,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Pat Bryant anytime touchdown",
-                "sport": "NFL",
-                "game": "Bills at Broncos",
-                "date": "2026-12-25",
-                "start_time": "4:30 PM ET",
-                "market": "Player prop",
-                "odds": "+215",
+                "selection": "Pelicans moneyline",
+                "sport": "NBA",
+                "game": "Pelicans at Nets",
+                "date": "2026-12-26",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+119",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Suns moneyline",
+                "sport": "NBA",
+                "game": "Suns at Mavericks",
+                "date": "2026-12-26",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+135",
+                "estimated_probability": 0.44
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Hornets at Hawks",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-178",
+                "estimated_probability": 0.665
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "The Home Run parlay at about +700."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Illinois moneyline",
+                "sport": "College football",
+                "game": "Illinois at North Carolina (Duke's Mayo Bowl)",
+                "date": "2026-12-26",
+                "start_time": "3:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+210",
                 "estimated_probability": 0.34
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Bryant has scored in three straight."
+            "reason": "Illinois at +210 after the UNC line moved three points."
           }
         ],
-        "note": "Biggest stakes on the best-value spread, plus parlays and a long shot."
+        "note": "Biggest stake on the top edge, the rest on parlays and a long shot."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings)",
-        "url": "https://www.espn.com/nba/odds"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "ESPN NFL odds (DraftKings)",
-        "url": "https://www.espn.com/nfl/odds"
+        "title": "FantasyData NBA implied team totals Dec 26 2026",
+        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-26"
       },
       {
-        "title": "SI: Bills vs Broncos prediction, odds, injuries",
-        "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "ESPN college football odds (DraftKings)",
+        "url": "https://www.espn.com/college-football/odds"
       },
       {
-        "title": "SI: Rams vs Seahawks prediction and injuries",
-        "url": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "ESPN: one bet to make for every bowl game",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make"
       },
       {
-        "title": "SI: Packers vs Bears prediction and injuries",
-        "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        "title": "FOX Sports NFL Week 16 odds",
+        "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
       },
       {
-        "title": "Covers: Packers vs Bears odds by sportsbook",
-        "url": "https://www.covers.com/sport/football/nfl/matchup/380134/odds"
-      },
-      {
-        "title": "SportsBettingDime: Week 16 anytime TD picks",
-        "url": "https://www.sportsbettingdime.com/news/nfl/week-16-anytime-touchdown-picks/"
-      },
-      {
-        "title": "Rotowire: NBA Christmas Day preview and injuries",
-        "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070"
+        "title": "FanDuel Research Vikings vs Commanders",
+        "url": "https://fanduel.com/research/vikings-vs-commanders-predictions-odds-picks-best-bets-for-nfl-week-16-2026"
       }
     ]
   }

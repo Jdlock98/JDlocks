@@ -1,407 +1,370 @@
 {
-  "day": "2026-12-27",
-  "updated": "8:33 AM",
+  "day": "2026-12-28",
+  "updated": "8:27 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Karl-Anthony Towns over 12.5 rebounds",
-          "sport": "NBA",
-          "game": "Nets at Knicks",
-          "date": "2026-12-27",
-          "start_time": "6:00 PM ET",
-          "market": "Player rebounds",
-          "odds": "-115",
-          "estimated_probability": 0.57
+          "selection": "Lions -6",
+          "sport": "NFL",
+          "game": "Giants at Lions",
+          "date": "2026-12-28",
+          "start_time": "8:15 PM ET",
+          "market": "Spread",
+          "odds": "-105",
+          "estimated_probability": 0.545
         }
       ],
-      "book": "FanDuel",
-      "reasoning": "BettingPros backs Towns over 12.5 rebounds at FanDuel. Brooklyn is thin up front and the Knicks are 11.5-point favorites, so Towns should see heavy minutes on the glass early."
+      "book": "BetMGM",
+      "reasoning": "Detroit hosts a Giants team missing both starting cornerbacks, and Covers backs Lions -6. Amon-Ra St. Brown is a game-time decision with a rib injury, so check his status before kickoff."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Saints moneyline",
-          "sport": "NFL",
-          "game": "Cardinals at Saints",
-          "date": "2026-12-27",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-280",
-          "estimated_probability": 0.76
+          "selection": "Ayo Dosunmu over 4.5 assists",
+          "sport": "NBA",
+          "game": "Timberwolves at Nuggets",
+          "date": "2026-12-28",
+          "start_time": "10:30 PM ET",
+          "market": "Player assists",
+          "odds": "+134",
+          "estimated_probability": 0.47
         },
         {
-          "selection": "Ravens moneyline",
-          "sport": "NFL",
-          "game": "Browns at Ravens",
-          "date": "2026-12-27",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-162",
-          "estimated_probability": 0.645
+          "selection": "Yaxel Lendeborg over 5.5 assists",
+          "sport": "NBA",
+          "game": "Warriors at Suns",
+          "date": "2026-12-28",
+          "start_time": "9:00 PM ET",
+          "market": "Player assists",
+          "odds": "+124",
+          "estimated_probability": 0.48
         },
         {
-          "selection": "Panthers moneyline",
-          "sport": "NFL",
-          "game": "Panthers at Steelers",
-          "date": "2026-12-27",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-155",
-          "estimated_probability": 0.63
-        },
-        {
-          "selection": "Jaguars moneyline",
-          "sport": "NFL",
-          "game": "Jaguars at Cowboys",
-          "date": "2026-12-27",
-          "start_time": "8:20 PM ET",
-          "market": "Moneyline",
-          "odds": "-210",
-          "estimated_probability": 0.695
-        },
-        {
-          "selection": "Chargers moneyline",
-          "sport": "NFL",
-          "game": "Chargers at Dolphins",
-          "date": "2026-12-27",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-230",
-          "estimated_probability": 0.715
+          "selection": "Under 231.5 points",
+          "sport": "NBA",
+          "game": "Timberwolves at Nuggets",
+          "date": "2026-12-28",
+          "start_time": "10:30 PM ET",
+          "market": "Total",
+          "odds": "-105",
+          "estimated_probability": 0.535
         }
       ],
-      "book": "bet365",
-      "reasoning": "Five NFL favorites at bet365, three of which (Saints, Ravens, Panthers) have moved further in their favor since opening. Together they pay about +665."
+      "book": "FanDuel",
+      "reasoning": "This parlay plays two assist overs for players whose roles grow with injuries (Edwards out for Minnesota; Butler, Porzingis, Moody and Melton out for Golden State) and the Under in a back-to-back game at altitude. It pays about +920 at FanDuel."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Darius Garland over 4.5 assists",
+          "selection": "Canucks +1.5",
+          "sport": "NHL",
+          "game": "Kings at Canucks",
+          "date": "2026-12-28",
+          "start_time": "9:30 PM ET",
+          "market": "Puck line",
+          "odds": "-122",
+          "estimated_probability": 0.58
+        },
+        {
+          "selection": "Incarnate Word +37.5",
+          "sport": "College basketball",
+          "game": "Incarnate Word at Arizona",
+          "date": "2026-12-28",
+          "start_time": "9:00 PM ET",
+          "market": "Spread",
+          "odds": "-113",
+          "estimated_probability": 0.56
+        },
+        {
+          "selection": "Dejounte Murray over 4.5 assists",
           "sport": "NBA",
-          "game": "76ers at Clippers",
-          "date": "2026-12-27",
+          "game": "Warriors at Suns",
+          "date": "2026-12-28",
           "start_time": "9:00 PM ET",
           "market": "Player assists",
-          "odds": "-294",
-          "estimated_probability": 0.8
-        },
-        {
-          "selection": "Saints moneyline",
-          "sport": "NFL",
-          "game": "Cardinals at Saints",
-          "date": "2026-12-27",
-          "start_time": "1:00 PM ET",
-          "market": "Moneyline",
-          "odds": "-280",
-          "estimated_probability": 0.76
-        },
-        {
-          "selection": "Jaguars moneyline",
-          "sport": "NFL",
-          "game": "Jaguars at Cowboys",
-          "date": "2026-12-27",
-          "start_time": "8:20 PM ET",
-          "market": "Moneyline",
-          "odds": "-210",
-          "estimated_probability": 0.695
+          "odds": "+120",
+          "estimated_probability": 0.49
         }
       ],
-      "book": "bet365",
-      "reasoning": "Garland's 5+ assists has hit in 9 of his last 10, the Saints have been bet up to -6.5, and the Jaguars are road favorites in a high-total game at Dallas."
+      "book": "BetRivers",
+      "reasoning": "This parlay combines three model-backed covers in three different sports at BetRivers: the Canucks' home puck line, Incarnate Word getting 37.5 points, and Dejounte Murray's assists against a short-handed Warriors team."
     },
     "sources": [
       {
-        "title": "BettingPros: NBA picks Sunday 12/27",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/"
+        "title": "Dimers NBA best bets 12/28/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
       },
       {
-        "title": "Dimers: NBA best bets 12/27/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+        "title": "Dimers NBA player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
       },
       {
-        "title": "Crafted NBA: picks for Dec 27, 2026",
-        "url": "https://craftednba.com/nba-picks/2026-12-27"
+        "title": "Statz: Timberwolves vs Nuggets Dec 28",
+        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
       },
       {
-        "title": "FantasyData: NBA implied totals Dec 27, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-27"
+        "title": "Covers: Timberwolves vs Nuggets picks",
+        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
       },
       {
-        "title": "SportBusy: Thunder at Rockets injuries",
-        "url": "https://www.sportbusy.com/games/nba/14330465-oklahoma-city-thunder-at-houston-rockets-2026-12-27/"
+        "title": "bet365 News: Cavaliers vs Celtics",
+        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
       },
       {
-        "title": "Fox Sports: 2026 NFL odds Week 16 (bet365 lines)",
-        "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+        "title": "Sports Mole NBA picks Monday 28 December",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
       },
       {
-        "title": "SI: NFL Week 16 opening odds 2026 (DraftKings)",
-        "url": "https://www.si.com/betting/nfl-week-16-opening-odds-for-every-game-bears-bills-seahawks-favored-on-christmas-lions-favored-vs-giants-2026"
+        "title": "Dimers best bets all sports 12/28/2026",
+        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
       },
       {
-        "title": "statz.ai NBA props: assists",
-        "url": "https://statz.ai/nba/nba-props?stat=ast"
+        "title": "Dimers NHL player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
       },
       {
-        "title": "statz.ai NBA props: blocks",
-        "url": "https://statz.ai/nba/nba-props?stat=blk"
+        "title": "Covers: Giants vs Lions prediction",
+        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
       },
       {
-        "title": "statz.ai NBA props",
-        "url": "https://statz.ai/nba/nba-props"
+        "title": "Covers MNF odds",
+        "url": "https://www.covers.com/nfl/mnf-odds"
       },
       {
-        "title": "statz.ai NBA hit rates",
-        "url": "https://statz.ai/nba/hit-rates"
+        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
+        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
+      },
+      {
+        "title": "Bleacher Nation: Celtics vs Cavaliers",
+        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
       }
     ]
   },
   "locks": {
-    "locks": [
-      {
-        "player": "Darius Garland",
-        "team": "LA Clippers",
-        "sport": "NBA",
-        "prop": "Over 4.5 assists",
-        "game": "76ers at Clippers",
-        "date": "2026-12-27",
-        "start_time": "9:00 PM ET",
-        "odds": "-294",
-        "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
-      },
-      {
-        "player": "Walker Kessler",
-        "team": "Los Angeles Lakers",
-        "sport": "NBA",
-        "prop": "Over 1.5 blocks",
-        "game": "Grizzlies at Lakers",
-        "date": "2026-12-27",
-        "start_time": "9:00 PM ET",
-        "odds": "-244",
-        "book": "bet365",
-        "hit": "9/10",
-        "hit_rate": 0.9,
-        "games": 10
-      }
-    ],
+    "locks": [],
     "sources": [
       {
-        "title": "statz.ai NBA props: assists",
-        "url": "https://statz.ai/nba/nba-props?stat=ast"
-      },
-      {
-        "title": "statz.ai NBA props: blocks",
-        "url": "https://statz.ai/nba/nba-props?stat=blk"
-      },
-      {
-        "title": "statz.ai NBA props",
-        "url": "https://statz.ai/nba/nba-props"
-      },
-      {
-        "title": "statz.ai NBA hit rates",
+        "title": "Statz NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
+      },
+      {
+        "title": "Statz NBA props",
+        "url": "https://statz.ai/nba/nba-props"
       }
     ],
-    "note": "Only 2 qualify: statz.ai shows few 90%+ milestone lines at -200 to -600 with a bet365 price today (Nembhard and Cam Spencer 5+ assists are shorter than -600, Sengun's price is at Midnite). Hit rates are statz.ai last 10. No NHL or NFL props were checked in time."
+    "note": "No locks today. The hit-rate pages we could reach still showed Sunday's slate, and we couldn't confirm a -200 to -600 line at a US book against game logs for tonight's four NBA games before the 9 AM deadline."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Darius Garland over 4.5 assists",
+        "selection": "Ayo Dosunmu over 4.5 assists",
         "sport": "NBA",
-        "game": "76ers at Clippers",
-        "date": "2026-12-27",
+        "game": "Timberwolves at Nuggets",
+        "date": "2026-12-28",
+        "start_time": "10:30 PM ET",
+        "market": "Player assists",
+        "odds": "+134",
+        "book": "FanDuel",
+        "estimated_probability": 0.47,
+        "reason": "With Anthony Edwards out, Dosunmu handles more of Minnesota's ball; Dimers gives him 51% to reach 5 assists."
+      },
+      {
+        "selection": "Over 144.5 points",
+        "sport": "College basketball",
+        "game": "Louisiana-Monroe at Oklahoma",
+        "date": "2026-12-28",
+        "start_time": "8:00 PM ET",
+        "market": "Total",
+        "odds": "+100",
+        "book": "BetRivers",
+        "estimated_probability": 0.54,
+        "reason": "Oklahoma's pace against a weak Louisiana-Monroe defense projects past 144.5; Dimers model 56%."
+      },
+      {
+        "selection": "Dejounte Murray over 4.5 assists",
+        "sport": "NBA",
+        "game": "Warriors at Suns",
+        "date": "2026-12-28",
         "start_time": "9:00 PM ET",
         "market": "Player assists",
-        "odds": "-294",
-        "estimated_probability": 0.8,
-        "book": "bet365",
-        "reason": "5+ assists in 9 of 10 per statz.ai and 18 of 20 per his recent log, as the Clippers' lead creator."
+        "odds": "+120",
+        "book": "BetRivers",
+        "estimated_probability": 0.49,
+        "reason": "Murray runs the Suns' offense, and the Warriors are short-handed and play fast in this spot."
       },
       {
-        "selection": "Walker Kessler over 1.5 blocks",
+        "selection": "Yaxel Lendeborg over 5.5 assists",
         "sport": "NBA",
-        "game": "Grizzlies at Lakers",
-        "date": "2026-12-27",
+        "game": "Warriors at Suns",
+        "date": "2026-12-28",
         "start_time": "9:00 PM ET",
-        "market": "Player blocks",
-        "odds": "-244",
-        "estimated_probability": 0.755,
-        "book": "bet365",
-        "reason": "statz.ai shows 2+ blocks in 9 of his last 10 against a Memphis team on a road back-to-back."
-      },
-      {
-        "selection": "Karl-Anthony Towns over 12.5 rebounds",
-        "sport": "NBA",
-        "game": "Nets at Knicks",
-        "date": "2026-12-27",
-        "start_time": "6:00 PM ET",
-        "market": "Player rebounds",
-        "odds": "-115",
-        "estimated_probability": 0.57,
+        "market": "Player assists",
+        "odds": "+124",
         "book": "FanDuel",
-        "reason": "BettingPros pick; Towns dominates the glass against a thin Brooklyn frontcourt."
+        "estimated_probability": 0.48,
+        "reason": "Golden State is missing Butler, Porzingis, Moody and Melton, so Lendeborg's playmaking role grows."
       },
       {
-        "selection": "Clippers +8.5",
-        "sport": "NBA",
-        "game": "76ers at Clippers",
-        "date": "2026-12-27",
-        "start_time": "9:00 PM ET",
+        "selection": "Lions -6",
+        "sport": "NFL",
+        "game": "Giants at Lions",
+        "date": "2026-12-28",
+        "start_time": "8:15 PM ET",
         "market": "Spread",
         "odds": "-105",
-        "estimated_probability": 0.54,
-        "book": "BetRivers",
-        "reason": "Dimers model gives the Clippers 54% to cover at home."
-      },
-      {
-        "selection": "Ravens moneyline",
-        "sport": "NFL",
-        "game": "Browns at Ravens",
-        "date": "2026-12-27",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-162",
-        "estimated_probability": 0.645,
-        "book": "bet365",
-        "reason": "Ravens steamed from -1.5 to -3.5 at home against Cleveland."
-      },
-      {
-        "selection": "Saints moneyline",
-        "sport": "NFL",
-        "game": "Cardinals at Saints",
-        "date": "2026-12-27",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-280",
-        "estimated_probability": 0.76,
-        "book": "bet365",
-        "reason": "Line moved from Saints -4.5 to -6.5 since opening, a strong market signal."
-      },
-      {
-        "selection": "Panthers moneyline",
-        "sport": "NFL",
-        "game": "Panthers at Steelers",
-        "date": "2026-12-27",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-155",
-        "estimated_probability": 0.63,
-        "book": "bet365",
-        "reason": "Carolina moved from -1.5 to -2.5 favorite at Pittsburgh."
-      },
-      {
-        "selection": "Patriots moneyline",
-        "sport": "NFL",
-        "game": "Patriots at Jets",
-        "date": "2026-12-27",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+123",
-        "estimated_probability": 0.47,
-        "book": "bet365",
-        "reason": "Jets line slipped from -3 to -2.5; the Patriots are live in a low-total game."
-      },
-      {
-        "selection": "Knicks -11.5",
-        "sport": "NBA",
-        "game": "Nets at Knicks",
-        "date": "2026-12-27",
-        "start_time": "6:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
+        "book": "BetMGM",
         "estimated_probability": 0.545,
-        "book": "FanDuel",
-        "reason": "BettingPros backs New York against a Nets team scoring a projected 102."
+        "reason": "Detroit faces a Giants secondary missing both starting cornerbacks; Covers backs Lions -6."
       },
       {
-        "selection": "Hawks +5.5",
+        "selection": "Christian Braun over 4.5 rebounds",
         "sport": "NBA",
-        "game": "Hawks at Spurs",
-        "date": "2026-12-27",
-        "start_time": "7:00 PM ET",
+        "game": "Timberwolves at Nuggets",
+        "date": "2026-12-28",
+        "start_time": "10:30 PM ET",
+        "market": "Player rebounds",
+        "odds": "+134",
+        "book": "FanDuel",
+        "estimated_probability": 0.46,
+        "reason": "Denver is thin up front with Hachimura doubtful and Jones and Brazile out, so Braun's rebounding chances rise."
+      },
+      {
+        "selection": "Canucks +1.5",
+        "sport": "NHL",
+        "game": "Kings at Canucks",
+        "date": "2026-12-28",
+        "start_time": "9:30 PM ET",
+        "market": "Puck line",
+        "odds": "-122",
+        "book": "BetRivers",
+        "estimated_probability": 0.58,
+        "reason": "Canucks at home on the puck line covers any one-goal loss; Dimers model 58.8% against about 55% implied."
+      },
+      {
+        "selection": "Mississippi Valley State +36.5",
+        "sport": "College basketball",
+        "game": "Mississippi Valley State at Texas Tech",
+        "date": "2026-12-28",
+        "start_time": "7:30 PM ET",
         "market": "Spread",
-        "odds": "-104",
-        "estimated_probability": 0.53,
+        "odds": "-102",
+        "book": "BetMGM",
+        "estimated_probability": 0.535,
+        "reason": "Texas Tech has little reason to run it up for 40 minutes; Dimers model 55% to cover 36.5."
+      },
+      {
+        "selection": "Incarnate Word +37.5",
+        "sport": "College basketball",
+        "game": "Incarnate Word at Arizona",
+        "date": "2026-12-28",
+        "start_time": "9:00 PM ET",
+        "market": "Spread",
+        "odds": "-113",
+        "book": "BetRivers",
+        "estimated_probability": 0.56,
+        "reason": "Arizona usually empties its bench in 35-plus-point blowouts, and backdoor covers come late at this number; Dimers model 59%."
+      },
+      {
+        "selection": "Vasily Podkolzin anytime goal",
+        "sport": "NHL",
+        "game": "Oilers at Capitals",
+        "date": "2026-12-28",
+        "start_time": "7:00 PM ET",
+        "market": "Anytime goalscorer",
+        "odds": "+340",
         "book": "DraftKings",
-        "reason": "Spread came down from Spurs -10.5 to about -6, and Dimers rates Atlanta a cover."
+        "estimated_probability": 0.255,
+        "reason": "Podkolzin is on a scoring line against Washington; Dimers model 36% against 23% implied, trimmed here to 25.5%."
       },
       {
-        "selection": "Chargers moneyline",
-        "sport": "NFL",
-        "game": "Chargers at Dolphins",
-        "date": "2026-12-27",
-        "start_time": "1:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-230",
-        "estimated_probability": 0.715,
-        "book": "bet365",
-        "reason": "Chargers are the better roster on both lines of scrimmage against a weak Miami team."
+        "selection": "Under 231.5 points",
+        "sport": "NBA",
+        "game": "Timberwolves at Nuggets",
+        "date": "2026-12-28",
+        "start_time": "10:30 PM ET",
+        "market": "Total",
+        "odds": "-105",
+        "book": "FanDuel",
+        "estimated_probability": 0.535,
+        "reason": "Both teams are on a back-to-back with Minnesota traveling to altitude, and unders are 5-1 in Denver's last six games as a favorite."
       },
       {
-        "selection": "49ers moneyline",
-        "sport": "NFL",
-        "game": "49ers at Chiefs",
-        "date": "2026-12-27",
-        "start_time": "4:25 PM ET",
-        "market": "Moneyline",
-        "odds": "-158",
-        "estimated_probability": 0.625,
+        "selection": "Over 220.5 points (alt total)",
+        "sport": "NBA",
+        "game": "Cavaliers at Celtics",
+        "date": "2026-12-28",
+        "start_time": "8:00 PM ET",
+        "market": "Alternate total",
+        "odds": "-140",
         "book": "bet365",
-        "reason": "San Francisco is a steady road favorite against a Chiefs team that has struggled this year."
+        "estimated_probability": 0.6,
+        "reason": "Boston's implied 116.5 plus Cleveland's 106 is two points clear of 220.5, and Tatum is averaging 32.4 points over his last five games."
+      },
+      {
+        "selection": "Cole Hutson anytime goal",
+        "sport": "NHL",
+        "game": "Oilers at Capitals",
+        "date": "2026-12-28",
+        "start_time": "7:00 PM ET",
+        "market": "Anytime goalscorer",
+        "odds": "+245",
+        "book": "DraftKings",
+        "estimated_probability": 0.305,
+        "reason": "Hutson takes a big power-play role from the Capitals' blue line at home against Edmonton."
       }
     ],
     "sources": [
       {
-        "title": "BettingPros: NBA picks Sunday 12/27",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/"
+        "title": "Dimers NBA best bets 12/28/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
       },
       {
-        "title": "Dimers: NBA best bets 12/27/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+        "title": "Dimers NBA player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
       },
       {
-        "title": "Crafted NBA: picks for Dec 27, 2026",
-        "url": "https://craftednba.com/nba-picks/2026-12-27"
+        "title": "Statz: Timberwolves vs Nuggets Dec 28",
+        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
       },
       {
-        "title": "FantasyData: NBA implied totals Dec 27, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-27"
+        "title": "Covers: Timberwolves vs Nuggets picks",
+        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
       },
       {
-        "title": "SportBusy: Thunder at Rockets injuries",
-        "url": "https://www.sportbusy.com/games/nba/14330465-oklahoma-city-thunder-at-houston-rockets-2026-12-27/"
+        "title": "bet365 News: Cavaliers vs Celtics",
+        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
       },
       {
-        "title": "Fox Sports: 2026 NFL odds Week 16 (bet365 lines)",
-        "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+        "title": "Sports Mole NBA picks Monday 28 December",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
       },
       {
-        "title": "SI: NFL Week 16 opening odds 2026 (DraftKings)",
-        "url": "https://www.si.com/betting/nfl-week-16-opening-odds-for-every-game-bears-bills-seahawks-favored-on-christmas-lions-favored-vs-giants-2026"
+        "title": "Dimers best bets all sports 12/28/2026",
+        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
       },
       {
-        "title": "statz.ai NBA props: assists",
-        "url": "https://statz.ai/nba/nba-props?stat=ast"
+        "title": "Dimers NHL player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
       },
       {
-        "title": "statz.ai NBA props: blocks",
-        "url": "https://statz.ai/nba/nba-props?stat=blk"
+        "title": "Covers: Giants vs Lions prediction",
+        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
       },
       {
-        "title": "statz.ai NBA props",
-        "url": "https://statz.ai/nba/nba-props"
+        "title": "Covers MNF odds",
+        "url": "https://www.covers.com/nfl/mnf-odds"
       },
       {
-        "title": "statz.ai NBA hit rates",
-        "url": "https://statz.ai/nba/hit-rates"
+        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
+        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
+      },
+      {
+        "title": "Bleacher Nation: Celtics vs Cavaliers",
+        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
       }
     ],
-    "note": "NFL prices are bet365 lines from Dec 26; recheck before betting. NHL goalies were unconfirmed, so no hockey edges."
+    "note": "Prices were taken early Monday and lines may have moved. Golden State's injury news is mixed (one report lists Stephen Curry as out), so check it before 9 PM."
   },
   "handsfree": {
     "singles": [
@@ -410,19 +373,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Knicks -11.5",
+              "selection": "Under 231.5 points",
               "sport": "NBA",
-              "game": "Nets at Knicks",
-              "date": "2026-12-27",
-              "start_time": "6:00 PM ET",
-              "market": "Spread",
-              "odds": "-110",
-              "estimated_probability": 0.545
+              "game": "Timberwolves at Nuggets",
+              "date": "2026-12-28",
+              "start_time": "10:30 PM ET",
+              "market": "Total",
+              "odds": "-105",
+              "estimated_probability": 0.535
             }
           ],
           "book": "FanDuel",
           "risk": "Medium",
-          "reasoning": "The Knicks have a big edge at home against Brooklyn's weak offense."
+          "reasoning": "Both teams are on a back-to-back, with Minnesota traveling to altitude."
         }
       },
       {
@@ -430,19 +393,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Clippers +8.5",
-              "sport": "NBA",
-              "game": "76ers at Clippers",
-              "date": "2026-12-27",
-              "start_time": "9:00 PM ET",
-              "market": "Spread",
-              "odds": "-105",
+              "selection": "Over 144.5 points",
+              "sport": "College basketball",
+              "game": "Louisiana-Monroe at Oklahoma",
+              "date": "2026-12-28",
+              "start_time": "8:00 PM ET",
+              "market": "Total",
+              "odds": "+100",
               "estimated_probability": 0.54
             }
           ],
           "book": "BetRivers",
           "risk": "Medium",
-          "reasoning": "Eight and a half points is a lot for Philadelphia to cover on the road."
+          "reasoning": "Oklahoma's pace against a weak Louisiana-Monroe defense; Dimers model 56%."
         }
       },
       {
@@ -450,19 +413,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Patriots moneyline",
-              "sport": "NFL",
-              "game": "Patriots at Jets",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "+123",
+              "selection": "Ayo Dosunmu over 4.5 assists",
+              "sport": "NBA",
+              "game": "Timberwolves at Nuggets",
+              "date": "2026-12-28",
+              "start_time": "10:30 PM ET",
+              "market": "Player assists",
+              "odds": "+134",
               "estimated_probability": 0.47
             }
           ],
-          "book": "bet365",
+          "book": "FanDuel",
           "risk": "Medium",
-          "reasoning": "The Patriots are a near coin flip at +123 in a low-scoring game."
+          "reasoning": "Dosunmu runs more of the offense with Edwards out."
         }
       },
       {
@@ -470,19 +433,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Cowboys moneyline",
-              "sport": "NFL",
-              "game": "Jaguars at Cowboys",
-              "date": "2026-12-27",
-              "start_time": "8:20 PM ET",
+              "selection": "Timberwolves moneyline",
+              "sport": "NBA",
+              "game": "Timberwolves at Nuggets",
+              "date": "2026-12-28",
+              "start_time": "10:30 PM ET",
               "market": "Moneyline",
-              "odds": "+175",
-              "estimated_probability": 0.37
+              "odds": "+198",
+              "estimated_probability": 0.355
             }
           ],
-          "book": "bet365",
+          "book": "FanDuel",
           "risk": "High",
-          "reasoning": "Dallas at home in a projected 54-point shootout can win outright."
+          "reasoning": "Dimers gives Minnesota 39% to win; the Wolves are 8-0 against the spread in their last eight road games."
         }
       },
       {
@@ -490,19 +453,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Hornets moneyline",
-              "sport": "NBA",
-              "game": "Hornets at Heat",
-              "date": "2026-12-27",
-              "start_time": "6:00 PM ET",
-              "market": "Moneyline",
-              "odds": "+330",
-              "estimated_probability": 0.25
+              "selection": "Vasily Podkolzin anytime goal",
+              "sport": "NHL",
+              "game": "Oilers at Capitals",
+              "date": "2026-12-28",
+              "start_time": "7:00 PM ET",
+              "market": "Anytime goalscorer",
+              "odds": "+340",
+              "estimated_probability": 0.255
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Charlotte is a 9.5-point dog but Miami has several day-to-day players; +330 slightly underrates the upset."
+          "reasoning": "Dimers' top NHL goal-scorer value, at 36% model against 23% implied."
         }
       }
     ],
@@ -512,29 +475,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Saints moneyline",
-              "sport": "NFL",
-              "game": "Cardinals at Saints",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-280",
-              "estimated_probability": 0.76
+              "selection": "Canucks +1.5",
+              "sport": "NHL",
+              "game": "Kings at Canucks",
+              "date": "2026-12-28",
+              "start_time": "9:30 PM ET",
+              "market": "Puck line",
+              "odds": "-122",
+              "estimated_probability": 0.58
             },
             {
-              "selection": "Jaguars moneyline",
-              "sport": "NFL",
-              "game": "Jaguars at Cowboys",
-              "date": "2026-12-27",
-              "start_time": "8:20 PM ET",
-              "market": "Moneyline",
-              "odds": "-210",
-              "estimated_probability": 0.695
+              "selection": "Incarnate Word +37.5",
+              "sport": "College basketball",
+              "game": "Incarnate Word at Arizona",
+              "date": "2026-12-28",
+              "start_time": "9:00 PM ET",
+              "market": "Spread",
+              "odds": "-113",
+              "estimated_probability": 0.56
             }
           ],
-          "book": "bet365",
+          "book": "BetRivers",
           "risk": "Medium",
-          "reasoning": "Two favorites the market has backed, in different NFL games."
+          "reasoning": "Two big-cushion covers from the model."
         }
       },
       {
@@ -542,39 +505,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Saints moneyline",
-              "sport": "NFL",
-              "game": "Cardinals at Saints",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-280",
-              "estimated_probability": 0.76
+              "selection": "Canucks +1.5",
+              "sport": "NHL",
+              "game": "Kings at Canucks",
+              "date": "2026-12-28",
+              "start_time": "9:30 PM ET",
+              "market": "Puck line",
+              "odds": "-122",
+              "estimated_probability": 0.58
             },
             {
-              "selection": "Ravens moneyline",
-              "sport": "NFL",
-              "game": "Browns at Ravens",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-162",
-              "estimated_probability": 0.645
+              "selection": "Incarnate Word +37.5",
+              "sport": "College basketball",
+              "game": "Incarnate Word at Arizona",
+              "date": "2026-12-28",
+              "start_time": "9:00 PM ET",
+              "market": "Spread",
+              "odds": "-113",
+              "estimated_probability": 0.56
             },
             {
-              "selection": "Chargers moneyline",
-              "sport": "NFL",
-              "game": "Chargers at Dolphins",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-230",
-              "estimated_probability": 0.715
+              "selection": "Dejounte Murray over 4.5 assists",
+              "sport": "NBA",
+              "game": "Warriors at Suns",
+              "date": "2026-12-28",
+              "start_time": "9:00 PM ET",
+              "market": "Player assists",
+              "odds": "+120",
+              "estimated_probability": 0.49
             }
           ],
-          "book": "bet365",
-          "risk": "Medium",
-          "reasoning": "Three NFL home or road favorites with line moves or matchup edges."
+          "book": "BetRivers",
+          "risk": "High",
+          "reasoning": "The Lay of the Day."
         }
       },
       {
@@ -582,49 +545,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Saints moneyline",
-              "sport": "NFL",
-              "game": "Cardinals at Saints",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-280",
-              "estimated_probability": 0.76
+              "selection": "Canucks +1.5",
+              "sport": "NHL",
+              "game": "Kings at Canucks",
+              "date": "2026-12-28",
+              "start_time": "9:30 PM ET",
+              "market": "Puck line",
+              "odds": "-122",
+              "estimated_probability": 0.58
             },
             {
-              "selection": "Ravens moneyline",
-              "sport": "NFL",
-              "game": "Browns at Ravens",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-162",
-              "estimated_probability": 0.645
+              "selection": "Incarnate Word +37.5",
+              "sport": "College basketball",
+              "game": "Incarnate Word at Arizona",
+              "date": "2026-12-28",
+              "start_time": "9:00 PM ET",
+              "market": "Spread",
+              "odds": "-113",
+              "estimated_probability": 0.56
             },
             {
-              "selection": "Panthers moneyline",
-              "sport": "NFL",
-              "game": "Panthers at Steelers",
-              "date": "2026-12-27",
-              "start_time": "1:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-155",
-              "estimated_probability": 0.63
+              "selection": "Over 144.5 points",
+              "sport": "College basketball",
+              "game": "Louisiana-Monroe at Oklahoma",
+              "date": "2026-12-28",
+              "start_time": "8:00 PM ET",
+              "market": "Total",
+              "odds": "+100",
+              "estimated_probability": 0.54
             },
             {
-              "selection": "Jaguars moneyline",
-              "sport": "NFL",
-              "game": "Jaguars at Cowboys",
-              "date": "2026-12-27",
-              "start_time": "8:20 PM ET",
-              "market": "Moneyline",
-              "odds": "-210",
-              "estimated_probability": 0.695
+              "selection": "Dejounte Murray over 4.5 assists",
+              "sport": "NBA",
+              "game": "Warriors at Suns",
+              "date": "2026-12-28",
+              "start_time": "9:00 PM ET",
+              "market": "Player assists",
+              "odds": "+120",
+              "estimated_probability": 0.49
             }
           ],
-          "book": "bet365",
+          "book": "BetRivers",
           "risk": "High",
-          "reasoning": "Four NFL favorites, three of them steamed since opening."
+          "reasoning": "Four BetRivers legs from four different games."
         }
       }
     ],
@@ -634,835 +597,1019 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 8.75,
+            "stake": 7.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Cavaliers at Celtics",
+                "date": "2026-12-28",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "odds": "-410",
+                "estimated_probability": 0.82
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Saints moved to -6.5 at home against Arizona."
+            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
           },
           {
-            "stake": 6.25,
+            "stake": 7.0,
             "legs": [
               {
-                "selection": "Darius Garland over 4.5 assists",
+                "selection": "Lions moneyline",
+                "sport": "NFL",
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-275",
+                "estimated_probability": 0.75
+              }
+            ],
+            "book": "BetMGM",
+            "risk": "Low",
+            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+          },
+          {
+            "stake": 6.0,
+            "legs": [
+              {
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "-294",
-                "estimated_probability": 0.8
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-222",
+                "estimated_probability": 0.67
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Garland hit 5+ assists in 9 of his last 10."
+            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Walker Kessler over 1.5 blocks",
-                "sport": "NBA",
-                "game": "Grizzlies at Lakers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player blocks",
-                "odds": "-244",
-                "estimated_probability": 0.755
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Kessler has 2+ blocks in 9 of 10."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
-              }
-            ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Chargers are clearly better than Miami."
+            "reason": "The home puck line covers a one-goal loss."
           }
         ],
-        "note": "Most money on bets around 70% or higher."
+        "note": "Mostly heavy favorites, plus one puck-line cover."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 7.5,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Strong market move toward New Orleans."
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "The home puck line covers a one-goal loss."
           },
           {
-            "stake": 6.25,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "FanDuel",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Towns rebounding edge against Brooklyn."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
-              }
-            ],
-            "book": "bet365",
-            "risk": "Medium",
-            "reason": "Baltimore steamed to -3.5."
+            "reason": "A huge spread with late bench minutes likely."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
+                "selection": "Lions -6",
                 "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
-              },
-              {
-                "selection": "Jaguars moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "-210",
-                "estimated_probability": 0.695
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
-            "book": "bet365",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Two backed NFL favorites."
+            "reason": "Detroit's passing game against depleted Giants corners."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Both teams are on a back-to-back."
+          },
+          {
+            "stake": 3.0,
+            "legs": [
+              {
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
+              },
+              {
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
+              }
+            ],
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "Two of the model's best covers combined."
           }
         ],
-        "note": "A mix of strong singles and one short parlay."
+        "note": "Mostly near-even value bets, plus one small parlay."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8.75,
+            "stake": 8.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Best-value even-money play today."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Clippers +8.5",
-                "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.54
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
             "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Model edge on the Clippers getting points."
+            "reason": "The home puck line covers a one-goal loss."
+          },
+          {
+            "stake": 6.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "Edwards' absence raises Dosunmu's usage."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               },
               {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               },
               {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
+                "selection": "Dejounte Murray over 4.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+120",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "High",
-            "reason": "Three NFL favorites at a plus price."
+            "reason": "Three model-backed covers across NHL, college basketball and NBA."
           },
           {
-            "stake": 5.0,
+            "stake": 3.0,
             "legs": [
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "+175",
-                "estimated_probability": 0.37
+                "selection": "Vasily Podkolzin anytime goal",
+                "sport": "NHL",
+                "game": "Oilers at Capitals",
+                "date": "2026-12-28",
+                "start_time": "7:00 PM ET",
+                "market": "Anytime goalscorer",
+                "odds": "+340",
+                "estimated_probability": 0.255
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Home dog in a shootout."
+            "reason": "Model gives a big edge on the goal scorer."
+          },
+          {
+            "stake": 3.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Yaxel Lendeborg over 5.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+124",
+                "estimated_probability": 0.48
+              },
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "The Home Run parlay at a small stake."
           }
         ],
-        "note": "Biggest stake on the best value, with a parlay and a long shot."
+        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 17.5,
+            "stake": 14.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Cavaliers at Celtics",
+                "date": "2026-12-28",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "odds": "-410",
+                "estimated_probability": 0.82
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Saints moved to -6.5 at home against Arizona."
+            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
           },
           {
-            "stake": 12.5,
+            "stake": 14.0,
             "legs": [
               {
-                "selection": "Darius Garland over 4.5 assists",
+                "selection": "Lions moneyline",
+                "sport": "NFL",
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-275",
+                "estimated_probability": 0.75
+              }
+            ],
+            "book": "BetMGM",
+            "risk": "Low",
+            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+          },
+          {
+            "stake": 12.0,
+            "legs": [
+              {
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "-294",
-                "estimated_probability": 0.8
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-222",
+                "estimated_probability": 0.67
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Garland hit 5+ assists in 9 of his last 10."
+            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Walker Kessler over 1.5 blocks",
-                "sport": "NBA",
-                "game": "Grizzlies at Lakers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player blocks",
-                "odds": "-244",
-                "estimated_probability": 0.755
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Kessler has 2+ blocks in 9 of 10."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
-              }
-            ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Chargers are clearly better than Miami."
+            "reason": "The home puck line covers a one-goal loss."
           }
         ],
-        "note": "Most money on bets around 70% or higher."
+        "note": "Mostly heavy favorites, plus one puck-line cover."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 15.0,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Strong market move toward New Orleans."
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "The home puck line covers a one-goal loss."
           },
           {
-            "stake": 12.5,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "FanDuel",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Towns rebounding edge against Brooklyn."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
-              }
-            ],
-            "book": "bet365",
-            "risk": "Medium",
-            "reason": "Baltimore steamed to -3.5."
+            "reason": "A huge spread with late bench minutes likely."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
+                "selection": "Lions -6",
                 "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
-              },
-              {
-                "selection": "Jaguars moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "-210",
-                "estimated_probability": 0.695
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
-            "book": "bet365",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Two backed NFL favorites."
+            "reason": "Detroit's passing game against depleted Giants corners."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Both teams are on a back-to-back."
+          },
+          {
+            "stake": 6.0,
+            "legs": [
+              {
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
+              },
+              {
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
+              }
+            ],
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "Two of the model's best covers combined."
           }
         ],
-        "note": "A mix of strong singles and one short parlay."
+        "note": "Mostly near-even value bets, plus one small parlay."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 17.5,
+            "stake": 16.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Best-value even-money play today."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Clippers +8.5",
-                "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.54
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
             "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Model edge on the Clippers getting points."
+            "reason": "The home puck line covers a one-goal loss."
+          },
+          {
+            "stake": 12.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "Edwards' absence raises Dosunmu's usage."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               },
               {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               },
               {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
+                "selection": "Dejounte Murray over 4.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+120",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "High",
-            "reason": "Three NFL favorites at a plus price."
+            "reason": "Three model-backed covers across NHL, college basketball and NBA."
           },
           {
-            "stake": 10.0,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "+175",
-                "estimated_probability": 0.37
+                "selection": "Vasily Podkolzin anytime goal",
+                "sport": "NHL",
+                "game": "Oilers at Capitals",
+                "date": "2026-12-28",
+                "start_time": "7:00 PM ET",
+                "market": "Anytime goalscorer",
+                "odds": "+340",
+                "estimated_probability": 0.255
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Home dog in a shootout."
+            "reason": "Model gives a big edge on the goal scorer."
+          },
+          {
+            "stake": 6.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Yaxel Lendeborg over 5.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+124",
+                "estimated_probability": 0.48
+              },
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "The Home Run parlay at a small stake."
           }
         ],
-        "note": "Biggest stake on the best value, with a parlay and a long shot."
+        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 35.0,
+            "stake": 28.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
+                "selection": "Celtics moneyline",
+                "sport": "NBA",
+                "game": "Cavaliers at Celtics",
+                "date": "2026-12-28",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "odds": "-410",
+                "estimated_probability": 0.82
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Saints moved to -6.5 at home against Arizona."
+            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
           },
           {
-            "stake": 25.0,
+            "stake": 28.0,
             "legs": [
               {
-                "selection": "Darius Garland over 4.5 assists",
+                "selection": "Lions moneyline",
+                "sport": "NFL",
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Moneyline",
+                "odds": "-275",
+                "estimated_probability": 0.75
+              }
+            ],
+            "book": "BetMGM",
+            "risk": "Low",
+            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+          },
+          {
+            "stake": 24.0,
+            "legs": [
+              {
+                "selection": "Nuggets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "-294",
-                "estimated_probability": 0.8
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-222",
+                "estimated_probability": 0.67
               }
             ],
             "book": "bet365",
             "risk": "Low",
-            "reason": "Garland hit 5+ assists in 9 of his last 10."
+            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Walker Kessler over 1.5 blocks",
-                "sport": "NBA",
-                "game": "Grizzlies at Lakers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Player blocks",
-                "odds": "-244",
-                "estimated_probability": 0.755
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Kessler has 2+ blocks in 9 of 10."
-          },
-          {
-            "stake": 20.0,
-            "legs": [
-              {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
-              }
-            ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Chargers are clearly better than Miami."
+            "reason": "The home puck line covers a one-goal loss."
           }
         ],
-        "note": "Most money on bets around 70% or higher."
+        "note": "Mostly heavy favorites, plus one puck-line cover."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 30.0,
+            "stake": 24.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Strong market move toward New Orleans."
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "The home puck line covers a one-goal loss."
           },
           {
-            "stake": 25.0,
+            "stake": 24.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "FanDuel",
+            "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Towns rebounding edge against Brooklyn."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
-              }
-            ],
-            "book": "bet365",
-            "risk": "Medium",
-            "reason": "Baltimore steamed to -3.5."
+            "reason": "A huge spread with late bench minutes likely."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
+                "selection": "Lions -6",
                 "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
-              },
-              {
-                "selection": "Jaguars moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "-210",
-                "estimated_probability": 0.695
+                "game": "Giants at Lions",
+                "date": "2026-12-28",
+                "start_time": "8:15 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.545
               }
             ],
-            "book": "bet365",
+            "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Two backed NFL favorites."
+            "reason": "Detroit's passing game against depleted Giants corners."
+          },
+          {
+            "stake": 20.0,
+            "legs": [
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "Medium",
+            "reason": "Both teams are on a back-to-back."
+          },
+          {
+            "stake": 12.0,
+            "legs": [
+              {
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
+              },
+              {
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
+              }
+            ],
+            "book": "BetRivers",
+            "risk": "Medium",
+            "reason": "Two of the model's best covers combined."
           }
         ],
-        "note": "A mix of strong singles and one short parlay."
+        "note": "Mostly near-even value bets, plus one small parlay."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 35.0,
+            "stake": 32.0,
             "legs": [
               {
-                "selection": "Karl-Anthony Towns over 12.5 rebounds",
-                "sport": "NBA",
-                "game": "Nets at Knicks",
-                "date": "2026-12-27",
-                "start_time": "6:00 PM ET",
-                "market": "Player rebounds",
-                "odds": "-115",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Best-value even-money play today."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Clippers +8.5",
-                "sport": "NBA",
-                "game": "76ers at Clippers",
-                "date": "2026-12-27",
-                "start_time": "9:00 PM ET",
-                "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.54
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               }
             ],
             "book": "BetRivers",
             "risk": "Medium",
-            "reason": "Model edge on the Clippers getting points."
+            "reason": "The home puck line covers a one-goal loss."
+          },
+          {
+            "stake": 24.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "Edwards' absence raises Dosunmu's usage."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Saints moneyline",
-                "sport": "NFL",
-                "game": "Cardinals at Saints",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-280",
-                "estimated_probability": 0.76
+                "selection": "Canucks +1.5",
+                "sport": "NHL",
+                "game": "Kings at Canucks",
+                "date": "2026-12-28",
+                "start_time": "9:30 PM ET",
+                "market": "Puck line",
+                "odds": "-122",
+                "estimated_probability": 0.58
               },
               {
-                "selection": "Ravens moneyline",
-                "sport": "NFL",
-                "game": "Browns at Ravens",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-162",
-                "estimated_probability": 0.645
+                "selection": "Incarnate Word +37.5",
+                "sport": "College basketball",
+                "game": "Incarnate Word at Arizona",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-113",
+                "estimated_probability": 0.56
               },
               {
-                "selection": "Chargers moneyline",
-                "sport": "NFL",
-                "game": "Chargers at Dolphins",
-                "date": "2026-12-27",
-                "start_time": "1:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-230",
-                "estimated_probability": 0.715
+                "selection": "Dejounte Murray over 4.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+120",
+                "estimated_probability": 0.49
               }
             ],
-            "book": "bet365",
+            "book": "BetRivers",
             "risk": "High",
-            "reason": "Three NFL favorites at a plus price."
+            "reason": "Three model-backed covers across NHL, college basketball and NBA."
           },
           {
-            "stake": 20.0,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Cowboys moneyline",
-                "sport": "NFL",
-                "game": "Jaguars at Cowboys",
-                "date": "2026-12-27",
-                "start_time": "8:20 PM ET",
-                "market": "Moneyline",
-                "odds": "+175",
-                "estimated_probability": 0.37
+                "selection": "Vasily Podkolzin anytime goal",
+                "sport": "NHL",
+                "game": "Oilers at Capitals",
+                "date": "2026-12-28",
+                "start_time": "7:00 PM ET",
+                "market": "Anytime goalscorer",
+                "odds": "+340",
+                "estimated_probability": 0.255
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "Home dog in a shootout."
+            "reason": "Model gives a big edge on the goal scorer."
+          },
+          {
+            "stake": 12.0,
+            "legs": [
+              {
+                "selection": "Ayo Dosunmu over 4.5 assists",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Player assists",
+                "odds": "+134",
+                "estimated_probability": 0.47
+              },
+              {
+                "selection": "Yaxel Lendeborg over 5.5 assists",
+                "sport": "NBA",
+                "game": "Warriors at Suns",
+                "date": "2026-12-28",
+                "start_time": "9:00 PM ET",
+                "market": "Player assists",
+                "odds": "+124",
+                "estimated_probability": 0.48
+              },
+              {
+                "selection": "Under 231.5 points",
+                "sport": "NBA",
+                "game": "Timberwolves at Nuggets",
+                "date": "2026-12-28",
+                "start_time": "10:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.535
+              }
+            ],
+            "book": "FanDuel",
+            "risk": "High",
+            "reason": "The Home Run parlay at a small stake."
           }
         ],
-        "note": "Biggest stake on the best value, with a parlay and a long shot."
+        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
       }
     ],
     "sources": [
       {
-        "title": "BettingPros: NBA picks Sunday 12/27",
-        "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/"
+        "title": "Dimers NBA best bets 12/28/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
       },
       {
-        "title": "Dimers: NBA best bets 12/27/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+        "title": "Dimers NBA player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
       },
       {
-        "title": "Crafted NBA: picks for Dec 27, 2026",
-        "url": "https://craftednba.com/nba-picks/2026-12-27"
+        "title": "Statz: Timberwolves vs Nuggets Dec 28",
+        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
       },
       {
-        "title": "FantasyData: NBA implied totals Dec 27, 2026",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-27"
+        "title": "Covers: Timberwolves vs Nuggets picks",
+        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
       },
       {
-        "title": "SportBusy: Thunder at Rockets injuries",
-        "url": "https://www.sportbusy.com/games/nba/14330465-oklahoma-city-thunder-at-houston-rockets-2026-12-27/"
+        "title": "bet365 News: Cavaliers vs Celtics",
+        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
       },
       {
-        "title": "Fox Sports: 2026 NFL odds Week 16 (bet365 lines)",
-        "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+        "title": "Sports Mole NBA picks Monday 28 December",
+        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
       },
       {
-        "title": "SI: NFL Week 16 opening odds 2026 (DraftKings)",
-        "url": "https://www.si.com/betting/nfl-week-16-opening-odds-for-every-game-bears-bills-seahawks-favored-on-christmas-lions-favored-vs-giants-2026"
+        "title": "Dimers best bets all sports 12/28/2026",
+        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
       },
       {
-        "title": "Daily Faceoff starting goalies Dec 27, 2026",
-        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27"
+        "title": "Dimers NHL player props Dec. 28, 2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
+      },
+      {
+        "title": "Covers: Giants vs Lions prediction",
+        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
+      },
+      {
+        "title": "Covers MNF odds",
+        "url": "https://www.covers.com/nfl/mnf-odds"
+      },
+      {
+        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
+        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
+      },
+      {
+        "title": "Bleacher Nation: Celtics vs Cavaliers",
+        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
       }
     ]
   }

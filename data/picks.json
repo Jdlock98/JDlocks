@@ -1,370 +1,535 @@
 {
-  "day": "2026-12-28",
-  "updated": "8:27 AM",
+  "day": "2026-12-29",
+  "updated": "8:40 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Lions -6",
-          "sport": "NFL",
-          "game": "Giants at Lions",
-          "date": "2026-12-28",
-          "start_time": "8:15 PM ET",
+          "selection": "Heat -1.5",
+          "sport": "NBA",
+          "game": "Heat at Mavericks",
+          "date": "2026-12-29",
+          "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-105",
-          "estimated_probability": 0.545
+          "odds": "-109",
+          "estimated_probability": 0.56
         }
       ],
-      "book": "BetMGM",
-      "reasoning": "Detroit hosts a Giants team missing both starting cornerbacks, and Covers backs Lions -6. Amon-Ra St. Brown is a game-time decision with a rib injury, so check his status before kickoff."
+      "book": "DraftKings",
+      "reasoning": "Dallas is without Kyrie Irving, Dereck Lively II, P.J. Washington and Jett Howard, and Miami is only laying 1.5 at DraftKings. Cooper Flagg is scoring big, but the supporting cast is thin."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Ayo Dosunmu over 4.5 assists",
+          "selection": "Heat -1.5",
           "sport": "NBA",
-          "game": "Timberwolves at Nuggets",
-          "date": "2026-12-28",
-          "start_time": "10:30 PM ET",
-          "market": "Player assists",
-          "odds": "+134",
-          "estimated_probability": 0.47
+          "game": "Heat at Mavericks",
+          "date": "2026-12-29",
+          "start_time": "8:00 PM ET",
+          "market": "Spread",
+          "odds": "-109",
+          "estimated_probability": 0.56
         },
         {
-          "selection": "Yaxel Lendeborg over 5.5 assists",
+          "selection": "Magic moneyline",
           "sport": "NBA",
-          "game": "Warriors at Suns",
-          "date": "2026-12-28",
-          "start_time": "9:00 PM ET",
-          "market": "Player assists",
-          "odds": "+124",
-          "estimated_probability": 0.48
+          "game": "Magic at Hornets",
+          "date": "2026-12-29",
+          "start_time": "7:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-107",
+          "estimated_probability": 0.55
         },
         {
-          "selection": "Under 231.5 points",
+          "selection": "Thunder -12.5",
           "sport": "NBA",
-          "game": "Timberwolves at Nuggets",
-          "date": "2026-12-28",
-          "start_time": "10:30 PM ET",
-          "market": "Total",
+          "game": "Bucks at Thunder",
+          "date": "2026-12-29",
+          "start_time": "8:00 PM ET",
+          "market": "Spread",
           "odds": "-105",
-          "estimated_probability": 0.535
+          "estimated_probability": 0.54
         }
       ],
-      "book": "FanDuel",
-      "reasoning": "This parlay plays two assist overs for players whose roles grow with injuries (Edwards out for Minnesota; Butler, Porzingis, Moody and Melton out for Golden State) and the Under in a back-to-back game at altitude. It pays about +920 at FanDuel."
+      "book": "DraftKings",
+      "reasoning": "Three DraftKings sides from three games: Miami against a short-handed Dallas, Orlando in a near pick'em with Bane in form, and Oklahoma City at home against Milwaukee. It pays about +624."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Canucks +1.5",
-          "sport": "NHL",
-          "game": "Kings at Canucks",
-          "date": "2026-12-28",
-          "start_time": "9:30 PM ET",
-          "market": "Puck line",
-          "odds": "-122",
-          "estimated_probability": 0.58
-        },
-        {
-          "selection": "Incarnate Word +37.5",
-          "sport": "College basketball",
-          "game": "Incarnate Word at Arizona",
-          "date": "2026-12-28",
-          "start_time": "9:00 PM ET",
+          "selection": "Heat -1.5",
+          "sport": "NBA",
+          "game": "Heat at Mavericks",
+          "date": "2026-12-29",
+          "start_time": "8:00 PM ET",
           "market": "Spread",
-          "odds": "-113",
+          "odds": "-109",
           "estimated_probability": 0.56
         },
         {
-          "selection": "Dejounte Murray over 4.5 assists",
-          "sport": "NBA",
-          "game": "Warriors at Suns",
-          "date": "2026-12-28",
+          "selection": "Clemson -2.5",
+          "sport": "College football",
+          "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+          "date": "2026-12-29",
+          "start_time": "5:30 PM ET",
+          "market": "Spread",
+          "odds": "-110",
+          "estimated_probability": 0.56
+        },
+        {
+          "selection": "Oregon -3.5",
+          "sport": "College football",
+          "game": "Houston vs. Oregon (Alamo Bowl)",
+          "date": "2026-12-29",
           "start_time": "9:00 PM ET",
-          "market": "Player assists",
-          "odds": "+120",
-          "estimated_probability": 0.49
+          "market": "Spread",
+          "odds": "-114",
+          "estimated_probability": 0.565
         }
       ],
-      "book": "BetRivers",
-      "reasoning": "This parlay combines three model-backed covers in three different sports at BetRivers: the Canucks' home puck line, Incarnate Word getting 37.5 points, and Dejounte Murray's assists against a short-handed Warriors team."
+      "book": "DraftKings / BetMGM / FanDuel",
+      "reasoning": "Miami against an injury-hit Dallas, Clemson against a freshman QB after Mestemaker's opt-out, and Oregon against a Houston team that lost its offensive coordinator. Legs are priced at DraftKings, BetMGM and FanDuel; the combined price is about +585, so build it at one book and check its price."
     },
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/28/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
+        "title": "ESPN NBA odds (DraftKings)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
+        "title": "Sportbusy: Heat at Mavericks, Dec. 29, 2026 (injuries)",
+        "url": "https://www.sportbusy.com/games/nba/14330484-miami-heat-at-dallas-mavericks-2026-12-29/"
       },
       {
-        "title": "Statz: Timberwolves vs Nuggets Dec 28",
-        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
+        "title": "Sportbusy: Rockets at Lakers, Dec. 29, 2026",
+        "url": "https://www.sportbusy.com/games/nba/14330489-houston-rockets-at-los-angeles-lakers-2026-12-29/"
       },
       {
-        "title": "Covers: Timberwolves vs Nuggets picks",
-        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
+        "title": "RG.org: Heat vs Mavericks, Rockets vs Lakers week 11",
+        "url": "https://rg.org/news/basketball/heat-vs-mavericks-rockets-vs-lakers-nba-week-11-odds-and-picks"
       },
       {
-        "title": "bet365 News: Cavaliers vs Celtics",
-        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
+        "title": "Covers: Bowl game picks against the spread Dec. 28-Jan. 2",
+        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
       },
       {
-        "title": "Sports Mole NBA picks Monday 28 December",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
+        "title": "FanDuel Research: South Carolina vs East Carolina Birmingham Bowl",
+        "url": "https://fanduel.com/research/south-carolina-vs-east-carolina-birmingham-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Dimers best bets all sports 12/28/2026",
-        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
+        "title": "FanDuel Research: Oregon vs Houston Alamo Bowl",
+        "url": "https://www.fanduel.com/research/oregon-vs-houston-alamo-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Dimers NHL player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
-      },
-      {
-        "title": "Covers: Giants vs Lions prediction",
-        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
-      },
-      {
-        "title": "Covers MNF odds",
-        "url": "https://www.covers.com/nfl/mnf-odds"
-      },
-      {
-        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
-        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
-      },
-      {
-        "title": "Bleacher Nation: Celtics vs Cavaliers",
-        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
+        "title": "Covers: Bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
     ]
   },
   "locks": {
-    "locks": [],
+    "locks": [
+      {
+        "player": "Jared McCain",
+        "team": "Thunder",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Bucks at Thunder",
+        "date": "2026-12-29",
+        "start_time": "8:00 PM ET",
+        "odds": "-213",
+        "book": "bet365",
+        "hit": "10/10",
+        "hit_rate": 1.0,
+        "games": 10
+      },
+      {
+        "player": "Tre Jones",
+        "team": "Bulls",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Bulls at Hawks",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "odds": "-278",
+        "book": "bet365",
+        "hit": "10/10",
+        "hit_rate": 1.0,
+        "games": 10
+      },
+      {
+        "player": "Julius Randle",
+        "team": "Nets",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Nets at Trail Blazers",
+        "date": "2026-12-29",
+        "start_time": "10:00 PM ET",
+        "odds": "-556",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Trey Murphy III",
+        "team": "Nets",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Nets at Trail Blazers",
+        "date": "2026-12-29",
+        "start_time": "10:00 PM ET",
+        "odds": "-500",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Matas Buzelis",
+        "team": "Bulls",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Bulls at Hawks",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "odds": "-435",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Aday Mara",
+        "team": "Thunder",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Bucks at Thunder",
+        "date": "2026-12-29",
+        "start_time": "8:00 PM ET",
+        "odds": "-400",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Desmond Bane",
+        "team": "Magic",
+        "sport": "NBA",
+        "prop": "Over 14.5 points",
+        "game": "Magic at Hornets",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "odds": "-385",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Cooper Flagg",
+        "team": "Mavericks",
+        "sport": "NBA",
+        "prop": "Over 24.5 points",
+        "game": "Heat at Mavericks",
+        "date": "2026-12-29",
+        "start_time": "8:00 PM ET",
+        "odds": "-323",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Toumani Camara",
+        "team": "Trail Blazers",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Nets at Trail Blazers",
+        "date": "2026-12-29",
+        "start_time": "10:00 PM ET",
+        "odds": "-323",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      },
+      {
+        "player": "Klay Thompson",
+        "team": "Heat",
+        "sport": "NBA",
+        "prop": "Over 9.5 points",
+        "game": "Heat at Mavericks",
+        "date": "2026-12-29",
+        "start_time": "8:00 PM ET",
+        "odds": "-233",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
+      }
+    ],
     "sources": [
       {
-        "title": "Statz NBA hit rates",
+        "title": "statz.ai NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
       },
       {
-        "title": "Statz NBA props",
+        "title": "statz.ai NBA props (20+ points, bet365 prices)",
         "url": "https://statz.ai/nba/nba-props"
+      },
+      {
+        "title": "Sportbusy: Heat at Mavericks injuries",
+        "url": "https://www.sportbusy.com/games/nba/14330484-miami-heat-at-dallas-mavericks-2026-12-29/"
       }
     ],
-    "note": "No locks today. The hit-rate pages we could reach still showed Sunday's slate, and we couldn't confirm a -200 to -600 line at a US book against game logs for tonight's four NBA games before the 9 AM deadline."
+    "note": "Points milestones from statz.ai last-10 hit rates with bet365 prices (statz's default book); last-20 logs not checked this morning. Wembanyama (ankle, questionable) and Grizzlies Coward and Boozer left out over injury doubts, Giannis left out (price was BoyleSports only). Confirm status before tip."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Ayo Dosunmu over 4.5 assists",
-        "sport": "NBA",
-        "game": "Timberwolves at Nuggets",
-        "date": "2026-12-28",
-        "start_time": "10:30 PM ET",
-        "market": "Player assists",
-        "odds": "+134",
-        "book": "FanDuel",
-        "estimated_probability": 0.47,
-        "reason": "With Anthony Edwards out, Dosunmu handles more of Minnesota's ball; Dimers gives him 51% to reach 5 assists."
+        "selection": "Devon Toews over 1.5 shots on goal",
+        "sport": "NHL",
+        "game": "Blues at Avalanche",
+        "date": "2026-12-29",
+        "start_time": "9:00 PM ET",
+        "market": "Player shots on goal",
+        "odds": "-150",
+        "book": "DraftKings",
+        "estimated_probability": 0.64,
+        "reason": "Dimers' model has Toews clearing 1.5 shots about 74% of the time against a -150 price; we shade that to 64%."
       },
       {
-        "selection": "Over 144.5 points",
-        "sport": "College basketball",
-        "game": "Louisiana-Monroe at Oklahoma",
-        "date": "2026-12-28",
+        "selection": "Heat -1.5",
+        "sport": "NBA",
+        "game": "Heat at Mavericks",
+        "date": "2026-12-29",
         "start_time": "8:00 PM ET",
-        "market": "Total",
-        "odds": "+100",
-        "book": "BetRivers",
-        "estimated_probability": 0.54,
-        "reason": "Oklahoma's pace against a weak Louisiana-Monroe defense projects past 144.5; Dimers model 56%."
+        "market": "Spread",
+        "odds": "-109",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington, so a short Miami number looks cheap."
       },
       {
-        "selection": "Dejounte Murray over 4.5 assists",
-        "sport": "NBA",
-        "game": "Warriors at Suns",
-        "date": "2026-12-28",
-        "start_time": "9:00 PM ET",
-        "market": "Player assists",
-        "odds": "+120",
-        "book": "BetRivers",
-        "estimated_probability": 0.49,
-        "reason": "Murray runs the Suns' offense, and the Warriors are short-handed and play fast in this spot."
+        "selection": "Clemson -2.5",
+        "sport": "College football",
+        "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+        "date": "2026-12-29",
+        "start_time": "5:30 PM ET",
+        "market": "Spread",
+        "odds": "-110",
+        "book": "BetMGM",
+        "estimated_probability": 0.56,
+        "reason": "Oklahoma State QB Drew Mestemaker opted out, leaving a freshman against Clemson's top-15 success-rate defense."
       },
       {
-        "selection": "Yaxel Lendeborg over 5.5 assists",
+        "selection": "Magic moneyline",
         "sport": "NBA",
-        "game": "Warriors at Suns",
-        "date": "2026-12-28",
+        "game": "Magic at Hornets",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-107",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Near pick'em road favorite with Bane scoring 15+ in 9 of his last 10; the market sits just under a coin flip."
+      },
+      {
+        "selection": "Oregon -3.5",
+        "sport": "College football",
+        "game": "Houston vs. Oregon (Alamo Bowl)",
+        "date": "2026-12-29",
         "start_time": "9:00 PM ET",
-        "market": "Player assists",
-        "odds": "+124",
+        "market": "Spread",
+        "odds": "-114",
         "book": "FanDuel",
-        "estimated_probability": 0.48,
-        "reason": "Golden State is missing Butler, Porzingis, Moody and Melton, so Lendeborg's playmaking role grows."
+        "estimated_probability": 0.565,
+        "reason": "Houston lost its offensive coordinator and ranks near the bottom in defensive EPA per play; Covers backs Oregon."
       },
       {
-        "selection": "Lions -6",
-        "sport": "NFL",
-        "game": "Giants at Lions",
-        "date": "2026-12-28",
-        "start_time": "8:15 PM ET",
+        "selection": "Thunder -12.5",
+        "sport": "NBA",
+        "game": "Bucks at Thunder",
+        "date": "2026-12-29",
+        "start_time": "8:00 PM ET",
         "market": "Spread",
         "odds": "-105",
-        "book": "BetMGM",
-        "estimated_probability": 0.545,
-        "reason": "Detroit faces a Giants secondary missing both starting cornerbacks; Covers backs Lions -6."
-      },
-      {
-        "selection": "Christian Braun over 4.5 rebounds",
-        "sport": "NBA",
-        "game": "Timberwolves at Nuggets",
-        "date": "2026-12-28",
-        "start_time": "10:30 PM ET",
-        "market": "Player rebounds",
-        "odds": "+134",
-        "book": "FanDuel",
-        "estimated_probability": 0.46,
-        "reason": "Denver is thin up front with Hachimura doubtful and Jones and Brazile out, so Braun's rebounding chances rise."
-      },
-      {
-        "selection": "Canucks +1.5",
-        "sport": "NHL",
-        "game": "Kings at Canucks",
-        "date": "2026-12-28",
-        "start_time": "9:30 PM ET",
-        "market": "Puck line",
-        "odds": "-122",
-        "book": "BetRivers",
-        "estimated_probability": 0.58,
-        "reason": "Canucks at home on the puck line covers any one-goal loss; Dimers model 58.8% against about 55% implied."
-      },
-      {
-        "selection": "Mississippi Valley State +36.5",
-        "sport": "College basketball",
-        "game": "Mississippi Valley State at Texas Tech",
-        "date": "2026-12-28",
-        "start_time": "7:30 PM ET",
-        "market": "Spread",
-        "odds": "-102",
-        "book": "BetMGM",
-        "estimated_probability": 0.535,
-        "reason": "Texas Tech has little reason to run it up for 40 minutes; Dimers model 55% to cover 36.5."
-      },
-      {
-        "selection": "Incarnate Word +37.5",
-        "sport": "College basketball",
-        "game": "Incarnate Word at Arizona",
-        "date": "2026-12-28",
-        "start_time": "9:00 PM ET",
-        "market": "Spread",
-        "odds": "-113",
-        "book": "BetRivers",
-        "estimated_probability": 0.56,
-        "reason": "Arizona usually empties its bench in 35-plus-point blowouts, and backdoor covers come late at this number; Dimers model 59%."
-      },
-      {
-        "selection": "Vasily Podkolzin anytime goal",
-        "sport": "NHL",
-        "game": "Oilers at Capitals",
-        "date": "2026-12-28",
-        "start_time": "7:00 PM ET",
-        "market": "Anytime goalscorer",
-        "odds": "+340",
         "book": "DraftKings",
-        "estimated_probability": 0.255,
-        "reason": "Podkolzin is on a scoring line against Washington; Dimers model 36% against 23% implied, trimmed here to 25.5%."
+        "estimated_probability": 0.54,
+        "reason": "Oklahoma City has rolled at home and Milwaukee's -610 moneyline implies a margin that supports laying 12.5."
+      },
+      {
+        "selection": "Hurricanes -1.5",
+        "sport": "NHL",
+        "game": "Hurricanes at Penguins",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Puck line",
+        "odds": "+124",
+        "book": "DraftKings",
+        "estimated_probability": 0.47,
+        "reason": "Carolina (28-6) likely starts Kochetkov (20-2-1) against Pittsburgh's Murashov (.893); a two-goal win is close to a coin flip."
+      },
+      {
+        "selection": "Bulls +4.5",
+        "sport": "NBA",
+        "game": "Bulls at Hawks",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-109",
+        "book": "DraftKings",
+        "estimated_probability": 0.545,
+        "reason": "A 4.5-point road dog in a 231.5 total game keeps the Bulls live late."
+      },
+      {
+        "selection": "South Carolina -14.5",
+        "sport": "College football",
+        "game": "East Carolina vs. South Carolina (Birmingham Bowl)",
+        "date": "2026-12-29",
+        "start_time": "2:00 PM ET",
+        "market": "Spread",
+        "odds": "-106",
+        "book": "FanDuel",
+        "estimated_probability": 0.535,
+        "reason": "East Carolina fired its offensive coordinator and lost its defensive coordinator; numberFire gives South Carolina about 90%."
+      },
+      {
+        "selection": "Clippers +6.5",
+        "sport": "NBA",
+        "game": "Clippers at Pacers",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Spread",
+        "odds": "-104",
+        "book": "DraftKings",
+        "estimated_probability": 0.53,
+        "reason": "A 6.5-point number is a touch wide for a matchup the market prices near +217."
+      },
+      {
+        "selection": "Under 206.5 points",
+        "sport": "NBA",
+        "game": "Magic at Hornets",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-115",
+        "book": "DraftKings",
+        "estimated_probability": 0.555,
+        "reason": "Two slow, defense-first teams; the lowest total on the board still leans under."
+      },
+      {
+        "selection": "Mammoth moneyline",
+        "sport": "NHL",
+        "game": "Devils at Mammoth",
+        "date": "2026-12-29",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-105",
+        "book": "DraftKings",
+        "estimated_probability": 0.53,
+        "reason": "New Jersey's likely starter Jake Allen has a .874 save percentage, making the home side a small value at -105."
+      },
+      {
+        "selection": "Under 224.5 points",
+        "sport": "NBA",
+        "game": "Clippers at Pacers",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.54,
+        "reason": "The Pacers' pace has been modest at home and the line has not moved toward the over."
+      },
+      {
+        "selection": "Under 6.5 goals",
+        "sport": "NHL",
+        "game": "Hurricanes at Penguins",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Total",
+        "odds": "-115",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Bleacher Nation projects 6.4 goals and both teams allow only about 5.6 combined per game."
+      },
+      {
+        "selection": "Senators moneyline",
+        "sport": "NHL",
+        "game": "Stars at Senators",
+        "date": "2026-12-29",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-142",
+        "book": "DraftKings",
+        "estimated_probability": 0.6,
+        "reason": "Linus Ullmark (.928, 1.79 GAA) has been one of the league's best goalies and Ottawa is 23-11."
       },
       {
         "selection": "Under 231.5 points",
         "sport": "NBA",
-        "game": "Timberwolves at Nuggets",
-        "date": "2026-12-28",
-        "start_time": "10:30 PM ET",
-        "market": "Total",
-        "odds": "-105",
-        "book": "FanDuel",
-        "estimated_probability": 0.535,
-        "reason": "Both teams are on a back-to-back with Minnesota traveling to altitude, and unders are 5-1 in Denver's last six games as a favorite."
-      },
-      {
-        "selection": "Over 220.5 points (alt total)",
-        "sport": "NBA",
-        "game": "Cavaliers at Celtics",
-        "date": "2026-12-28",
-        "start_time": "8:00 PM ET",
-        "market": "Alternate total",
-        "odds": "-140",
-        "book": "bet365",
-        "estimated_probability": 0.6,
-        "reason": "Boston's implied 116.5 plus Cleveland's 106 is two points clear of 220.5, and Tatum is averaging 32.4 points over his last five games."
-      },
-      {
-        "selection": "Cole Hutson anytime goal",
-        "sport": "NHL",
-        "game": "Oilers at Capitals",
-        "date": "2026-12-28",
+        "game": "Bulls at Hawks",
+        "date": "2026-12-29",
         "start_time": "7:00 PM ET",
-        "market": "Anytime goalscorer",
-        "odds": "+245",
+        "market": "Total",
+        "odds": "-110",
         "book": "DraftKings",
-        "estimated_probability": 0.305,
-        "reason": "Hutson takes a big power-play role from the Capitals' blue line at home against Edmonton."
+        "estimated_probability": 0.535,
+        "reason": "A 231.5 total is high for Chicago's half-court offense on the road."
       }
     ],
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/28/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
+        "title": "ESPN NBA odds (DraftKings)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
+        "title": "Sportbusy: Heat at Mavericks, Dec. 29, 2026 (injuries)",
+        "url": "https://www.sportbusy.com/games/nba/14330484-miami-heat-at-dallas-mavericks-2026-12-29/"
       },
       {
-        "title": "Statz: Timberwolves vs Nuggets Dec 28",
-        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
+        "title": "Sportbusy: Rockets at Lakers, Dec. 29, 2026",
+        "url": "https://www.sportbusy.com/games/nba/14330489-houston-rockets-at-los-angeles-lakers-2026-12-29/"
       },
       {
-        "title": "Covers: Timberwolves vs Nuggets picks",
-        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
+        "title": "RG.org: Heat vs Mavericks, Rockets vs Lakers week 11",
+        "url": "https://rg.org/news/basketball/heat-vs-mavericks-rockets-vs-lakers-nba-week-11-odds-and-picks"
       },
       {
-        "title": "bet365 News: Cavaliers vs Celtics",
-        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
+        "title": "ESPN NHL odds (DraftKings)",
+        "url": "https://espn.com/nhl/odds"
       },
       {
-        "title": "Sports Mole NBA picks Monday 28 December",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
+        "title": "Daily Faceoff starting goalies Dec. 29, 2026",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
       },
       {
-        "title": "Dimers best bets all sports 12/28/2026",
-        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
+        "title": "Dimers NHL player props Dec. 29, 2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-29-2026-ac"
       },
       {
-        "title": "Dimers NHL player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
+        "title": "Bleacher Nation: Hurricanes vs. Penguins pick",
+        "url": "https://www.bleachernation.com/picks/2026/12/29/hurricanes-vs-penguins-nhl-best-bets-odds-prediction-and-pick-dec-29/"
       },
       {
-        "title": "Covers: Giants vs Lions prediction",
-        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
+        "title": "Covers: Bowl game picks against the spread Dec. 28-Jan. 2",
+        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
       },
       {
-        "title": "Covers MNF odds",
-        "url": "https://www.covers.com/nfl/mnf-odds"
+        "title": "FanDuel Research: South Carolina vs East Carolina Birmingham Bowl",
+        "url": "https://fanduel.com/research/south-carolina-vs-east-carolina-birmingham-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
-        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
+        "title": "FanDuel Research: Oregon vs Houston Alamo Bowl",
+        "url": "https://www.fanduel.com/research/oregon-vs-houston-alamo-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Bleacher Nation: Celtics vs Cavaliers",
-        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
+        "title": "Covers: Bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
     ],
-    "note": "Prices were taken early Monday and lines may have moved. Golden State's injury news is mixed (one report lists Stephen Curry as out), so check it before 9 PM."
+    "note": "DraftKings lines for the late NBA games (Spurs-Grizzlies, Nets-Blazers, 76ers-Kings, Rockets-Lakers) were not posted on ESPN this morning, so those games are left out. NHL goalies were all unconfirmed at publish time."
   },
   "handsfree": {
     "singles": [
@@ -373,19 +538,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Under 231.5 points",
-              "sport": "NBA",
-              "game": "Timberwolves at Nuggets",
-              "date": "2026-12-28",
-              "start_time": "10:30 PM ET",
-              "market": "Total",
-              "odds": "-105",
-              "estimated_probability": 0.535
+              "selection": "Clemson -2.5",
+              "sport": "College football",
+              "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+              "date": "2026-12-29",
+              "start_time": "5:30 PM ET",
+              "market": "Spread",
+              "odds": "-110",
+              "estimated_probability": 0.56
             }
           ],
-          "book": "FanDuel",
+          "book": "BetMGM",
           "risk": "Medium",
-          "reasoning": "Both teams are on a back-to-back, with Minnesota traveling to altitude."
+          "reasoning": "Oklahoma State's QB opted out and Covers backs Clemson -2.5."
         }
       },
       {
@@ -393,19 +558,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Over 144.5 points",
-              "sport": "College basketball",
-              "game": "Louisiana-Monroe at Oklahoma",
-              "date": "2026-12-28",
-              "start_time": "8:00 PM ET",
-              "market": "Total",
-              "odds": "+100",
-              "estimated_probability": 0.54
+              "selection": "Magic moneyline",
+              "sport": "NBA",
+              "game": "Magic at Hornets",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-107",
+              "estimated_probability": 0.55
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Oklahoma's pace against a weak Louisiana-Monroe defense; Dimers model 56%."
+          "reasoning": "Orlando in a near pick'em with Bane scoring 15+ in 9 of his last 10."
         }
       },
       {
@@ -413,19 +578,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Ayo Dosunmu over 4.5 assists",
+              "selection": "Bulls moneyline",
               "sport": "NBA",
-              "game": "Timberwolves at Nuggets",
-              "date": "2026-12-28",
-              "start_time": "10:30 PM ET",
-              "market": "Player assists",
-              "odds": "+134",
-              "estimated_probability": 0.47
+              "game": "Bulls at Hawks",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "+159",
+              "estimated_probability": 0.405
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Dosunmu runs more of the offense with Edwards out."
+          "reasoning": "A 4.5-point road dog in a high-total game has real upset equity at +159."
         }
       },
       {
@@ -433,19 +598,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Timberwolves moneyline",
+              "selection": "Clippers moneyline",
               "sport": "NBA",
-              "game": "Timberwolves at Nuggets",
-              "date": "2026-12-28",
-              "start_time": "10:30 PM ET",
+              "game": "Clippers at Pacers",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
               "market": "Moneyline",
-              "odds": "+198",
-              "estimated_probability": 0.355
+              "odds": "+217",
+              "estimated_probability": 0.33
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Dimers gives Minnesota 39% to win; the Wolves are 8-0 against the spread in their last eight road games."
+          "reasoning": "The 6.5-point spread looks a little wide, giving the +217 moneyline value."
         }
       },
       {
@@ -453,19 +618,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Vasily Podkolzin anytime goal",
+              "selection": "Connor Brown anytime goal",
               "sport": "NHL",
-              "game": "Oilers at Capitals",
-              "date": "2026-12-28",
-              "start_time": "7:00 PM ET",
-              "market": "Anytime goalscorer",
-              "odds": "+340",
-              "estimated_probability": 0.255
+              "game": "Devils at Mammoth",
+              "date": "2026-12-29",
+              "start_time": "9:00 PM ET",
+              "market": "Anytime goal scorer",
+              "odds": "+330",
+              "estimated_probability": 0.25
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Dimers' top NHL goal-scorer value, at 36% model against 23% implied."
+          "reasoning": "Utah's Vejmelka (.884) and a high-event matchup give Devils forward Connor Brown a fair shot to score at +330."
         }
       }
     ],
@@ -475,29 +640,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Canucks +1.5",
-              "sport": "NHL",
-              "game": "Kings at Canucks",
-              "date": "2026-12-28",
-              "start_time": "9:30 PM ET",
-              "market": "Puck line",
-              "odds": "-122",
-              "estimated_probability": 0.58
+              "selection": "Magic moneyline",
+              "sport": "NBA",
+              "game": "Magic at Hornets",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-107",
+              "estimated_probability": 0.55
             },
             {
-              "selection": "Incarnate Word +37.5",
-              "sport": "College basketball",
-              "game": "Incarnate Word at Arizona",
-              "date": "2026-12-28",
-              "start_time": "9:00 PM ET",
+              "selection": "Thunder -12.5",
+              "sport": "NBA",
+              "game": "Bucks at Thunder",
+              "date": "2026-12-29",
+              "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-113",
-              "estimated_probability": 0.56
+              "odds": "-105",
+              "estimated_probability": 0.54
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Two big-cushion covers from the model."
+          "reasoning": "Two DraftKings sides from different early games."
         }
       },
       {
@@ -505,39 +670,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Canucks +1.5",
-              "sport": "NHL",
-              "game": "Kings at Canucks",
-              "date": "2026-12-28",
-              "start_time": "9:30 PM ET",
-              "market": "Puck line",
-              "odds": "-122",
-              "estimated_probability": 0.58
-            },
-            {
-              "selection": "Incarnate Word +37.5",
-              "sport": "College basketball",
-              "game": "Incarnate Word at Arizona",
-              "date": "2026-12-28",
-              "start_time": "9:00 PM ET",
+              "selection": "Heat -1.5",
+              "sport": "NBA",
+              "game": "Heat at Mavericks",
+              "date": "2026-12-29",
+              "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-113",
+              "odds": "-109",
               "estimated_probability": 0.56
             },
             {
-              "selection": "Dejounte Murray over 4.5 assists",
+              "selection": "Bulls +4.5",
               "sport": "NBA",
-              "game": "Warriors at Suns",
-              "date": "2026-12-28",
-              "start_time": "9:00 PM ET",
-              "market": "Player assists",
-              "odds": "+120",
-              "estimated_probability": 0.49
+              "game": "Bulls at Hawks",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Spread",
+              "odds": "-109",
+              "estimated_probability": 0.545
+            },
+            {
+              "selection": "Under 206.5 points",
+              "sport": "NBA",
+              "game": "Magic at Hornets",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Total",
+              "odds": "-115",
+              "estimated_probability": 0.555
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "The Lay of the Day."
+          "reasoning": "Miami against short-handed Dallas, Chicago with the points and the low Magic-Hornets under, all at DraftKings."
         }
       },
       {
@@ -545,49 +710,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Canucks +1.5",
-              "sport": "NHL",
-              "game": "Kings at Canucks",
-              "date": "2026-12-28",
-              "start_time": "9:30 PM ET",
-              "market": "Puck line",
-              "odds": "-122",
-              "estimated_probability": 0.58
-            },
-            {
-              "selection": "Incarnate Word +37.5",
-              "sport": "College basketball",
-              "game": "Incarnate Word at Arizona",
-              "date": "2026-12-28",
-              "start_time": "9:00 PM ET",
+              "selection": "Heat -1.5",
+              "sport": "NBA",
+              "game": "Heat at Mavericks",
+              "date": "2026-12-29",
+              "start_time": "8:00 PM ET",
               "market": "Spread",
-              "odds": "-113",
+              "odds": "-109",
               "estimated_probability": 0.56
             },
             {
-              "selection": "Over 144.5 points",
-              "sport": "College basketball",
-              "game": "Louisiana-Monroe at Oklahoma",
-              "date": "2026-12-28",
-              "start_time": "8:00 PM ET",
-              "market": "Total",
-              "odds": "+100",
-              "estimated_probability": 0.54
+              "selection": "Magic moneyline",
+              "sport": "NBA",
+              "game": "Magic at Hornets",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-107",
+              "estimated_probability": 0.55
             },
             {
-              "selection": "Dejounte Murray over 4.5 assists",
+              "selection": "Bulls +4.5",
               "sport": "NBA",
-              "game": "Warriors at Suns",
-              "date": "2026-12-28",
-              "start_time": "9:00 PM ET",
-              "market": "Player assists",
-              "odds": "+120",
-              "estimated_probability": 0.49
+              "game": "Bulls at Hawks",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Spread",
+              "odds": "-109",
+              "estimated_probability": 0.545
+            },
+            {
+              "selection": "Clippers +6.5",
+              "sport": "NBA",
+              "game": "Clippers at Pacers",
+              "date": "2026-12-29",
+              "start_time": "7:00 PM ET",
+              "market": "Spread",
+              "odds": "-104",
+              "estimated_probability": 0.53
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Four BetRivers legs from four different games."
+          "reasoning": "Four DraftKings sides from four different games built from the top edges."
         }
       }
     ],
@@ -597,1019 +762,851 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 7.0,
+            "stake": 10.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Thunder moneyline",
                 "sport": "NBA",
-                "game": "Cavaliers at Celtics",
-                "date": "2026-12-28",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-410",
-                "estimated_probability": 0.82
+                "odds": "-610",
+                "estimated_probability": 0.87
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
+            "reason": "Thunder at home as a -610 favorite is the safest win on the board."
           },
           {
-            "stake": 7.0,
+            "stake": 8.75,
             "legs": [
               {
-                "selection": "Lions moneyline",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "South Carolina moneyline",
+                "sport": "College football",
+                "game": "East Carolina vs. South Carolina (Birmingham Bowl)",
+                "date": "2026-12-29",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-275",
-                "estimated_probability": 0.75
+                "odds": "-650",
+                "estimated_probability": 0.88
               }
             ],
-            "book": "BetMGM",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+            "reason": "South Carolina is about a 90% model favorite against a gutted East Carolina staff."
           },
           {
-            "stake": 6.0,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Nuggets moneyline",
+                "selection": "Heat -1.5",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-222",
-                "estimated_probability": 0.67
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
-          },
-          {
-            "stake": 5.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Dallas is missing three starters, so Miami -1.5 is the best-value side."
           }
         ],
-        "note": "Mostly heavy favorites, plus one puck-line cover."
+        "note": "Most of the stake on two heavy favorites, plus the top edge."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 6.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "A huge spread with late bench minutes likely."
+            "reason": "Best-value side of the night with Dallas short-handed."
           },
           {
-            "stake": 5.0,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Lions -6",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "Clemson -2.5",
+                "sport": "College football",
+                "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+                "date": "2026-12-29",
+                "start_time": "5:30 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "odds": "-110",
+                "estimated_probability": 0.56
               }
             ],
             "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Detroit's passing game against depleted Giants corners."
+            "reason": "Oklahoma State's starting QB opted out."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "Thunder moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-610",
+                "estimated_probability": 0.87
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Heavy home favorite to anchor the plan."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Under 231.5 points",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Both teams are on a back-to-back."
-          },
-          {
-            "stake": 3.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
-                "estimated_probability": 0.56
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Two of the model's best covers combined."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Two DraftKings sides from separate games for upside."
           }
         ],
-        "note": "Mostly near-even value bets, plus one small parlay."
+        "note": "Mixes the best sides with one short parlay."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Top edge on the board."
           },
           {
-            "stake": 6.0,
+            "stake": 6.25,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
+                "selection": "Oregon -3.5",
+                "sport": "College football",
+                "game": "Houston vs. Oregon (Alamo Bowl)",
+                "date": "2026-12-29",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-114",
+                "estimated_probability": 0.565
               }
             ],
             "book": "FanDuel",
-            "risk": "High",
-            "reason": "Edwards' absence raises Dosunmu's usage."
+            "risk": "Medium",
+            "reason": "Oregon faces a Houston team that lost its play-caller."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              },
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Dejounte Murray over 4.5 assists",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+120",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three model-backed covers across NHL, college basketball and NBA."
-          },
-          {
-            "stake": 3.0,
-            "legs": [
-              {
-                "selection": "Vasily Podkolzin anytime goal",
-                "sport": "NHL",
-                "game": "Oilers at Capitals",
-                "date": "2026-12-28",
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
                 "start_time": "7:00 PM ET",
-                "market": "Anytime goalscorer",
-                "odds": "+340",
-                "estimated_probability": 0.255
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              },
+              {
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Model gives a big edge on the goal scorer."
+            "reason": "Three-leg DraftKings parlay paying about +624."
           },
           {
-            "stake": 3.0,
+            "stake": 3.75,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
+                "selection": "Bulls moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
-              },
-              {
-                "selection": "Yaxel Lendeborg over 5.5 assists",
-                "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+124",
-                "estimated_probability": 0.48
-              },
-              {
-                "selection": "Under 231.5 points",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
+                "game": "Bulls at Hawks",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+159",
+                "estimated_probability": 0.405
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at a small stake."
+            "reason": "Plus-money road dog in a high-total game."
+          },
+          {
+            "stake": 2.5,
+            "legs": [
+              {
+                "selection": "Clippers moneyline",
+                "sport": "NBA",
+                "game": "Clippers at Pacers",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+217",
+                "estimated_probability": 0.33
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +217 with the spread looking a bit wide."
           }
         ],
-        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
+        "note": "Biggest stakes still go on the top edges; parlays and dogs add upside."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 14.0,
+            "stake": 20.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Thunder moneyline",
                 "sport": "NBA",
-                "game": "Cavaliers at Celtics",
-                "date": "2026-12-28",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-410",
-                "estimated_probability": 0.82
+                "odds": "-610",
+                "estimated_probability": 0.87
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
+            "reason": "Thunder at home as a -610 favorite is the safest win on the board."
           },
           {
-            "stake": 14.0,
+            "stake": 17.5,
             "legs": [
               {
-                "selection": "Lions moneyline",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "South Carolina moneyline",
+                "sport": "College football",
+                "game": "East Carolina vs. South Carolina (Birmingham Bowl)",
+                "date": "2026-12-29",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-275",
-                "estimated_probability": 0.75
+                "odds": "-650",
+                "estimated_probability": 0.88
               }
             ],
-            "book": "BetMGM",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+            "reason": "South Carolina is about a 90% model favorite against a gutted East Carolina staff."
           },
           {
-            "stake": 12.0,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Nuggets moneyline",
+                "selection": "Heat -1.5",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-222",
-                "estimated_probability": 0.67
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
-          },
-          {
-            "stake": 10.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Dallas is missing three starters, so Miami -1.5 is the best-value side."
           }
         ],
-        "note": "Mostly heavy favorites, plus one puck-line cover."
+        "note": "Most of the stake on two heavy favorites, plus the top edge."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 12.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "A huge spread with late bench minutes likely."
+            "reason": "Best-value side of the night with Dallas short-handed."
           },
           {
-            "stake": 10.0,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Lions -6",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "Clemson -2.5",
+                "sport": "College football",
+                "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+                "date": "2026-12-29",
+                "start_time": "5:30 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "odds": "-110",
+                "estimated_probability": 0.56
               }
             ],
             "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Detroit's passing game against depleted Giants corners."
+            "reason": "Oklahoma State's starting QB opted out."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "Thunder moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-610",
+                "estimated_probability": 0.87
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Heavy home favorite to anchor the plan."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Under 231.5 points",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Both teams are on a back-to-back."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
-                "estimated_probability": 0.56
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Two of the model's best covers combined."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Two DraftKings sides from separate games for upside."
           }
         ],
-        "note": "Mostly near-even value bets, plus one small parlay."
+        "note": "Mixes the best sides with one short parlay."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Top edge on the board."
           },
           {
-            "stake": 12.0,
+            "stake": 12.5,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
+                "selection": "Oregon -3.5",
+                "sport": "College football",
+                "game": "Houston vs. Oregon (Alamo Bowl)",
+                "date": "2026-12-29",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-114",
+                "estimated_probability": 0.565
               }
             ],
             "book": "FanDuel",
-            "risk": "High",
-            "reason": "Edwards' absence raises Dosunmu's usage."
+            "risk": "Medium",
+            "reason": "Oregon faces a Houston team that lost its play-caller."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              },
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Dejounte Murray over 4.5 assists",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+120",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three model-backed covers across NHL, college basketball and NBA."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Vasily Podkolzin anytime goal",
-                "sport": "NHL",
-                "game": "Oilers at Capitals",
-                "date": "2026-12-28",
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
                 "start_time": "7:00 PM ET",
-                "market": "Anytime goalscorer",
-                "odds": "+340",
-                "estimated_probability": 0.255
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              },
+              {
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Model gives a big edge on the goal scorer."
+            "reason": "Three-leg DraftKings parlay paying about +624."
           },
           {
-            "stake": 6.0,
+            "stake": 7.5,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
+                "selection": "Bulls moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
-              },
-              {
-                "selection": "Yaxel Lendeborg over 5.5 assists",
-                "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+124",
-                "estimated_probability": 0.48
-              },
-              {
-                "selection": "Under 231.5 points",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
+                "game": "Bulls at Hawks",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+159",
+                "estimated_probability": 0.405
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at a small stake."
+            "reason": "Plus-money road dog in a high-total game."
+          },
+          {
+            "stake": 5.0,
+            "legs": [
+              {
+                "selection": "Clippers moneyline",
+                "sport": "NBA",
+                "game": "Clippers at Pacers",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+217",
+                "estimated_probability": 0.33
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +217 with the spread looking a bit wide."
           }
         ],
-        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
+        "note": "Biggest stakes still go on the top edges; parlays and dogs add upside."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 28.0,
+            "stake": 40.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Thunder moneyline",
                 "sport": "NBA",
-                "game": "Cavaliers at Celtics",
-                "date": "2026-12-28",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-410",
-                "estimated_probability": 0.82
+                "odds": "-610",
+                "estimated_probability": 0.87
               }
             ],
-            "book": "bet365",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is 77.8% on Dimers' model against an injury-hit Cleveland."
+            "reason": "Thunder at home as a -610 favorite is the safest win on the board."
           },
           {
-            "stake": 28.0,
+            "stake": 35.0,
             "legs": [
               {
-                "selection": "Lions moneyline",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "South Carolina moneyline",
+                "sport": "College football",
+                "game": "East Carolina vs. South Carolina (Birmingham Bowl)",
+                "date": "2026-12-29",
+                "start_time": "2:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-275",
-                "estimated_probability": 0.75
+                "odds": "-650",
+                "estimated_probability": 0.88
               }
             ],
-            "book": "BetMGM",
+            "book": "FanDuel",
             "risk": "Low",
-            "reason": "Detroit at home against a Giants secondary missing both starting corners."
+            "reason": "South Carolina is about a 90% model favorite against a gutted East Carolina staff."
           },
           {
-            "stake": 24.0,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Nuggets moneyline",
+                "selection": "Heat -1.5",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-222",
-                "estimated_probability": 0.67
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "bet365",
-            "risk": "Low",
-            "reason": "Edwards is out for Minnesota, which is also on a road back-to-back at altitude."
-          },
-          {
-            "stake": 20.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Dallas is missing three starters, so Miami -1.5 is the best-value side."
           }
         ],
-        "note": "Mostly heavy favorites, plus one puck-line cover."
+        "note": "Most of the stake on two heavy favorites, plus the top edge."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 24.0,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
-          },
-          {
-            "stake": 24.0,
-            "legs": [
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "A huge spread with late bench minutes likely."
+            "reason": "Best-value side of the night with Dallas short-handed."
           },
           {
-            "stake": 20.0,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Lions -6",
-                "sport": "NFL",
-                "game": "Giants at Lions",
-                "date": "2026-12-28",
-                "start_time": "8:15 PM ET",
+                "selection": "Clemson -2.5",
+                "sport": "College football",
+                "game": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+                "date": "2026-12-29",
+                "start_time": "5:30 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.545
+                "odds": "-110",
+                "estimated_probability": 0.56
               }
             ],
             "book": "BetMGM",
             "risk": "Medium",
-            "reason": "Detroit's passing game against depleted Giants corners."
+            "reason": "Oklahoma State's starting QB opted out."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "Thunder moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-610",
+                "estimated_probability": 0.87
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Heavy home favorite to anchor the plan."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Under 231.5 points",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Both teams are on a back-to-back."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
-                "estimated_probability": 0.56
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Two of the model's best covers combined."
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Two DraftKings sides from separate games for upside."
           }
         ],
-        "note": "Mostly near-even value bets, plus one small parlay."
+        "note": "Mixes the best sides with one short parlay."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 30.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.56
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The home puck line covers a one-goal loss."
+            "reason": "Top edge on the board."
           },
           {
-            "stake": 24.0,
+            "stake": 25.0,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
+                "selection": "Oregon -3.5",
+                "sport": "College football",
+                "game": "Houston vs. Oregon (Alamo Bowl)",
+                "date": "2026-12-29",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-114",
+                "estimated_probability": 0.565
               }
             ],
             "book": "FanDuel",
-            "risk": "High",
-            "reason": "Edwards' absence raises Dosunmu's usage."
+            "risk": "Medium",
+            "reason": "Oregon faces a Houston team that lost its play-caller."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Canucks +1.5",
-                "sport": "NHL",
-                "game": "Kings at Canucks",
-                "date": "2026-12-28",
-                "start_time": "9:30 PM ET",
-                "market": "Puck line",
-                "odds": "-122",
-                "estimated_probability": 0.58
-              },
-              {
-                "selection": "Incarnate Word +37.5",
-                "sport": "College basketball",
-                "game": "Incarnate Word at Arizona",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
+                "selection": "Heat -1.5",
+                "sport": "NBA",
+                "game": "Heat at Mavericks",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
                 "market": "Spread",
-                "odds": "-113",
+                "odds": "-109",
                 "estimated_probability": 0.56
               },
               {
-                "selection": "Dejounte Murray over 4.5 assists",
+                "selection": "Magic moneyline",
                 "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+120",
-                "estimated_probability": 0.49
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "Three model-backed covers across NHL, college basketball and NBA."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Vasily Podkolzin anytime goal",
-                "sport": "NHL",
-                "game": "Oilers at Capitals",
-                "date": "2026-12-28",
+                "game": "Magic at Hornets",
+                "date": "2026-12-29",
                 "start_time": "7:00 PM ET",
-                "market": "Anytime goalscorer",
-                "odds": "+340",
-                "estimated_probability": 0.255
+                "market": "Moneyline",
+                "odds": "-107",
+                "estimated_probability": 0.55
+              },
+              {
+                "selection": "Thunder -12.5",
+                "sport": "NBA",
+                "game": "Bucks at Thunder",
+                "date": "2026-12-29",
+                "start_time": "8:00 PM ET",
+                "market": "Spread",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Model gives a big edge on the goal scorer."
+            "reason": "Three-leg DraftKings parlay paying about +624."
           },
           {
-            "stake": 12.0,
+            "stake": 15.0,
             "legs": [
               {
-                "selection": "Ayo Dosunmu over 4.5 assists",
+                "selection": "Bulls moneyline",
                 "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Player assists",
-                "odds": "+134",
-                "estimated_probability": 0.47
-              },
-              {
-                "selection": "Yaxel Lendeborg over 5.5 assists",
-                "sport": "NBA",
-                "game": "Warriors at Suns",
-                "date": "2026-12-28",
-                "start_time": "9:00 PM ET",
-                "market": "Player assists",
-                "odds": "+124",
-                "estimated_probability": 0.48
-              },
-              {
-                "selection": "Under 231.5 points",
-                "sport": "NBA",
-                "game": "Timberwolves at Nuggets",
-                "date": "2026-12-28",
-                "start_time": "10:30 PM ET",
-                "market": "Total",
-                "odds": "-105",
-                "estimated_probability": 0.535
+                "game": "Bulls at Hawks",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+159",
+                "estimated_probability": 0.405
               }
             ],
-            "book": "FanDuel",
+            "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at a small stake."
+            "reason": "Plus-money road dog in a high-total game."
+          },
+          {
+            "stake": 10.0,
+            "legs": [
+              {
+                "selection": "Clippers moneyline",
+                "sport": "NBA",
+                "game": "Clippers at Pacers",
+                "date": "2026-12-29",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+217",
+                "estimated_probability": 0.33
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long shot at +217 with the spread looking a bit wide."
           }
         ],
-        "note": "The biggest stakes go on the best-value covers, with long shots kept small."
+        "note": "Biggest stakes still go on the top edges; parlays and dogs add upside."
       }
     ],
     "sources": [
       {
-        "title": "Dimers NBA best bets 12/28/2026",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-28-2026-ac"
+        "title": "ESPN NBA odds (DraftKings)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers NBA player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nba/news/nba-player-props-12-28-2026-ac"
+        "title": "Sportbusy: Heat at Mavericks, Dec. 29, 2026 (injuries)",
+        "url": "https://www.sportbusy.com/games/nba/14330484-miami-heat-at-dallas-mavericks-2026-12-29/"
       },
       {
-        "title": "Statz: Timberwolves vs Nuggets Dec 28",
-        "url": "https://statz.ai/nba/news/minnesota-timberwolves-vs-denver-nuggets-prediction-picks-odds-december-28-2026"
+        "title": "Sportbusy: Rockets at Lakers, Dec. 29, 2026",
+        "url": "https://www.sportbusy.com/games/nba/14330489-houston-rockets-at-los-angeles-lakers-2026-12-29/"
       },
       {
-        "title": "Covers: Timberwolves vs Nuggets picks",
-        "url": "https://www.covers.com/sport/basketball/nba/matchup/388947/picks"
+        "title": "RG.org: Heat vs Mavericks, Rockets vs Lakers week 11",
+        "url": "https://rg.org/news/basketball/heat-vs-mavericks-rockets-vs-lakers-nba-week-11-odds-and-picks"
       },
       {
-        "title": "bet365 News: Cavaliers vs Celtics",
-        "url": "https://news.bet365.com/en-us/article/nba-cavaliers-vs-celtics-predictions-player-props-best-bets/2026122812495212111"
+        "title": "ESPN NHL odds (DraftKings)",
+        "url": "https://espn.com/nhl/odds"
       },
       {
-        "title": "Sports Mole NBA picks Monday 28 December",
-        "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
+        "title": "Daily Faceoff starting goalies Dec. 29, 2026",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-29"
       },
       {
-        "title": "Dimers best bets all sports 12/28/2026",
-        "url": "https://www.dimers.com/news/best-bets-12-28-2026-ac"
+        "title": "Dimers NHL player props Dec. 29, 2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-29-2026-ac"
       },
       {
-        "title": "Dimers NHL player props Dec. 28, 2026",
-        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-28-2026-ac"
+        "title": "Bleacher Nation: Hurricanes vs. Penguins pick",
+        "url": "https://www.bleachernation.com/picks/2026/12/29/hurricanes-vs-penguins-nhl-best-bets-odds-prediction-and-pick-dec-29/"
       },
       {
-        "title": "Covers: Giants vs Lions prediction",
-        "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026"
+        "title": "Covers: Bowl game picks against the spread Dec. 28-Jan. 2",
+        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
       },
       {
-        "title": "Covers MNF odds",
-        "url": "https://www.covers.com/nfl/mnf-odds"
+        "title": "FanDuel Research: South Carolina vs East Carolina Birmingham Bowl",
+        "url": "https://fanduel.com/research/south-carolina-vs-east-carolina-birmingham-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Daily Faceoff NHL schedule Dec 28, 2026",
-        "url": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-28"
+        "title": "FanDuel Research: Oregon vs Houston Alamo Bowl",
+        "url": "https://www.fanduel.com/research/oregon-vs-houston-alamo-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
       },
       {
-        "title": "Bleacher Nation: Celtics vs Cavaliers",
-        "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"
+        "title": "Covers: Bowl game odds",
+        "url": "https://www.covers.com/ncaaf/bowl-game-odds"
       }
     ]
   }

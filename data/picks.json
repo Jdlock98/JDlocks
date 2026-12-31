@@ -1,109 +1,131 @@
 {
-  "day": "2026-12-30",
-  "updated": "8:23 AM",
+  "day": "2026-12-31",
+  "updated": "8:27 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Kraken moneyline",
-          "sport": "NHL",
-          "game": "Kraken at Canucks",
-          "date": "2026-12-30",
-          "start_time": "9:30 PM ET",
-          "market": "Moneyline",
+          "selection": "Nuggets -1.5",
+          "sport": "NBA",
+          "game": "Nuggets at Timberwolves",
+          "date": "2026-12-31",
+          "start_time": "4:00 PM ET",
+          "market": "Spread",
           "odds": "-112",
-          "estimated_probability": 0.57
+          "estimated_probability": 0.55
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Seattle is priced at -112 against a Vancouver team that is 8-31. The Kraken are the better team by a wide margin and should be closer to -135."
+      "reasoning": "Covers and Dimers both back Denver, and Dimers' model has them near 59% to win, which makes covering 1.5 a bit better than a coin flip. The line is a short road favorite against a Minnesota team with a similar record."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Oilers -1.5",
-          "sport": "NHL",
-          "game": "Oilers at Bruins",
-          "date": "2026-12-30",
-          "start_time": "7:30 PM ET",
-          "market": "Puck line",
-          "odds": "+190",
-          "estimated_probability": 0.37
+          "selection": "Nuggets moneyline",
+          "sport": "NBA",
+          "game": "Nuggets at Timberwolves",
+          "date": "2026-12-31",
+          "start_time": "4:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-130",
+          "estimated_probability": 0.595
         },
         {
-          "selection": "76ers moneyline",
+          "selection": "Thunder -1.5",
           "sport": "NBA",
-          "game": "76ers at Suns",
-          "date": "2026-12-30",
+          "game": "Heat at Thunder",
+          "date": "2026-12-31",
+          "start_time": "8:00 PM ET",
+          "market": "Spread",
+          "odds": "-115",
+          "estimated_probability": 0.555
+        },
+        {
+          "selection": "Knicks -2.5",
+          "sport": "NBA",
+          "game": "Knicks at Suns",
+          "date": "2026-12-31",
           "start_time": "9:00 PM ET",
-          "market": "Moneyline",
-          "odds": "+141",
-          "estimated_probability": 0.44
+          "market": "Spread",
+          "odds": "-109",
+          "estimated_probability": 0.545
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Edmonton (28-9) gets Boston backup Michael DiPietro in net, so a two-goal win is very live. Philadelphia (22-11) has the better record than Phoenix and pays +141 to win outright."
+      "reasoning": "Three near-coin-flip sides where research leans our way, all late-afternoon or night NBA games. Each has a small edge, which compounds at about +530."
     },
     "lay": {
       "legs": [
         {
-          "selection": "Oilers moneyline",
-          "sport": "NHL",
-          "game": "Oilers at Bruins",
-          "date": "2026-12-30",
-          "start_time": "7:30 PM ET",
-          "market": "Moneyline",
-          "odds": "-135",
-          "estimated_probability": 0.61
-        },
-        {
-          "selection": "Kraken moneyline",
-          "sport": "NHL",
-          "game": "Kraken at Canucks",
-          "date": "2026-12-30",
-          "start_time": "9:30 PM ET",
-          "market": "Moneyline",
-          "odds": "-112",
-          "estimated_probability": 0.57
-        },
-        {
-          "selection": "Rockets -6.5",
+          "selection": "Lakers moneyline",
           "sport": "NBA",
-          "game": "Rockets at Warriors",
-          "date": "2026-12-30",
-          "start_time": "10:00 PM ET",
-          "market": "Spread",
-          "odds": "-116",
-          "estimated_probability": 0.565
+          "game": "Lakers at Pelicans",
+          "date": "2026-12-31",
+          "start_time": "8:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-660",
+          "estimated_probability": 0.885
+        },
+        {
+          "selection": "Spurs moneyline",
+          "sport": "NBA",
+          "game": "Spurs at Hornets",
+          "date": "2026-12-31",
+          "start_time": "1:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-359",
+          "estimated_probability": 0.79
+        },
+        {
+          "selection": "Avalanche moneyline",
+          "sport": "NHL",
+          "game": "Avalanche at Mammoth",
+          "date": "2026-12-31",
+          "start_time": "6:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-130",
+          "estimated_probability": 0.59
         }
       ],
       "book": "DraftKings",
-      "reasoning": "Two NHL road favorites with clear edges plus Houston -6.5 against a Warriors team missing Jimmy Butler, with Curry in doubt after hyperextending his knee."
+      "reasoning": "The 25-8 Lakers against 8-27 New Orleans and the 29-6 Spurs at 14-18 Charlotte are the two safest NBA sides on the board, and Colorado adds an NHL leg at a short price."
     },
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nba/odds"
+        "title": "ESPN NBA lines (DraftKings)",
+        "url": "https://www.espn.com/nba/lines"
       },
       {
-        "title": "ESPN NHL odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nhl/odds"
+        "title": "Dimers NBA best bets 12/31/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
       },
       {
-        "title": "Covers: Bowl game and CFP quarterfinal picks against the spread, Dec. 28-Jan. 2",
-        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
+        "title": "Covers NBA moneyline picks Dec. 31",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-31-2026"
       },
       {
-        "title": "FOX Sports: Oilers vs. Bruins, Dec. 30, 2026 game page",
-        "url": "https://www.foxsports.com/nhl/edmonton-oilers-vs-boston-bruins-dec-30-2026-game-boxscore-45190"
+        "title": "BettingPros Knicks vs. Suns",
+        "url": "https://bettingpros.com/articles/best-knicks-vs-suns-nba-props-picks-predictions-thursday-december-31-2026"
       },
       {
-        "title": "IBTimes: NBA injury report (Curry questionable, Cunningham, Barnes out)",
-        "url": "https://www.ibtimes.com.au/nba-injury-report-curry-cunningham-barnes-out-1881499"
+        "title": "Bleacher Nation Knicks vs. Suns",
+        "url": "https://www.bleachernation.com/picks/2026/12/31/knicks-vs-suns-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-31-2026/"
       },
       {
-        "title": "SI: Best NBA prop bets (Dec. 28 injury notes)",
-        "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-zion-williamson-nikola-jokic-celtics-star-2026"
+        "title": "ESPN NHL lines (DraftKings)",
+        "url": "https://www.espn.com/nhl/lines"
+      },
+      {
+        "title": "Dimers NHL props 12/31/2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-31-2026-ac"
+      },
+      {
+        "title": "Covers bowl top picks Dec. 31",
+        "url": "https://www.covers.com/ncaaf/bowl-game-top-picks-thursday-dec-31-2026"
+      },
+      {
+        "title": "BettingPros bowl picks 12/31",
+        "url": "https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-best-bets-for-thursday-12-31-2026/"
       }
     ]
   },
@@ -111,11 +133,7 @@
     "locks": [],
     "sources": [
       {
-        "title": "statz.ai NBA hit rates",
-        "url": "https://statz.ai/nba/hit-rates"
-      },
-      {
-        "title": "statz.ai NBA props (points)",
+        "title": "statz.ai NBA props",
         "url": "https://statz.ai/nba/nba-props"
       },
       {
@@ -123,214 +141,238 @@
         "url": "https://statz.ai/nba/nba-props?stat=ast"
       },
       {
-        "title": "statz.ai NBA props (rebounds)",
-        "url": "https://statz.ai/nba/nba-props?stat=reb"
-      },
-      {
         "title": "statz.ai NBA props (blocks)",
         "url": "https://statz.ai/nba/nba-props?stat=blk"
+      },
+      {
+        "title": "statz.ai NBA hit rates",
+        "url": "https://statz.ai/nba/hit-rates"
       }
     ],
-    "note": "No props qualified this morning: statz.ai's 90%+ milestone lines for tonight were priced only at Paddy Power, Betway, 10bet, Midnite or unnamed books, and the one FanDuel line (Mikal Bridges 10+ points) hit 8 of 10."
+    "note": "No locks published: statz.ai's 90%+ milestone lines for today's games showed no bet365 or other US-book price (only Paddy Power, BoyleSports, Midnite or no price), and the run ran out of time before prices could be confirmed elsewhere."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Kraken moneyline",
-        "sport": "NHL",
-        "game": "Kraken at Canucks",
-        "date": "2026-12-30",
-        "start_time": "9:30 PM ET",
+        "selection": "Nuggets moneyline",
+        "sport": "NBA",
+        "game": "Nuggets at Timberwolves",
+        "date": "2026-12-31",
+        "start_time": "4:00 PM ET",
         "market": "Moneyline",
-        "odds": "-112",
+        "odds": "-130",
         "book": "DraftKings",
-        "estimated_probability": 0.57,
-        "reason": "Seattle is near a coin-flip price against a Vancouver team that is 8-31."
+        "estimated_probability": 0.595,
+        "reason": "Covers and Dimers both side with Denver, and Dimers' model makes them about 59% to win."
       },
       {
-        "selection": "Auburn -7.5",
+        "selection": "Under 42.5",
         "sport": "College football",
-        "game": "Louisville vs. Auburn (Gator Bowl)",
-        "date": "2026-12-30",
-        "start_time": "11:30 AM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "BetMGM",
-        "estimated_probability": 0.56,
-        "reason": "Louisville is missing QB Lincoln Kienholz, Isaac Brown and Clev Lubin; Auburn is close to full strength."
-      },
-      {
-        "selection": "Oilers moneyline",
-        "sport": "NHL",
-        "game": "Oilers at Bruins",
-        "date": "2026-12-30",
+        "game": "Baylor vs. Missouri (Texas Bowl)",
+        "date": "2026-12-31",
         "start_time": "7:30 PM ET",
-        "market": "Moneyline",
-        "odds": "-135",
-        "book": "DraftKings",
-        "estimated_probability": 0.61,
-        "reason": "Edmonton (28-9) faces Boston backup Michael DiPietro, who is reported to start."
-      },
-      {
-        "selection": "Rockets -6.5",
-        "sport": "NBA",
-        "game": "Rockets at Warriors",
-        "date": "2026-12-30",
-        "start_time": "10:00 PM ET",
-        "market": "Spread",
-        "odds": "-116",
-        "book": "DraftKings",
-        "estimated_probability": 0.565,
-        "reason": "Golden State is without Jimmy Butler and Curry hyperextended his knee on Dec. 27 and is in doubt."
-      },
-      {
-        "selection": "76ers +4.5",
-        "sport": "NBA",
-        "game": "76ers at Suns",
-        "date": "2026-12-30",
-        "start_time": "9:00 PM ET",
-        "market": "Spread",
-        "odds": "-116",
-        "book": "DraftKings",
-        "estimated_probability": 0.565,
-        "reason": "Philadelphia (22-11) has the better record and gets 4.5 points at Phoenix."
-      },
-      {
-        "selection": "Kentucky -3",
-        "sport": "College football",
-        "game": "Penn State vs. Kentucky (Music City Bowl)",
-        "date": "2026-12-30",
-        "start_time": "3:00 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "BetMGM",
-        "estimated_probability": 0.55,
-        "reason": "Penn State is banged up with opt-outs while Kentucky brings most starters."
-      },
-      {
-        "selection": "Oilers -1.5",
-        "sport": "NHL",
-        "game": "Oilers at Bruins",
-        "date": "2026-12-30",
-        "start_time": "7:30 PM ET",
-        "market": "Puck line",
-        "odds": "+190",
-        "book": "DraftKings",
-        "estimated_probability": 0.37,
-        "reason": "Against a backup goalie, an Oilers win by two or more (empty net included) is likelier than +190 says."
-      },
-      {
-        "selection": "Knicks -5.5",
-        "sport": "NBA",
-        "game": "Knicks at Jazz",
-        "date": "2026-12-30",
-        "start_time": "9:00 PM ET",
-        "market": "Spread",
-        "odds": "-112",
-        "book": "DraftKings",
-        "estimated_probability": 0.55,
-        "reason": "Utah is 9-24 and one of the league's worst defenses; New York should handle this at altitude."
-      },
-      {
-        "selection": "Utah +1.5",
-        "sport": "College football",
-        "game": "Miami vs. Utah (Fiesta Bowl, CFP quarterfinal)",
-        "date": "2026-12-30",
-        "start_time": "7:30 PM ET",
-        "market": "Spread",
-        "odds": "-110",
-        "book": "BetMGM",
-        "estimated_probability": 0.545,
-        "reason": "Utah's offense under Devon Dampier faces a Miami pass defense ranked 97th in EPA per dropback."
-      },
-      {
-        "selection": "Under 219.5 points",
-        "sport": "NBA",
-        "game": "Pelicans at Pistons",
-        "date": "2026-12-30",
-        "start_time": "7:00 PM ET",
         "market": "Total",
-        "odds": "-108",
+        "odds": "-105",
         "book": "DraftKings",
         "estimated_probability": 0.54,
-        "reason": "Detroit has been without Cade Cunningham and Jalen Duren, which slows its offense."
+        "reason": "Baylor is without QB DJ Lagway and its top rusher while Missouri starts a backup-level QB, so points should be scarce."
       },
       {
-        "selection": "Kings moneyline",
-        "sport": "NHL",
-        "game": "Maple Leafs at Kings",
-        "date": "2026-12-30",
-        "start_time": "10:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-175",
-        "book": "DraftKings",
-        "estimated_probability": 0.655,
-        "reason": "Toronto is 13-21 and on a West Coast trip against a Kings team strong at home."
-      },
-      {
-        "selection": "Wizards +8.5",
-        "sport": "NBA",
-        "game": "Wizards at Raptors",
-        "date": "2026-12-30",
-        "start_time": "7:30 PM ET",
+        "selection": "Ole Miss -3.5",
+        "sport": "College football",
+        "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+        "date": "2026-12-31",
+        "start_time": "3:45 PM ET",
         "market": "Spread",
-        "odds": "-112",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "USC is missing both starting edge rushers and four corners, and the line has moved from USC -1.5 to Ole Miss -3.5."
+      },
+      {
+        "selection": "Red Wings +1.5",
+        "sport": "NHL",
+        "game": "Hurricanes at Red Wings",
+        "date": "2026-12-31",
+        "start_time": "2:00 PM ET",
+        "market": "Puck line",
+        "odds": "-115",
+        "book": "DraftKings",
+        "estimated_probability": 0.56,
+        "reason": "Dimers' model gives Carolina about 66% to win, so a two-goal Canes margin is well under the price implies."
+      },
+      {
+        "selection": "Avalanche moneyline",
+        "sport": "NHL",
+        "game": "Avalanche at Mammoth",
+        "date": "2026-12-31",
+        "start_time": "6:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-130",
+        "book": "DraftKings",
+        "estimated_probability": 0.59,
+        "reason": "Colorado is the stronger 5-on-5 team and the price is only a modest favorite on the road."
+      },
+      {
+        "selection": "Knicks -2.5",
+        "sport": "NBA",
+        "game": "Knicks at Suns",
+        "date": "2026-12-31",
+        "start_time": "9:00 PM ET",
+        "market": "Spread",
+        "odds": "-109",
         "book": "DraftKings",
         "estimated_probability": 0.545,
-        "reason": "Toronto has been without Scottie Barnes, so 8.5 points is a lot to lay."
+        "reason": "Covers favors New York and the Knicks are the better team in an even-record matchup."
       },
       {
-        "selection": "Panthers moneyline",
-        "sport": "NHL",
-        "game": "Sabres at Panthers",
-        "date": "2026-12-30",
-        "start_time": "7:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-170",
-        "book": "DraftKings",
-        "estimated_probability": 0.645,
-        "reason": "Florida (23-11) is the stronger side at home against Buffalo."
-      },
-      {
-        "selection": "Celtics -11.5",
+        "selection": "Magic moneyline",
         "sport": "NBA",
-        "game": "Celtics at Bulls",
-        "date": "2026-12-30",
+        "game": "Magic at Pacers",
+        "date": "2026-12-31",
+        "start_time": "3:00 PM ET",
+        "market": "Moneyline",
+        "odds": "+119",
+        "book": "DraftKings",
+        "estimated_probability": 0.48,
+        "reason": "Covers picks Orlando outright, and the Magic have the better record."
+      },
+      {
+        "selection": "Penguins +1.5",
+        "sport": "NHL",
+        "game": "Penguins at Senators",
+        "date": "2026-12-31",
+        "start_time": "2:00 PM ET",
+        "market": "Puck line",
+        "odds": "-148",
+        "book": "DraftKings",
+        "estimated_probability": 0.62,
+        "reason": "Dimers gives Pittsburgh 37% to win outright, so +1.5 covers more often than -148 implies."
+      },
+      {
+        "selection": "Under 47.5",
+        "sport": "College football",
+        "game": "Florida vs. Nebraska (ReliaQuest Bowl)",
+        "date": "2026-12-31",
+        "start_time": "12:00 PM ET",
+        "market": "Total",
+        "odds": "-112",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Florida loses 1,057-yard rusher Jaden Baugh to an opt-out, and Nebraska is top-10 against the run."
+      },
+      {
+        "selection": "Blues +1.5",
+        "sport": "NHL",
+        "game": "Blues at Golden Knights",
+        "date": "2026-12-31",
+        "start_time": "3:00 PM ET",
+        "market": "Puck line",
+        "odds": "-185",
+        "book": "DraftKings",
+        "estimated_probability": 0.67,
+        "reason": "A one-goal game or a Blues win is common against Vegas, making +1.5 a shade underpriced."
+      },
+      {
+        "selection": "Thunder -1.5",
+        "sport": "NBA",
+        "game": "Heat at Thunder",
+        "date": "2026-12-31",
         "start_time": "8:00 PM ET",
         "market": "Spread",
         "odds": "-115",
         "book": "DraftKings",
+        "estimated_probability": 0.555,
+        "reason": "Oklahoma City at home is the side Covers backs, though its injury list keeps the edge small."
+      },
+      {
+        "selection": "Nets -4.5",
+        "sport": "NBA",
+        "game": "Nets at Kings",
+        "date": "2026-12-31",
+        "start_time": "6:00 PM ET",
+        "market": "Spread",
+        "odds": "-113",
+        "book": "DraftKings",
         "estimated_probability": 0.55,
-        "reason": "Boston (24-8) has won big against weak teams and Chicago is 13-19."
+        "reason": "Brooklyn faces a 4-27 Sacramento team that has been the worst in the league."
+      },
+      {
+        "selection": "Lakers moneyline",
+        "sport": "NBA",
+        "game": "Lakers at Pelicans",
+        "date": "2026-12-31",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-660",
+        "book": "DraftKings",
+        "estimated_probability": 0.885,
+        "reason": "The 25-8 Lakers face an 8-27 Pelicans team; the model puts them near 88%."
+      },
+      {
+        "selection": "Hawks -9.5",
+        "sport": "NBA",
+        "game": "Bucks at Hawks",
+        "date": "2026-12-31",
+        "start_time": "3:00 PM ET",
+        "market": "Spread",
+        "odds": "-106",
+        "book": "DraftKings",
+        "estimated_probability": 0.53,
+        "reason": "Milwaukee is 5-29 and Covers' moneyline pick backs Atlanta strongly."
+      },
+      {
+        "selection": "UCLA -10",
+        "sport": "College football",
+        "game": "SMU vs. UCLA (Sun Bowl)",
+        "date": "2026-12-31",
+        "start_time": "2:00 PM ET",
+        "market": "Spread",
+        "odds": "-115",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "SMU is without its All-ACC right tackle and leading rusher, and UCLA reports no opt-outs."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nba/odds"
+        "title": "ESPN NBA lines (DraftKings)",
+        "url": "https://www.espn.com/nba/lines"
       },
       {
-        "title": "ESPN NHL odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nhl/odds"
+        "title": "Dimers NBA best bets 12/31/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
       },
       {
-        "title": "Covers: Bowl game and CFP quarterfinal picks against the spread, Dec. 28-Jan. 2",
-        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
+        "title": "Covers NBA moneyline picks Dec. 31",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-31-2026"
       },
       {
-        "title": "FOX Sports: Oilers vs. Bruins, Dec. 30, 2026 game page",
-        "url": "https://www.foxsports.com/nhl/edmonton-oilers-vs-boston-bruins-dec-30-2026-game-boxscore-45190"
+        "title": "BettingPros Knicks vs. Suns",
+        "url": "https://bettingpros.com/articles/best-knicks-vs-suns-nba-props-picks-predictions-thursday-december-31-2026"
       },
       {
-        "title": "IBTimes: NBA injury report (Curry questionable, Cunningham, Barnes out)",
-        "url": "https://www.ibtimes.com.au/nba-injury-report-curry-cunningham-barnes-out-1881499"
+        "title": "Bleacher Nation Knicks vs. Suns",
+        "url": "https://www.bleachernation.com/picks/2026/12/31/knicks-vs-suns-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-31-2026/"
       },
       {
-        "title": "SI: Best NBA prop bets (Dec. 28 injury notes)",
-        "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-zion-williamson-nikola-jokic-celtics-star-2026"
+        "title": "ESPN NHL lines (DraftKings)",
+        "url": "https://www.espn.com/nhl/lines"
+      },
+      {
+        "title": "Dimers NHL props 12/31/2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-31-2026-ac"
+      },
+      {
+        "title": "Covers bowl top picks Dec. 31",
+        "url": "https://www.covers.com/ncaaf/bowl-game-top-picks-thursday-dec-31-2026"
+      },
+      {
+        "title": "BettingPros bowl picks 12/31",
+        "url": "https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-best-bets-for-thursday-12-31-2026/"
       }
     ],
-    "note": "DraftKings lines from ESPN; bowl spreads from BetMGM via Covers. Check Curry's status and Boston's goalie before betting."
+    "note": "All prices are DraftKings lines as shown on ESPN's odds pages and BettingPros; edges are small by design."
   },
   "handsfree": {
     "singles": [
@@ -339,19 +381,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Knicks -5.5",
+              "selection": "Knicks -2.5",
               "sport": "NBA",
-              "game": "Knicks at Jazz",
-              "date": "2026-12-30",
+              "game": "Knicks at Suns",
+              "date": "2026-12-31",
               "start_time": "9:00 PM ET",
               "market": "Spread",
-              "odds": "-112",
-              "estimated_probability": 0.55
+              "odds": "-109",
+              "estimated_probability": 0.545
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Utah is 9-24 and New York should cover a modest number.",
-          "risk": "Medium"
+          "risk": "Medium",
+          "reasoning": "Knicks are the better side in an even-record road spot."
         }
       },
       {
@@ -359,19 +401,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Kraken moneyline",
-              "sport": "NHL",
-              "game": "Kraken at Canucks",
-              "date": "2026-12-30",
-              "start_time": "9:30 PM ET",
+              "selection": "Magic moneyline",
+              "sport": "NBA",
+              "game": "Magic at Pacers",
+              "date": "2026-12-31",
+              "start_time": "3:00 PM ET",
               "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.57
+              "odds": "+119",
+              "estimated_probability": 0.48
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Seattle at near even money against an 8-31 Vancouver team.",
-          "risk": "Medium"
+          "risk": "Medium",
+          "reasoning": "Covers picks Orlando outright at plus money."
         }
       },
       {
@@ -379,19 +421,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "76ers moneyline",
-              "sport": "NBA",
-              "game": "76ers at Suns",
-              "date": "2026-12-30",
+              "selection": "Rangers moneyline",
+              "sport": "NHL",
+              "game": "Rangers at Stars",
+              "date": "2026-12-31",
               "start_time": "9:00 PM ET",
               "market": "Moneyline",
-              "odds": "+141",
+              "odds": "+136",
               "estimated_probability": 0.44
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Philadelphia has the better record and is a live road dog at +141.",
-          "risk": "Medium"
+          "risk": "High",
+          "reasoning": "Rangers get a fair underdog price at Dallas."
         }
       },
       {
@@ -399,19 +441,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Oilers -1.5",
+              "selection": "Avalanche -1.5",
               "sport": "NHL",
-              "game": "Oilers at Bruins",
-              "date": "2026-12-30",
-              "start_time": "7:30 PM ET",
+              "game": "Avalanche at Mammoth",
+              "date": "2026-12-31",
+              "start_time": "6:00 PM ET",
               "market": "Puck line",
               "odds": "+190",
-              "estimated_probability": 0.37
+              "estimated_probability": 0.36
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Oilers by two or more against Boston's backup goalie.",
-          "risk": "High"
+          "risk": "High",
+          "reasoning": "Colorado is the stronger team and the puck line pays almost 3-to-1."
         }
       },
       {
@@ -419,19 +461,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Pelicans moneyline",
+              "selection": "Hornets moneyline",
               "sport": "NBA",
-              "game": "Pelicans at Pistons",
-              "date": "2026-12-30",
-              "start_time": "7:00 PM ET",
+              "game": "Spurs at Hornets",
+              "date": "2026-12-31",
+              "start_time": "1:00 PM ET",
               "market": "Moneyline",
-              "odds": "+295",
+              "odds": "+287",
               "estimated_probability": 0.27
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Detroit has been missing Cunningham and Duren, which gives New Orleans a real upset chance.",
-          "risk": "High"
+          "risk": "High",
+          "reasoning": "Dimers' model gives Charlotte a slightly better chance than the price implies."
         }
       }
     ],
@@ -441,29 +483,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Oilers moneyline",
-              "sport": "NHL",
-              "game": "Oilers at Bruins",
-              "date": "2026-12-30",
-              "start_time": "7:30 PM ET",
+              "selection": "Lakers moneyline",
+              "sport": "NBA",
+              "game": "Lakers at Pelicans",
+              "date": "2026-12-31",
+              "start_time": "8:00 PM ET",
               "market": "Moneyline",
-              "odds": "-135",
-              "estimated_probability": 0.61
+              "odds": "-660",
+              "estimated_probability": 0.885
             },
             {
-              "selection": "Kings moneyline",
-              "sport": "NHL",
-              "game": "Maple Leafs at Kings",
-              "date": "2026-12-30",
-              "start_time": "10:00 PM ET",
+              "selection": "Nuggets moneyline",
+              "sport": "NBA",
+              "game": "Nuggets at Timberwolves",
+              "date": "2026-12-31",
+              "start_time": "4:00 PM ET",
               "market": "Moneyline",
-              "odds": "-175",
-              "estimated_probability": 0.655
+              "odds": "-130",
+              "estimated_probability": 0.595
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Two NHL favorites that both rate above their prices.",
-          "risk": "Medium"
+          "risk": "Medium",
+          "reasoning": "The Lakers' near-lock plus our favorite short-priced side."
         }
       },
       {
@@ -471,39 +513,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Oilers moneyline",
-              "sport": "NHL",
-              "game": "Oilers at Bruins",
-              "date": "2026-12-30",
-              "start_time": "7:30 PM ET",
-              "market": "Moneyline",
-              "odds": "-135",
-              "estimated_probability": 0.61
-            },
-            {
-              "selection": "Kraken moneyline",
-              "sport": "NHL",
-              "game": "Kraken at Canucks",
-              "date": "2026-12-30",
-              "start_time": "9:30 PM ET",
-              "market": "Moneyline",
-              "odds": "-112",
-              "estimated_probability": 0.57
-            },
-            {
-              "selection": "Knicks -5.5",
+              "selection": "Knicks -2.5",
               "sport": "NBA",
-              "game": "Knicks at Jazz",
-              "date": "2026-12-30",
+              "game": "Knicks at Suns",
+              "date": "2026-12-31",
               "start_time": "9:00 PM ET",
               "market": "Spread",
-              "odds": "-112",
+              "odds": "-109",
+              "estimated_probability": 0.545
+            },
+            {
+              "selection": "Ole Miss -3.5",
+              "sport": "College football",
+              "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+              "date": "2026-12-31",
+              "start_time": "3:45 PM ET",
+              "market": "Spread",
+              "odds": "-110",
               "estimated_probability": 0.55
+            },
+            {
+              "selection": "Nuggets moneyline",
+              "sport": "NBA",
+              "game": "Nuggets at Timberwolves",
+              "date": "2026-12-31",
+              "start_time": "4:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-130",
+              "estimated_probability": 0.595
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Three of today's top edges from different games.",
-          "risk": "High"
+          "risk": "High",
+          "reasoning": "Three small edges across NBA and college football."
         }
       },
       {
@@ -511,49 +553,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Oilers moneyline",
-              "sport": "NHL",
-              "game": "Oilers at Bruins",
-              "date": "2026-12-30",
-              "start_time": "7:30 PM ET",
-              "market": "Moneyline",
-              "odds": "-135",
-              "estimated_probability": 0.61
-            },
-            {
-              "selection": "Kings moneyline",
-              "sport": "NHL",
-              "game": "Maple Leafs at Kings",
-              "date": "2026-12-30",
-              "start_time": "10:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-175",
-              "estimated_probability": 0.655
-            },
-            {
-              "selection": "Rockets moneyline",
+              "selection": "Lakers moneyline",
               "sport": "NBA",
-              "game": "Rockets at Warriors",
-              "date": "2026-12-30",
-              "start_time": "10:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-288",
-              "estimated_probability": 0.76
-            },
-            {
-              "selection": "Celtics moneyline",
-              "sport": "NBA",
-              "game": "Celtics at Bulls",
-              "date": "2026-12-30",
+              "game": "Lakers at Pelicans",
+              "date": "2026-12-31",
               "start_time": "8:00 PM ET",
               "market": "Moneyline",
-              "odds": "-581",
-              "estimated_probability": 0.87
+              "odds": "-660",
+              "estimated_probability": 0.885
+            },
+            {
+              "selection": "Spurs moneyline",
+              "sport": "NBA",
+              "game": "Spurs at Hornets",
+              "date": "2026-12-31",
+              "start_time": "1:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-359",
+              "estimated_probability": 0.79
+            },
+            {
+              "selection": "Hawks moneyline",
+              "sport": "NBA",
+              "game": "Bucks at Hawks",
+              "date": "2026-12-31",
+              "start_time": "3:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-438",
+              "estimated_probability": 0.83
+            },
+            {
+              "selection": "Avalanche moneyline",
+              "sport": "NHL",
+              "game": "Avalanche at Mammoth",
+              "date": "2026-12-31",
+              "start_time": "6:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-130",
+              "estimated_probability": 0.59
             }
           ],
           "book": "DraftKings",
-          "reasoning": "Edmonton and Los Angeles with two heavy NBA favorites.",
-          "risk": "High"
+          "risk": "High",
+          "reasoning": "Four favorites from four different games."
         }
       }
     ],
@@ -563,79 +605,79 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 8.75,
+            "stake": 9.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Lakers moneyline",
                 "sport": "NBA",
-                "game": "Celtics at Bulls",
-                "date": "2026-12-30",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-581",
-                "estimated_probability": 0.87
+                "odds": "-660",
+                "estimated_probability": 0.885
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is a heavy favorite against a 13-19 Chicago team."
+            "reason": "Lakers are near 88% against the 8-27 Pelicans."
           },
           {
-            "stake": 6.25,
+            "stake": 6.0,
             "legs": [
               {
-                "selection": "Rockets moneyline",
+                "selection": "Spurs moneyline",
                 "sport": "NBA",
-                "game": "Rockets at Warriors",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-288",
-                "estimated_probability": 0.76
+                "odds": "-359",
+                "estimated_probability": 0.79
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Houston should beat a Warriors team missing Butler."
+            "reason": "The 29-6 Spurs should handle Charlotte."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Kings moneyline",
+                "selection": "Blues +1.5",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "game": "Blues at Golden Knights",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Puck line",
+                "odds": "-185",
+                "estimated_probability": 0.67
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Kings are solid home favorites over a struggling Toronto."
+            "reason": "Blues +1.5 covers any one-goal game."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
+                "selection": "Under 42.5",
+                "sport": "College football",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
                 "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Oilers face a backup goalie and are the top value side."
+            "reason": "Two depleted offenses in the Texas Bowl."
           }
         ],
-        "note": "Most of the money on big favorites, plus the Oilers edge."
+        "note": "Most money on heavy favorites and plus-the-goals lines."
       },
       {
         "amount": 25,
@@ -645,86 +687,86 @@
             "stake": 7.5,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Edmonton against Boston's backup goalie is the best value on the board."
+            "reason": "Two sources back Denver at a short price."
           },
           {
             "stake": 6.25,
             "legs": [
               {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Seattle is priced like a coin flip against an 8-31 team."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Auburn -7.5",
+                "selection": "Under 42.5",
                 "sport": "College football",
-                "game": "Louisville vs. Auburn (Gator Bowl)",
-                "date": "2026-12-30",
-                "start_time": "11:30 AM ET",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two depleted offenses in the Texas Bowl."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
                 "market": "Spread",
                 "odds": "-110",
-                "estimated_probability": 0.56
+                "estimated_probability": 0.55
               }
             ],
-            "book": "BetMGM",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Louisville is missing its quarterback and key starters."
+            "reason": "Line has moved toward Ole Miss on USC's defensive absences."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-660",
+                "estimated_probability": 0.885
               },
               {
-                "selection": "Kings moneyline",
+                "selection": "Avalanche moneyline",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "odds": "-130",
+                "estimated_probability": 0.59
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two NHL favorites that both rate above their prices."
+            "reason": "Two strong sides in different sports."
           }
         ],
-        "note": "Straight bets on the top edges with one small parlay."
+        "note": "Small-edge singles with one two-leg parlay."
       },
       {
         "amount": 25,
@@ -734,185 +776,205 @@
             "stake": 7.5,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Oilers by two or more against a backup goalie at +190."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "76ers moneyline",
+                "selection": "Knicks -2.5",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Philadelphia has the better record and wins outright often enough at +141."
-          },
-          {
-            "stake": 6.25,
-            "legs": [
-              {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
-              },
-              {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              },
-              {
-                "selection": "Knicks -5.5",
-                "sport": "NBA",
-                "game": "Knicks at Jazz",
-                "date": "2026-12-30",
+                "game": "Knicks at Suns",
+                "date": "2026-12-31",
                 "start_time": "9:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-109",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
+                "market": "Spread",
+                "odds": "-110",
                 "estimated_probability": 0.55
+              },
+              {
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Three of the day's best edges in one parlay."
+            "reason": "Three small edges combined at a big price."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "Avalanche -1.5",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Puck line",
+                "odds": "+190",
+                "estimated_probability": 0.36
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money puck line on the better team."
           },
           {
             "stake": 5.0,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              },
-              {
-                "selection": "76ers moneyline",
+                "selection": "Hornets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
+                "odds": "+287",
+                "estimated_probability": 0.27
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +600."
+            "reason": "Long shot with a slight model edge."
+          },
+          {
+            "stake": 6.25,
+            "legs": [
+              {
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-660",
+                "estimated_probability": 0.885
+              },
+              {
+                "selection": "Spurs moneyline",
+                "sport": "NBA",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Hawks",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-438",
+                "estimated_probability": 0.83
+              },
+              {
+                "selection": "Avalanche moneyline",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.59
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Four favorites for a near-even-money payout."
           }
         ],
-        "note": "Plus-money bets and parlays, biggest stakes on the best-value plays."
+        "note": "Parlays and plus-money shots, biggest stake on the best-value parlay."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 17.5,
+            "stake": 18.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Lakers moneyline",
                 "sport": "NBA",
-                "game": "Celtics at Bulls",
-                "date": "2026-12-30",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-581",
-                "estimated_probability": 0.87
+                "odds": "-660",
+                "estimated_probability": 0.885
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is a heavy favorite against a 13-19 Chicago team."
+            "reason": "Lakers are near 88% against the 8-27 Pelicans."
           },
           {
-            "stake": 12.5,
+            "stake": 12.0,
             "legs": [
               {
-                "selection": "Rockets moneyline",
+                "selection": "Spurs moneyline",
                 "sport": "NBA",
-                "game": "Rockets at Warriors",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-288",
-                "estimated_probability": 0.76
+                "odds": "-359",
+                "estimated_probability": 0.79
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Houston should beat a Warriors team missing Butler."
+            "reason": "The 29-6 Spurs should handle Charlotte."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Kings moneyline",
+                "selection": "Blues +1.5",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "game": "Blues at Golden Knights",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Puck line",
+                "odds": "-185",
+                "estimated_probability": 0.67
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Kings are solid home favorites over a struggling Toronto."
+            "reason": "Blues +1.5 covers any one-goal game."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
+                "selection": "Under 42.5",
+                "sport": "College football",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
                 "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Oilers face a backup goalie and are the top value side."
+            "reason": "Two depleted offenses in the Texas Bowl."
           }
         ],
-        "note": "Most of the money on big favorites, plus the Oilers edge."
+        "note": "Most money on heavy favorites and plus-the-goals lines."
       },
       {
         "amount": 50,
@@ -922,86 +984,86 @@
             "stake": 15.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Edmonton against Boston's backup goalie is the best value on the board."
+            "reason": "Two sources back Denver at a short price."
           },
           {
             "stake": 12.5,
             "legs": [
               {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Seattle is priced like a coin flip against an 8-31 team."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Auburn -7.5",
+                "selection": "Under 42.5",
                 "sport": "College football",
-                "game": "Louisville vs. Auburn (Gator Bowl)",
-                "date": "2026-12-30",
-                "start_time": "11:30 AM ET",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two depleted offenses in the Texas Bowl."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
                 "market": "Spread",
                 "odds": "-110",
-                "estimated_probability": 0.56
+                "estimated_probability": 0.55
               }
             ],
-            "book": "BetMGM",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Louisville is missing its quarterback and key starters."
+            "reason": "Line has moved toward Ole Miss on USC's defensive absences."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-660",
+                "estimated_probability": 0.885
               },
               {
-                "selection": "Kings moneyline",
+                "selection": "Avalanche moneyline",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "odds": "-130",
+                "estimated_probability": 0.59
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two NHL favorites that both rate above their prices."
+            "reason": "Two strong sides in different sports."
           }
         ],
-        "note": "Straight bets on the top edges with one small parlay."
+        "note": "Small-edge singles with one two-leg parlay."
       },
       {
         "amount": 50,
@@ -1011,185 +1073,205 @@
             "stake": 15.0,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Oilers by two or more against a backup goalie at +190."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "76ers moneyline",
+                "selection": "Knicks -2.5",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Philadelphia has the better record and wins outright often enough at +141."
-          },
-          {
-            "stake": 12.5,
-            "legs": [
-              {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
-              },
-              {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              },
-              {
-                "selection": "Knicks -5.5",
-                "sport": "NBA",
-                "game": "Knicks at Jazz",
-                "date": "2026-12-30",
+                "game": "Knicks at Suns",
+                "date": "2026-12-31",
                 "start_time": "9:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-109",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
+                "market": "Spread",
+                "odds": "-110",
                 "estimated_probability": 0.55
+              },
+              {
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Three of the day's best edges in one parlay."
+            "reason": "Three small edges combined at a big price."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "Avalanche -1.5",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Puck line",
+                "odds": "+190",
+                "estimated_probability": 0.36
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money puck line on the better team."
           },
           {
             "stake": 10.0,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              },
-              {
-                "selection": "76ers moneyline",
+                "selection": "Hornets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
+                "odds": "+287",
+                "estimated_probability": 0.27
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +600."
+            "reason": "Long shot with a slight model edge."
+          },
+          {
+            "stake": 12.5,
+            "legs": [
+              {
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-660",
+                "estimated_probability": 0.885
+              },
+              {
+                "selection": "Spurs moneyline",
+                "sport": "NBA",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Hawks",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-438",
+                "estimated_probability": 0.83
+              },
+              {
+                "selection": "Avalanche moneyline",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.59
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Four favorites for a near-even-money payout."
           }
         ],
-        "note": "Plus-money bets and parlays, biggest stakes on the best-value plays."
+        "note": "Parlays and plus-money shots, biggest stake on the best-value parlay."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 35.0,
+            "stake": 36.0,
             "legs": [
               {
-                "selection": "Celtics moneyline",
+                "selection": "Lakers moneyline",
                 "sport": "NBA",
-                "game": "Celtics at Bulls",
-                "date": "2026-12-30",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
                 "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-581",
-                "estimated_probability": 0.87
+                "odds": "-660",
+                "estimated_probability": 0.885
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Boston is a heavy favorite against a 13-19 Chicago team."
+            "reason": "Lakers are near 88% against the 8-27 Pelicans."
           },
           {
-            "stake": 25.0,
+            "stake": 24.0,
             "legs": [
               {
-                "selection": "Rockets moneyline",
+                "selection": "Spurs moneyline",
                 "sport": "NBA",
-                "game": "Rockets at Warriors",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-288",
-                "estimated_probability": 0.76
+                "odds": "-359",
+                "estimated_probability": 0.79
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Houston should beat a Warriors team missing Butler."
+            "reason": "The 29-6 Spurs should handle Charlotte."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Kings moneyline",
+                "selection": "Blues +1.5",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "game": "Blues at Golden Knights",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Puck line",
+                "odds": "-185",
+                "estimated_probability": 0.67
               }
             ],
             "book": "DraftKings",
             "risk": "Low",
-            "reason": "Kings are solid home favorites over a struggling Toronto."
+            "reason": "Blues +1.5 covers any one-goal game."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
+                "selection": "Under 42.5",
+                "sport": "College football",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
                 "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Oilers face a backup goalie and are the top value side."
+            "reason": "Two depleted offenses in the Texas Bowl."
           }
         ],
-        "note": "Most of the money on big favorites, plus the Oilers edge."
+        "note": "Most money on heavy favorites and plus-the-goals lines."
       },
       {
         "amount": 100,
@@ -1199,86 +1281,86 @@
             "stake": 30.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Edmonton against Boston's backup goalie is the best value on the board."
+            "reason": "Two sources back Denver at a short price."
           },
           {
             "stake": 25.0,
             "legs": [
               {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "Medium",
-            "reason": "Seattle is priced like a coin flip against an 8-31 team."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Auburn -7.5",
+                "selection": "Under 42.5",
                 "sport": "College football",
-                "game": "Louisville vs. Auburn (Gator Bowl)",
-                "date": "2026-12-30",
-                "start_time": "11:30 AM ET",
+                "game": "Baylor vs. Missouri (Texas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "7:30 PM ET",
+                "market": "Total",
+                "odds": "-105",
+                "estimated_probability": 0.54
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two depleted offenses in the Texas Bowl."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
                 "market": "Spread",
                 "odds": "-110",
-                "estimated_probability": 0.56
+                "estimated_probability": 0.55
               }
             ],
-            "book": "BetMGM",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Louisville is missing its quarterback and key starters."
+            "reason": "Line has moved toward Ole Miss on USC's defensive absences."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
+                "odds": "-660",
+                "estimated_probability": 0.885
               },
               {
-                "selection": "Kings moneyline",
+                "selection": "Avalanche moneyline",
                 "sport": "NHL",
-                "game": "Maple Leafs at Kings",
-                "date": "2026-12-30",
-                "start_time": "10:00 PM ET",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-175",
-                "estimated_probability": 0.655
+                "odds": "-130",
+                "estimated_probability": 0.59
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Two NHL favorites that both rate above their prices."
+            "reason": "Two strong sides in different sports."
           }
         ],
-        "note": "Straight bets on the top edges with one small parlay."
+        "note": "Small-edge singles with one two-leg parlay."
       },
       {
         "amount": 100,
@@ -1288,132 +1370,164 @@
             "stake": 30.0,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Oilers by two or more against a backup goalie at +190."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "76ers moneyline",
+                "selection": "Knicks -2.5",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
-              }
-            ],
-            "book": "DraftKings",
-            "risk": "High",
-            "reason": "Philadelphia has the better record and wins outright often enough at +141."
-          },
-          {
-            "stake": 25.0,
-            "legs": [
-              {
-                "selection": "Oilers moneyline",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-135",
-                "estimated_probability": 0.61
-              },
-              {
-                "selection": "Kraken moneyline",
-                "sport": "NHL",
-                "game": "Kraken at Canucks",
-                "date": "2026-12-30",
-                "start_time": "9:30 PM ET",
-                "market": "Moneyline",
-                "odds": "-112",
-                "estimated_probability": 0.57
-              },
-              {
-                "selection": "Knicks -5.5",
-                "sport": "NBA",
-                "game": "Knicks at Jazz",
-                "date": "2026-12-30",
+                "game": "Knicks at Suns",
+                "date": "2026-12-31",
                 "start_time": "9:00 PM ET",
                 "market": "Spread",
-                "odds": "-112",
+                "odds": "-109",
+                "estimated_probability": 0.545
+              },
+              {
+                "selection": "Ole Miss -3.5",
+                "sport": "College football",
+                "game": "USC vs. Ole Miss (Las Vegas Bowl)",
+                "date": "2026-12-31",
+                "start_time": "3:45 PM ET",
+                "market": "Spread",
+                "odds": "-110",
                 "estimated_probability": 0.55
+              },
+              {
+                "selection": "Nuggets moneyline",
+                "sport": "NBA",
+                "game": "Nuggets at Timberwolves",
+                "date": "2026-12-31",
+                "start_time": "4:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.595
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "Three of the day's best edges in one parlay."
+            "reason": "Three small edges combined at a big price."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "Avalanche -1.5",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Puck line",
+                "odds": "+190",
+                "estimated_probability": 0.36
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Plus-money puck line on the better team."
           },
           {
             "stake": 20.0,
             "legs": [
               {
-                "selection": "Oilers -1.5",
-                "sport": "NHL",
-                "game": "Oilers at Bruins",
-                "date": "2026-12-30",
-                "start_time": "7:30 PM ET",
-                "market": "Puck line",
-                "odds": "+190",
-                "estimated_probability": 0.37
-              },
-              {
-                "selection": "76ers moneyline",
+                "selection": "Hornets moneyline",
                 "sport": "NBA",
-                "game": "76ers at Suns",
-                "date": "2026-12-30",
-                "start_time": "9:00 PM ET",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
                 "market": "Moneyline",
-                "odds": "+141",
-                "estimated_probability": 0.44
+                "odds": "+287",
+                "estimated_probability": 0.27
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "The Home Run parlay at about +600."
+            "reason": "Long shot with a slight model edge."
+          },
+          {
+            "stake": 25.0,
+            "legs": [
+              {
+                "selection": "Lakers moneyline",
+                "sport": "NBA",
+                "game": "Lakers at Pelicans",
+                "date": "2026-12-31",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-660",
+                "estimated_probability": 0.885
+              },
+              {
+                "selection": "Spurs moneyline",
+                "sport": "NBA",
+                "game": "Spurs at Hornets",
+                "date": "2026-12-31",
+                "start_time": "1:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-359",
+                "estimated_probability": 0.79
+              },
+              {
+                "selection": "Hawks moneyline",
+                "sport": "NBA",
+                "game": "Bucks at Hawks",
+                "date": "2026-12-31",
+                "start_time": "3:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-438",
+                "estimated_probability": 0.83
+              },
+              {
+                "selection": "Avalanche moneyline",
+                "sport": "NHL",
+                "game": "Avalanche at Mammoth",
+                "date": "2026-12-31",
+                "start_time": "6:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-130",
+                "estimated_probability": 0.59
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Four favorites for a near-even-money payout."
           }
         ],
-        "note": "Plus-money bets and parlays, biggest stakes on the best-value plays."
+        "note": "Parlays and plus-money shots, biggest stake on the best-value parlay."
       }
     ],
     "sources": [
       {
-        "title": "ESPN NBA odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nba/odds"
+        "title": "ESPN NBA lines (DraftKings)",
+        "url": "https://www.espn.com/nba/lines"
       },
       {
-        "title": "ESPN NHL odds (DraftKings lines), Wednesday Dec. 30",
-        "url": "https://espn.com/nhl/odds"
+        "title": "Dimers NBA best bets 12/31/2026",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
       },
       {
-        "title": "Covers: Bowl game and CFP quarterfinal picks against the spread, Dec. 28-Jan. 2",
-        "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
+        "title": "Covers NBA moneyline picks Dec. 31",
+        "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-31-2026"
       },
       {
-        "title": "FOX Sports: Oilers vs. Bruins, Dec. 30, 2026 game page",
-        "url": "https://www.foxsports.com/nhl/edmonton-oilers-vs-boston-bruins-dec-30-2026-game-boxscore-45190"
+        "title": "BettingPros Knicks vs. Suns",
+        "url": "https://bettingpros.com/articles/best-knicks-vs-suns-nba-props-picks-predictions-thursday-december-31-2026"
       },
       {
-        "title": "IBTimes: NBA injury report (Curry questionable, Cunningham, Barnes out)",
-        "url": "https://www.ibtimes.com.au/nba-injury-report-curry-cunningham-barnes-out-1881499"
+        "title": "Bleacher Nation Knicks vs. Suns",
+        "url": "https://www.bleachernation.com/picks/2026/12/31/knicks-vs-suns-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-31-2026/"
       },
       {
-        "title": "SI: Best NBA prop bets (Dec. 28 injury notes)",
-        "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-zion-williamson-nikola-jokic-celtics-star-2026"
+        "title": "ESPN NHL lines (DraftKings)",
+        "url": "https://www.espn.com/nhl/lines"
+      },
+      {
+        "title": "Dimers NHL props 12/31/2026",
+        "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-31-2026-ac"
+      },
+      {
+        "title": "Covers bowl top picks Dec. 31",
+        "url": "https://www.covers.com/ncaaf/bowl-game-top-picks-thursday-dec-31-2026"
+      },
+      {
+        "title": "BettingPros bowl picks 12/31",
+        "url": "https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-best-bets-for-thursday-12-31-2026/"
       }
     ]
   }

@@ -1,301 +1,357 @@
 {
-  "day": "2027-01-01",
-  "updated": "8:29 AM",
+  "day": "2027-01-02",
+  "updated": "8:45 AM",
   "drop": {
     "play": {
       "legs": [
         {
-          "selection": "Jazz +6.5",
+          "selection": "Timberwolves -2.5",
           "sport": "NBA",
-          "game": "Celtics at Jazz",
-          "date": "2027-01-01",
-          "start_time": "9:30 PM ET",
+          "game": "Timberwolves at Pacers",
+          "date": "2027-01-02",
+          "start_time": "7:00 PM ET",
           "market": "Spread",
-          "odds": "+102",
-          "estimated_probability": 0.535
+          "odds": "-109",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "BetRivers",
-      "risk": "Medium",
-      "reasoning": "Dimers' model makes Utah about 57% to cover 6.5, and Jayson Tatum is listed day-to-day for rest, which only helps the Jazz. At +102 the price is better than a coin flip for a side we rate near 54%."
+      "book": "DraftKings",
+      "reasoning": "Models and expert sources lean Minnesota in Indiana, and the Wolves moneyline sits at -147. Laying only 2.5 at -109 is the best spot near even money today."
     },
     "homerun": {
       "legs": [
         {
-          "selection": "Merrimack at Manhattan over 136.5 points",
-          "sport": "College basketball",
-          "game": "Merrimack at Manhattan",
-          "date": "2027-01-01",
-          "start_time": "2:00 PM ET",
-          "market": "Total",
-          "odds": "+104",
-          "estimated_probability": 0.555
-        },
-        {
-          "selection": "Jazz +6.5",
+          "selection": "Timberwolves -2.5",
           "sport": "NBA",
-          "game": "Celtics at Jazz",
-          "date": "2027-01-01",
-          "start_time": "9:30 PM ET",
+          "game": "Timberwolves at Pacers",
+          "date": "2027-01-02",
+          "start_time": "7:00 PM ET",
           "market": "Spread",
-          "odds": "+102",
-          "estimated_probability": 0.535
-        },
-        {
-          "selection": "Bucks +10.5",
-          "sport": "NBA",
-          "game": "76ers at Bucks",
-          "date": "2027-01-01",
-          "start_time": "8:00 PM ET",
-          "market": "Spread",
-          "odds": "-105",
-          "estimated_probability": 0.535
-        }
-      ],
-      "book": "BetRivers",
-      "risk": "High",
-      "reasoning": "Three of the model's biggest edges, all priced at BetRivers: the Merrimack-Manhattan over, the Jazz +6.5 and the Bucks +10.5. Each is a small edge at close to even money, which compounds to about +700."
-    },
-    "lay": {
-      "legs": [
-        {
-          "selection": "Illinois-Chicago moneyline",
-          "sport": "College basketball",
-          "game": "Illinois-Chicago at Belmont",
-          "date": "2027-01-01",
-          "start_time": "5:00 PM ET",
-          "market": "Moneyline",
           "odds": "-109",
           "estimated_probability": 0.55
         },
         {
-          "selection": "Bucks +10.5",
+          "selection": "Hawks -6.5",
           "sport": "NBA",
-          "game": "76ers at Bucks",
-          "date": "2027-01-01",
-          "start_time": "8:00 PM ET",
+          "game": "Mavericks at Hawks",
+          "date": "2027-01-02",
+          "start_time": "7:30 PM ET",
           "market": "Spread",
-          "odds": "-105",
-          "estimated_probability": 0.535
+          "odds": "-115",
+          "estimated_probability": 0.55
         },
         {
-          "selection": "Merrimack at Manhattan over 136.5 points",
-          "sport": "College basketball",
-          "game": "Merrimack at Manhattan",
-          "date": "2027-01-01",
-          "start_time": "2:00 PM ET",
-          "market": "Total",
-          "odds": "+104",
-          "estimated_probability": 0.555
+          "selection": "Celtics -2.5",
+          "sport": "NBA",
+          "game": "Celtics at Trail Blazers",
+          "date": "2027-01-02",
+          "start_time": "10:00 PM ET",
+          "market": "Spread",
+          "odds": "-116",
+          "estimated_probability": 0.55
         }
       ],
-      "book": "BetRivers",
-      "risk": "High",
-      "reasoning": "Two college basketball edges and one NBA spread from different games, all at BetRivers. Illinois-Chicago and the Merrimack over are the model's strongest college picks, and Milwaukee getting 10.5 at home has model support."
+      "book": "DraftKings",
+      "reasoning": "Three short favorites we like, each near 55% to cover. Together they pay roughly +570."
+    },
+    "lay": {
+      "legs": [
+        {
+          "selection": "Hawks ML",
+          "sport": "NBA",
+          "game": "Mavericks at Hawks",
+          "date": "2027-01-02",
+          "start_time": "7:30 PM ET",
+          "market": "Moneyline",
+          "odds": "-237",
+          "estimated_probability": 0.73
+        },
+        {
+          "selection": "Hurricanes ML",
+          "sport": "NHL",
+          "game": "Predators at Hurricanes",
+          "date": "2027-01-02",
+          "start_time": "7:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-360",
+          "estimated_probability": 0.8
+        },
+        {
+          "selection": "Thunder ML",
+          "sport": "NBA",
+          "game": "Jazz at Thunder",
+          "date": "2027-01-02",
+          "start_time": "8:00 PM ET",
+          "market": "Moneyline",
+          "odds": "-620",
+          "estimated_probability": 0.88
+        }
+      ],
+      "book": "DraftKings",
+      "reasoning": "Three favorites in three different games across the NBA and NHL: Atlanta at home, Carolina against Nashville and Oklahoma City against Utah."
     },
     "sources": [
       {
-        "title": "Dimers: Best bets today for all sports, 1/1/2027",
-        "url": "https://www.dimers.com/news/best-bets-01-01-2027-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers: NBA best bets 1/1/2027",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"
+        "title": "ESPN NHL odds (DraftKings lines)",
+        "url": "https://espn.com/nhl/odds"
       },
       {
-        "title": "FOX Sports: 2026-27 CFP quarterfinal odds",
-        "url": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+        "title": "Dimers NBA best bets Jan. 2, 2027",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-02-2027-ac"
       },
       {
-        "title": "FanDuel Research: Texas vs Wake Forest Rose Bowl odds",
-        "url": "https://fanduel.com/research/texas-vs-wake-forest-rose-bowl-college-football-odds-picks-best-bets-1-1-2027"
+        "title": "Daily Faceoff starting goalies Jan. 2, 2027",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02"
       },
       {
-        "title": "FantasyData: NBA Vegas implied team totals 1/1/2027",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2027-01-01"
-      },
-      {
-        "title": "BangTheBook: Celtics vs Jazz 1/1/2027 (injuries)",
-        "url": "https://bangthebook.com/boston-celtics-vs-utah-jazz-prediction-2027-01-01/"
-      },
-      {
-        "title": "Bleacher Nation: 76ers vs Bucks 1/1/2027",
-        "url": "https://www.bleachernation.com/picks/2027/01/01/76ers-vs-bucks-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
-      },
-      {
-        "title": "Picks and Parlays: Magic vs Pistons 1/1/2027",
-        "url": "https://picksandparlays.net/free-picks/nba/orlando-magic-vs-detroit-pistons-predictions-and-picks-for-friday-january-1-2027"
+        "title": "NBA injury report",
+        "url": "https://www.nba.com/players/injury-report?hidenav=true"
       }
     ]
   },
   "locks": {
-    "locks": [],
-    "sources": [
+    "locks": [
       {
-        "title": "statz.ai NBA props hit rates",
-        "url": "https://statz.ai/nba/nba-props"
+        "player": "James Harden",
+        "team": "Cleveland Cavaliers",
+        "sport": "NBA",
+        "prop": "Over 4.5 assists",
+        "game": "Cavaliers at Hornets",
+        "date": "2027-01-02",
+        "start_time": "1:00 PM ET",
+        "odds": "-435",
+        "book": "bet365",
+        "hit": "9/10",
+        "hit_rate": 0.9,
+        "games": 10
       }
     ],
-    "note": "No locks today: the qualifying statz.ai lines for tonight (Wembanyama and Kel'el Ware 8+ rebounds, Tatum 20+ points) were priced only at Paddy Power or BoyleSports, not allowed books, and Tatum is day-to-day for rest. No allowed-book prices for today's milestone props could be confirmed before the 9 AM push."
+    "sources": [
+      {
+        "title": "statz.ai NBA assist props (bet365 price)",
+        "url": "https://statz.ai/nba/nba-props?stat=ast"
+      },
+      {
+        "title": "ESPN James Harden game log",
+        "url": "https://www.espn.com/nba/player/gamelog/_/id/3992"
+      },
+      {
+        "title": "statz.ai NBA hit rates",
+        "url": "https://statz.ai/nba/hit-rates"
+      }
+    ],
+    "note": "Only one lock verified this morning: most 90%+ milestone lines were priced shorter than -600 or only at books we can't use, and the rest couldn't be checked against game logs before the 9 AM deadline."
   },
   "edges": {
     "edges": [
       {
-        "selection": "Merrimack at Manhattan over 136.5 points",
-        "sport": "College basketball",
-        "game": "Merrimack at Manhattan",
-        "date": "2027-01-01",
-        "start_time": "2:00 PM ET",
-        "market": "Total",
-        "odds": "+104",
-        "estimated_probability": 0.555,
-        "book": "BetRivers",
-        "reason": "Dimers projects this total about 8 points of probability above the +104 price."
-      },
-      {
-        "selection": "Jazz +6.5",
+        "selection": "Kings +13.5",
         "sport": "NBA",
-        "game": "Celtics at Jazz",
-        "date": "2027-01-01",
-        "start_time": "9:30 PM ET",
+        "game": "Kings at Suns",
+        "date": "2027-01-02",
+        "start_time": "9:00 PM ET",
         "market": "Spread",
-        "odds": "+102",
-        "estimated_probability": 0.535,
-        "book": "BetRivers",
-        "reason": "Model has Utah covering about 57%, and Tatum is day-to-day for rest."
+        "odds": "-116",
+        "book": "DraftKings",
+        "estimated_probability": 0.57,
+        "reason": "Model projections (Dimers) have the Kings covering a double-digit number at about 56%; the extra point at 13.5 adds value."
       },
       {
-        "selection": "Illinois-Chicago moneyline",
-        "sport": "College basketball",
-        "game": "Illinois-Chicago at Belmont",
-        "date": "2027-01-01",
+        "selection": "Hawks ML",
+        "sport": "NBA",
+        "game": "Mavericks at Hawks",
+        "date": "2027-01-02",
+        "start_time": "7:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-237",
+        "book": "DraftKings",
+        "estimated_probability": 0.73,
+        "reason": "Dimers' model puts Atlanta at about 73% at home versus Dallas."
+      },
+      {
+        "selection": "Devils ML",
+        "sport": "NHL",
+        "game": "Devils at Kings",
+        "date": "2027-01-02",
+        "start_time": "9:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-110",
+        "book": "DraftKings",
+        "estimated_probability": 0.55,
+        "reason": "Pick'em price for New Jersey with a projected top goalie start."
+      },
+      {
+        "selection": "Jazz +11.5",
+        "sport": "NBA",
+        "game": "Jazz at Thunder",
+        "date": "2027-01-02",
+        "start_time": "8:00 PM ET",
+        "market": "Spread",
+        "odds": "-106",
+        "book": "DraftKings",
+        "estimated_probability": 0.54,
+        "reason": "Big double-digit spread; models give Utah about 54% to stay within 11.5."
+      },
+      {
+        "selection": "Timberwolves ML",
+        "sport": "NBA",
+        "game": "Timberwolves at Pacers",
+        "date": "2027-01-02",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-147",
+        "book": "DraftKings",
+        "estimated_probability": 0.62,
+        "reason": "Dimers and the market move favor Minnesota at roughly 62% on the road in Indiana."
+      },
+      {
+        "selection": "Islanders ML",
+        "sport": "NHL",
+        "game": "Islanders at Kraken",
+        "date": "2027-01-02",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-130",
+        "book": "DraftKings",
+        "estimated_probability": 0.59,
+        "reason": "Sorokin is the likely starter for the Islanders in Seattle."
+      },
+      {
+        "selection": "Oilers ML",
+        "sport": "NHL",
+        "game": "Oilers at Red Wings",
+        "date": "2027-01-02",
+        "start_time": "3:30 PM ET",
+        "market": "Moneyline",
+        "odds": "-142",
+        "book": "DraftKings",
+        "estimated_probability": 0.61,
+        "reason": "Edmonton's attack against Detroit; slight value at -142."
+      },
+      {
+        "selection": "Stars ML",
+        "sport": "NHL",
+        "game": "Blackhawks at Stars",
+        "date": "2027-01-02",
+        "start_time": "8:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-298",
+        "book": "DraftKings",
+        "estimated_probability": 0.77,
+        "reason": "Dallas with Oettinger projected against a rebuilding Chicago team."
+      },
+      {
+        "selection": "Avalanche ML",
+        "sport": "NHL",
+        "game": "Avalanche at Golden Knights",
+        "date": "2027-01-02",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-135",
+        "book": "DraftKings",
+        "estimated_probability": 0.595,
+        "reason": "Colorado's depth gives them a small edge in Vegas at -135."
+      },
+      {
+        "selection": "Hurricanes ML",
+        "sport": "NHL",
+        "game": "Predators at Hurricanes",
+        "date": "2027-01-02",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-360",
+        "book": "DraftKings",
+        "estimated_probability": 0.8,
+        "reason": "Carolina at home against a weak Nashville side with the backup-leaning Annunen projected."
+      },
+      {
+        "selection": "Mammoth ML",
+        "sport": "NHL",
+        "game": "Canucks at Mammoth",
+        "date": "2027-01-02",
+        "start_time": "10:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-340",
+        "book": "DraftKings",
+        "estimated_probability": 0.79,
+        "reason": "Utah at home against a struggling Vancouver side."
+      },
+      {
+        "selection": "Nuggets ML",
+        "sport": "NBA",
+        "game": "Knicks at Nuggets",
+        "date": "2027-01-02",
         "start_time": "5:00 PM ET",
         "market": "Moneyline",
-        "odds": "-109",
-        "estimated_probability": 0.55,
-        "book": "BetRivers",
-        "reason": "Model makes Illinois-Chicago about 57% at Belmont, over the 52% implied."
-      },
-      {
-        "selection": "Bucks +10.5",
-        "sport": "NBA",
-        "game": "76ers at Bucks",
-        "date": "2027-01-01",
-        "start_time": "8:00 PM ET",
-        "market": "Spread",
-        "odds": "-105",
-        "estimated_probability": 0.535,
-        "book": "BetRivers",
-        "reason": "Model has Milwaukee covering 10.5 about 55% of the time at home."
-      },
-      {
-        "selection": "Wake Forest +3.5",
-        "sport": "College football",
-        "game": "Wake Forest vs Texas (Rose Bowl)",
-        "date": "2027-01-01",
-        "start_time": "8:00 PM ET",
-        "market": "Spread",
-        "odds": "-115",
-        "estimated_probability": 0.565,
-        "book": "FanDuel",
-        "reason": "numberFire gives Texas only 53% to win, so +3.5 covers well over the 53.5% implied."
-      },
-      {
-        "selection": "Wake Forest moneyline",
-        "sport": "College football",
-        "game": "Wake Forest vs Texas (Rose Bowl)",
-        "date": "2027-01-01",
-        "start_time": "8:00 PM ET",
-        "market": "Moneyline",
-        "odds": "+138",
-        "estimated_probability": 0.445,
-        "book": "FanDuel",
-        "reason": "A near-even game per numberFire leaves value on Wake Forest at +138."
-      },
-      {
-        "selection": "UNC Asheville at USC Upstate over 144.5 points",
-        "sport": "College basketball",
-        "game": "UNC Asheville at USC Upstate",
-        "date": "2027-01-01",
-        "start_time": "2:00 PM ET",
-        "market": "Total",
-        "odds": "-105",
-        "estimated_probability": 0.535,
-        "book": "BetMGM",
-        "reason": "Dimers makes the over about 56% at -105."
-      },
-      {
-        "selection": "Notre Dame -10.5",
-        "sport": "College football",
-        "game": "Iowa vs Notre Dame (Cotton Bowl)",
-        "date": "2027-01-01",
-        "start_time": "12:00 PM ET",
-        "market": "Spread",
-        "odds": "+100",
-        "estimated_probability": 0.52,
-        "book": "FanDuel",
-        "reason": "Model has Notre Dame covering 10.5 about 54% at even money."
-      },
-      {
-        "selection": "Notre Dame moneyline",
-        "sport": "College football",
-        "game": "Iowa vs Notre Dame (Cotton Bowl)",
-        "date": "2027-01-01",
-        "start_time": "12:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-390",
-        "estimated_probability": 0.815,
-        "book": "Caesars",
-        "reason": "Model has Notre Dame near 84% to win, above the 79.6% implied."
-      },
-      {
-        "selection": "Georgia moneyline",
-        "sport": "College football",
-        "game": "BYU vs Georgia (Peach Bowl)",
-        "date": "2027-01-01",
-        "start_time": "4:00 PM ET",
-        "market": "Moneyline",
-        "odds": "-900",
-        "estimated_probability": 0.91,
+        "odds": "-185",
         "book": "DraftKings",
-        "reason": "Georgia is a heavy favorite over BYU and rates slightly above the 90% implied."
+        "estimated_probability": 0.665,
+        "reason": "Denver at altitude; models put the Nuggets near 66%."
+      },
+      {
+        "selection": "Jets ML",
+        "sport": "NHL",
+        "game": "Flames at Jets",
+        "date": "2027-01-02",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-175",
+        "book": "DraftKings",
+        "estimated_probability": 0.65,
+        "reason": "Winnipeg at home is a steady favorite against Calgary."
+      },
+      {
+        "selection": "Maple Leafs ML",
+        "sport": "NHL",
+        "game": "Maple Leafs at Sharks",
+        "date": "2027-01-02",
+        "start_time": "7:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-148",
+        "book": "DraftKings",
+        "estimated_probability": 0.61,
+        "reason": "Toronto's skill edge over San Jose at a modest road price."
+      },
+      {
+        "selection": "Cavaliers ML",
+        "sport": "NBA",
+        "game": "Cavaliers at Hornets",
+        "date": "2027-01-02",
+        "start_time": "1:00 PM ET",
+        "market": "Moneyline",
+        "odds": "-142",
+        "book": "DraftKings",
+        "estimated_probability": 0.6,
+        "reason": "Cleveland, with Harden running the offense, is a small value at -142 in Charlotte."
       }
     ],
     "sources": [
       {
-        "title": "Dimers: Best bets today for all sports, 1/1/2027",
-        "url": "https://www.dimers.com/news/best-bets-01-01-2027-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers: NBA best bets 1/1/2027",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"
+        "title": "ESPN NHL odds (DraftKings lines)",
+        "url": "https://espn.com/nhl/odds"
       },
       {
-        "title": "FOX Sports: 2026-27 CFP quarterfinal odds",
-        "url": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+        "title": "Dimers NBA best bets Jan. 2, 2027",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-02-2027-ac"
       },
       {
-        "title": "FanDuel Research: Texas vs Wake Forest Rose Bowl odds",
-        "url": "https://fanduel.com/research/texas-vs-wake-forest-rose-bowl-college-football-odds-picks-best-bets-1-1-2027"
+        "title": "Daily Faceoff starting goalies Jan. 2, 2027",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02"
       },
       {
-        "title": "FantasyData: NBA Vegas implied team totals 1/1/2027",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2027-01-01"
-      },
-      {
-        "title": "BangTheBook: Celtics vs Jazz 1/1/2027 (injuries)",
-        "url": "https://bangthebook.com/boston-celtics-vs-utah-jazz-prediction-2027-01-01/"
-      },
-      {
-        "title": "Bleacher Nation: 76ers vs Bucks 1/1/2027",
-        "url": "https://www.bleachernation.com/picks/2027/01/01/76ers-vs-bucks-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
-      },
-      {
-        "title": "Picks and Parlays: Magic vs Pistons 1/1/2027",
-        "url": "https://picksandparlays.net/free-picks/nba/orlando-magic-vs-detroit-pistons-predictions-and-picks-for-friday-january-1-2027"
+        "title": "NBA injury report",
+        "url": "https://www.nba.com/players/injury-report?hidenav=true"
       }
     ],
-    "note": "Only ten edges today: prices confirmed at a named US book were limited before the morning push, and NHL and soccer lines could not be tied to a licensed book in time."
+    "note": "All prices are DraftKings lines from ESPN's odds pages. NHL goalies were mostly unconfirmed at the time of writing, so recheck them before puck drop."
   },
   "handsfree": {
     "singles": [
@@ -304,19 +360,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Illinois-Chicago moneyline",
-              "sport": "College basketball",
-              "game": "Illinois-Chicago at Belmont",
-              "date": "2027-01-01",
-              "start_time": "5:00 PM ET",
-              "market": "Moneyline",
+              "selection": "Timberwolves -2.5",
+              "sport": "NBA",
+              "game": "Timberwolves at Pacers",
+              "date": "2027-01-02",
+              "start_time": "7:00 PM ET",
+              "market": "Spread",
               "odds": "-109",
               "estimated_probability": 0.55
             }
           ],
-          "book": "BetRivers",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Model makes Illinois-Chicago about 57% to win at Belmont."
+          "reasoning": "Models lean Minnesota; a short spread near even money."
         }
       },
       {
@@ -324,19 +380,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Notre Dame -10.5",
-              "sport": "College football",
-              "game": "Iowa vs Notre Dame (Cotton Bowl)",
-              "date": "2027-01-01",
-              "start_time": "12:00 PM ET",
-              "market": "Spread",
+              "selection": "Sabres ML",
+              "sport": "NHL",
+              "game": "Sabres at Lightning",
+              "date": "2027-01-02",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
               "odds": "+100",
-              "estimated_probability": 0.52
+              "estimated_probability": 0.51
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "Medium",
-          "reasoning": "Notre Dame's defense against Iowa's limited offense; model has the cover near 54%."
+          "reasoning": "Even-money price on Buffalo in a near coin-flip game in Tampa."
         }
       },
       {
@@ -344,19 +400,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Wake Forest moneyline",
-              "sport": "College football",
-              "game": "Wake Forest vs Texas (Rose Bowl)",
-              "date": "2027-01-01",
-              "start_time": "8:00 PM ET",
+              "selection": "Knicks ML",
+              "sport": "NBA",
+              "game": "Knicks at Nuggets",
+              "date": "2027-01-02",
+              "start_time": "5:00 PM ET",
               "market": "Moneyline",
-              "odds": "+138",
-              "estimated_probability": 0.445
+              "odds": "+155",
+              "estimated_probability": 0.4
             }
           ],
-          "book": "FanDuel",
+          "book": "DraftKings",
           "risk": "High",
-          "reasoning": "numberFire sees the Rose Bowl as close to a coin flip, so Wake Forest at +138 has value."
+          "reasoning": "The Knicks are a capable road underdog at +155 in Denver."
         }
       },
       {
@@ -364,19 +420,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Magic moneyline",
+              "selection": "Mavericks ML",
               "sport": "NBA",
-              "game": "Magic at Pistons",
-              "date": "2027-01-01",
+              "game": "Mavericks at Hawks",
+              "date": "2027-01-02",
               "start_time": "7:30 PM ET",
               "market": "Moneyline",
-              "odds": "+207",
-              "estimated_probability": 0.34
+              "odds": "+196",
+              "estimated_probability": 0.31
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "Cade Cunningham is still out for Detroit with a knee injury, which narrows the gap; confirm the price, as it was the posted market line rather than one checked on the book's page."
+          "reasoning": "Dallas, with Cooper Flagg, can win outright at +196 in Atlanta."
         }
       },
       {
@@ -384,19 +440,19 @@
         "pick": {
           "legs": [
             {
-              "selection": "Iowa moneyline",
-              "sport": "College football",
-              "game": "Iowa vs Notre Dame (Cotton Bowl)",
-              "date": "2027-01-01",
-              "start_time": "12:00 PM ET",
+              "selection": "Canucks ML",
+              "sport": "NHL",
+              "game": "Canucks at Mammoth",
+              "date": "2027-01-02",
+              "start_time": "10:00 PM ET",
               "market": "Moneyline",
-              "odds": "+310",
-              "estimated_probability": 0.19
+              "odds": "+270",
+              "estimated_probability": 0.24
             }
           ],
           "book": "DraftKings",
           "risk": "High",
-          "reasoning": "A low total of 43.5 keeps Iowa in range of an upset if its defense controls the game."
+          "reasoning": "Long shot on Vancouver at +270 in Utah."
         }
       }
     ],
@@ -406,29 +462,29 @@
         "pick": {
           "legs": [
             {
-              "selection": "Notre Dame moneyline",
-              "sport": "College football",
-              "game": "Iowa vs Notre Dame (Cotton Bowl)",
-              "date": "2027-01-01",
-              "start_time": "12:00 PM ET",
+              "selection": "Thunder ML",
+              "sport": "NBA",
+              "game": "Jazz at Thunder",
+              "date": "2027-01-02",
+              "start_time": "8:00 PM ET",
               "market": "Moneyline",
-              "odds": "-395",
-              "estimated_probability": 0.815
+              "odds": "-620",
+              "estimated_probability": 0.88
             },
             {
-              "selection": "Georgia moneyline",
-              "sport": "College football",
-              "game": "BYU vs Georgia (Peach Bowl)",
-              "date": "2027-01-01",
-              "start_time": "4:00 PM ET",
+              "selection": "Hurricanes ML",
+              "sport": "NHL",
+              "game": "Predators at Hurricanes",
+              "date": "2027-01-02",
+              "start_time": "7:00 PM ET",
               "market": "Moneyline",
-              "odds": "-900",
-              "estimated_probability": 0.91
+              "odds": "-360",
+              "estimated_probability": 0.8
             }
           ],
           "book": "DraftKings",
           "risk": "Low",
-          "reasoning": "The two biggest CFP quarterfinal favorites together."
+          "reasoning": "Two heavy home favorites."
         }
       },
       {
@@ -436,39 +492,39 @@
         "pick": {
           "legs": [
             {
-              "selection": "Illinois-Chicago moneyline",
-              "sport": "College basketball",
-              "game": "Illinois-Chicago at Belmont",
-              "date": "2027-01-01",
-              "start_time": "5:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-109",
-              "estimated_probability": 0.55
-            },
-            {
-              "selection": "Bucks +10.5",
+              "selection": "Hawks ML",
               "sport": "NBA",
-              "game": "76ers at Bucks",
-              "date": "2027-01-01",
-              "start_time": "8:00 PM ET",
-              "market": "Spread",
-              "odds": "-105",
-              "estimated_probability": 0.535
+              "game": "Mavericks at Hawks",
+              "date": "2027-01-02",
+              "start_time": "7:30 PM ET",
+              "market": "Moneyline",
+              "odds": "-237",
+              "estimated_probability": 0.73
             },
             {
-              "selection": "Merrimack at Manhattan over 136.5 points",
-              "sport": "College basketball",
-              "game": "Merrimack at Manhattan",
-              "date": "2027-01-01",
-              "start_time": "2:00 PM ET",
-              "market": "Total",
-              "odds": "+104",
-              "estimated_probability": 0.555
+              "selection": "Stars ML",
+              "sport": "NHL",
+              "game": "Blackhawks at Stars",
+              "date": "2027-01-02",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-298",
+              "estimated_probability": 0.77
+            },
+            {
+              "selection": "Thunder ML",
+              "sport": "NBA",
+              "game": "Jazz at Thunder",
+              "date": "2027-01-02",
+              "start_time": "8:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-620",
+              "estimated_probability": 0.88
             }
           ],
-          "book": "BetRivers",
-          "risk": "High",
-          "reasoning": "Three model-edge sides from different games, same as the Lay of the Day."
+          "book": "DraftKings",
+          "risk": "Medium",
+          "reasoning": "Three home favorites across the NBA and NHL."
         }
       },
       {
@@ -476,49 +532,49 @@
         "pick": {
           "legs": [
             {
-              "selection": "Illinois-Chicago moneyline",
-              "sport": "College basketball",
-              "game": "Illinois-Chicago at Belmont",
-              "date": "2027-01-01",
-              "start_time": "5:00 PM ET",
-              "market": "Moneyline",
-              "odds": "-109",
-              "estimated_probability": 0.55
-            },
-            {
-              "selection": "Bucks +10.5",
+              "selection": "Thunder ML",
               "sport": "NBA",
-              "game": "76ers at Bucks",
-              "date": "2027-01-01",
+              "game": "Jazz at Thunder",
+              "date": "2027-01-02",
               "start_time": "8:00 PM ET",
-              "market": "Spread",
-              "odds": "-105",
-              "estimated_probability": 0.535
+              "market": "Moneyline",
+              "odds": "-620",
+              "estimated_probability": 0.88
             },
             {
-              "selection": "Merrimack at Manhattan over 136.5 points",
-              "sport": "College basketball",
-              "game": "Merrimack at Manhattan",
-              "date": "2027-01-01",
-              "start_time": "2:00 PM ET",
-              "market": "Total",
-              "odds": "+104",
-              "estimated_probability": 0.555
-            },
-            {
-              "selection": "Jazz +6.5",
+              "selection": "Suns ML",
               "sport": "NBA",
-              "game": "Celtics at Jazz",
-              "date": "2027-01-01",
-              "start_time": "9:30 PM ET",
-              "market": "Spread",
-              "odds": "+102",
-              "estimated_probability": 0.535
+              "game": "Kings at Suns",
+              "date": "2027-01-02",
+              "start_time": "9:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-670",
+              "estimated_probability": 0.88
+            },
+            {
+              "selection": "Hurricanes ML",
+              "sport": "NHL",
+              "game": "Predators at Hurricanes",
+              "date": "2027-01-02",
+              "start_time": "7:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-360",
+              "estimated_probability": 0.8
+            },
+            {
+              "selection": "Mammoth ML",
+              "sport": "NHL",
+              "game": "Canucks at Mammoth",
+              "date": "2027-01-02",
+              "start_time": "10:00 PM ET",
+              "market": "Moneyline",
+              "odds": "-340",
+              "estimated_probability": 0.79
             }
           ],
-          "book": "BetRivers",
-          "risk": "High",
-          "reasoning": "The four BetRivers model edges, all from different games."
+          "book": "DraftKings",
+          "risk": "Medium",
+          "reasoning": "Four big home favorites in four different games."
         }
       }
     ],
@@ -528,781 +584,883 @@
         "mix": "Safe",
         "bets": [
           {
-            "stake": 10.0,
+            "stake": 9,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "Caesars",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Notre Dame is the Cotton Bowl's clear favorite and the model makes them about 82% to win."
+            "reason": "Models put Atlanta near 73% at home."
           },
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-109",
-                "estimated_probability": 0.55
+                "odds": "-360",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Dimers' model has Illinois-Chicago near 57% at Belmont, above the -109 price."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Carolina is a heavy home favorite against Nashville."
           },
           {
-            "stake": 7.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
+                "selection": "Stars ML",
+                "sport": "NHL",
+                "game": "Blackhawks at Stars",
+                "date": "2027-01-02",
                 "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
+                "market": "Moneyline",
+                "odds": "-298",
+                "estimated_probability": 0.77
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "numberFire has Texas only 53% to win, so Wake Forest getting 3.5 is good value."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Dallas is a strong home favorite against Chicago."
           }
         ],
-        "note": "Most money on Notre Dame, the safest bet today, with two short-priced value sides."
+        "note": "Mostly heavy favorites."
       },
       {
         "amount": 25,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
-                "market": "Moneyline",
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
                 "odds": "-109",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Model edge on the Flames at a near coin-flip price."
+            "reason": "Models lean Minnesota on the road."
           },
           {
-            "stake": 7.0,
+            "stake": 7,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Points in a game projected close to even."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks ML",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
-                "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Tatum is listed day-to-day for rest and the model likes Utah to keep it within a possession or two."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Atlanta is a solid home favorite."
           },
           {
-            "stake": 4.0,
+            "stake": 5,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Oilers ML",
+                "sport": "NHL",
+                "game": "Oilers at Red Wings",
+                "date": "2027-01-02",
+                "start_time": "3:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
-              },
-              {
-                "selection": "Georgia moneyline",
-                "sport": "College football",
-                "game": "BYU vs Georgia (Peach Bowl)",
-                "date": "2027-01-01",
-                "start_time": "4:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-900",
-                "estimated_probability": 0.91
+                "odds": "-142",
+                "estimated_probability": 0.61
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The two big CFP favorites together at a short plus-ish price."
+            "reason": "Edmonton has the edge in Detroit."
+          },
+          {
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two heavy favorites combined for a better price."
           }
         ],
-        "note": "Three value singles plus a two-favorite college football parlay."
+        "note": "A mix of favorites, a spread and a small parlay."
       },
       {
         "amount": 25,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 8.0,
+            "stake": 8,
             "legs": [
               {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Kings +13.5",
+                "sport": "NBA",
+                "game": "Kings at Suns",
+                "date": "2027-01-02",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-116",
+                "estimated_probability": 0.57
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Best model edge on the board: the total projects well above 136.5."
+            "reason": "Best model value on the board."
           },
           {
-            "stake": 7.0,
+            "stake": 7,
             "legs": [
               {
-                "selection": "Wake Forest moneyline",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+138",
-                "estimated_probability": 0.445
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "A near-even game per numberFire makes +138 on Wake Forest worth a shot."
-          },
-          {
-            "stake": 6.0,
-            "legs": [
-              {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks -6.5",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "odds": "-115",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Bucks +10.5",
+                "selection": "Celtics -2.5",
                 "sport": "NBA",
-                "game": "76ers at Bucks",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
+                "game": "Celtics at Trail Blazers",
+                "date": "2027-01-02",
+                "start_time": "10:00 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "The Home Run parlay of three model-edge sides at about +700."
-          },
-          {
-            "stake": 4.0,
-            "legs": [
-              {
-                "selection": "Iowa moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+310",
-                "estimated_probability": 0.19
+                "odds": "-116",
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "A long shot on Iowa's defense keeping a low-total game close."
+            "reason": "The Home Run spread parlay."
+          },
+          {
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Mavericks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+196",
+                "estimated_probability": 0.31
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Dallas plus-money upside."
+          },
+          {
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "The Lay of the Day parlay."
           }
         ],
-        "note": "Bigger stake on the best edge, with a parlay and two plus-money shots."
+        "note": "Sizes the biggest stakes on the best-value bets and adds long shots."
       },
       {
         "amount": 50,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 20.0,
+            "stake": 18,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "Caesars",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Notre Dame is the Cotton Bowl's clear favorite and the model makes them about 82% to win."
+            "reason": "Models put Atlanta near 73% at home."
           },
           {
-            "stake": 16.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-109",
-                "estimated_probability": 0.55
+                "odds": "-360",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Dimers' model has Illinois-Chicago near 57% at Belmont, above the -109 price."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Carolina is a heavy home favorite against Nashville."
           },
           {
-            "stake": 14.0,
+            "stake": 16,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
+                "selection": "Stars ML",
+                "sport": "NHL",
+                "game": "Blackhawks at Stars",
+                "date": "2027-01-02",
                 "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
+                "market": "Moneyline",
+                "odds": "-298",
+                "estimated_probability": 0.77
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "numberFire has Texas only 53% to win, so Wake Forest getting 3.5 is good value."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Dallas is a strong home favorite against Chicago."
           }
         ],
-        "note": "Most money on Notre Dame, the safest bet today, with two short-priced value sides."
+        "note": "Mostly heavy favorites."
       },
       {
         "amount": 50,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 15,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
-                "market": "Moneyline",
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
                 "odds": "-109",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Model edge on the Flames at a near coin-flip price."
+            "reason": "Models lean Minnesota on the road."
           },
           {
-            "stake": 14.0,
+            "stake": 15,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Points in a game projected close to even."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks ML",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
-                "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Tatum is listed day-to-day for rest and the model likes Utah to keep it within a possession or two."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Atlanta is a solid home favorite."
           },
           {
-            "stake": 8.0,
+            "stake": 10,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Oilers ML",
+                "sport": "NHL",
+                "game": "Oilers at Red Wings",
+                "date": "2027-01-02",
+                "start_time": "3:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
-              },
-              {
-                "selection": "Georgia moneyline",
-                "sport": "College football",
-                "game": "BYU vs Georgia (Peach Bowl)",
-                "date": "2027-01-01",
-                "start_time": "4:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-900",
-                "estimated_probability": 0.91
+                "odds": "-142",
+                "estimated_probability": 0.61
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The two big CFP favorites together at a short plus-ish price."
+            "reason": "Edmonton has the edge in Detroit."
+          },
+          {
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two heavy favorites combined for a better price."
           }
         ],
-        "note": "Three value singles plus a two-favorite college football parlay."
+        "note": "A mix of favorites, a spread and a small parlay."
       },
       {
         "amount": 50,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 16.0,
+            "stake": 15,
             "legs": [
               {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Kings +13.5",
+                "sport": "NBA",
+                "game": "Kings at Suns",
+                "date": "2027-01-02",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-116",
+                "estimated_probability": 0.57
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Best model edge on the board: the total projects well above 136.5."
+            "reason": "Best model value on the board."
           },
           {
-            "stake": 14.0,
+            "stake": 12,
             "legs": [
               {
-                "selection": "Wake Forest moneyline",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+138",
-                "estimated_probability": 0.445
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "A near-even game per numberFire makes +138 on Wake Forest worth a shot."
-          },
-          {
-            "stake": 12.0,
-            "legs": [
-              {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks -6.5",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "odds": "-115",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Bucks +10.5",
+                "selection": "Celtics -2.5",
                 "sport": "NBA",
-                "game": "76ers at Bucks",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
+                "game": "Celtics at Trail Blazers",
+                "date": "2027-01-02",
+                "start_time": "10:00 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "The Home Run parlay of three model-edge sides at about +700."
-          },
-          {
-            "stake": 8.0,
-            "legs": [
-              {
-                "selection": "Iowa moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+310",
-                "estimated_probability": 0.19
+                "odds": "-116",
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "A long shot on Iowa's defense keeping a low-total game close."
+            "reason": "The Home Run spread parlay."
+          },
+          {
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Mavericks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+196",
+                "estimated_probability": 0.31
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Dallas plus-money upside."
+          },
+          {
+            "stake": 8,
+            "legs": [
+              {
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "The Lay of the Day parlay."
+          },
+          {
+            "stake": 5,
+            "legs": [
+              {
+                "selection": "Canucks ML",
+                "sport": "NHL",
+                "game": "Canucks at Mammoth",
+                "date": "2027-01-02",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+270",
+                "estimated_probability": 0.24
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long-shot underdog in Utah."
           }
         ],
-        "note": "Bigger stake on the best edge, with a parlay and two plus-money shots."
+        "note": "Sizes the biggest stakes on the best-value bets and adds long shots."
       },
       {
         "amount": 100,
         "mix": "Safe",
         "bets": [
           {
-            "stake": 40.0,
+            "stake": 35,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "Caesars",
+            "book": "DraftKings",
             "risk": "Low",
-            "reason": "Notre Dame is the Cotton Bowl's clear favorite and the model makes them about 82% to win."
+            "reason": "Models put Atlanta near 73% at home."
           },
           {
-            "stake": 32.0,
+            "stake": 35,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
                 "market": "Moneyline",
-                "odds": "-109",
-                "estimated_probability": 0.55
+                "odds": "-360",
+                "estimated_probability": 0.8
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Dimers' model has Illinois-Chicago near 57% at Belmont, above the -109 price."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Carolina is a heavy home favorite against Nashville."
           },
           {
-            "stake": 28.0,
+            "stake": 30,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
+                "selection": "Stars ML",
+                "sport": "NHL",
+                "game": "Blackhawks at Stars",
+                "date": "2027-01-02",
                 "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
+                "market": "Moneyline",
+                "odds": "-298",
+                "estimated_probability": 0.77
               }
             ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "numberFire has Texas only 53% to win, so Wake Forest getting 3.5 is good value."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Dallas is a strong home favorite against Chicago."
           }
         ],
-        "note": "Most money on Notre Dame, the safest bet today, with two short-priced value sides."
+        "note": "Mostly heavy favorites."
       },
       {
         "amount": 100,
         "mix": "Balanced",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 30,
             "legs": [
               {
-                "selection": "Illinois-Chicago moneyline",
-                "sport": "College basketball",
-                "game": "Illinois-Chicago at Belmont",
-                "date": "2027-01-01",
-                "start_time": "5:00 PM ET",
-                "market": "Moneyline",
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
                 "odds": "-109",
                 "estimated_probability": 0.55
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Model edge on the Flames at a near coin-flip price."
+            "reason": "Models lean Minnesota on the road."
           },
           {
-            "stake": 28.0,
+            "stake": 25,
             "legs": [
               {
-                "selection": "Wake Forest +3.5",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Spread",
-                "odds": "-115",
-                "estimated_probability": 0.565
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "Medium",
-            "reason": "Points in a game projected close to even."
-          },
-          {
-            "stake": 24.0,
-            "legs": [
-              {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks ML",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
-                "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
               }
             ],
-            "book": "BetRivers",
-            "risk": "Medium",
-            "reason": "Tatum is listed day-to-day for rest and the model likes Utah to keep it within a possession or two."
+            "book": "DraftKings",
+            "risk": "Low",
+            "reason": "Atlanta is a solid home favorite."
           },
           {
-            "stake": 16.0,
+            "stake": 20,
             "legs": [
               {
-                "selection": "Notre Dame moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
+                "selection": "Oilers ML",
+                "sport": "NHL",
+                "game": "Oilers at Red Wings",
+                "date": "2027-01-02",
+                "start_time": "3:30 PM ET",
                 "market": "Moneyline",
-                "odds": "-390",
-                "estimated_probability": 0.815
-              },
-              {
-                "selection": "Georgia moneyline",
-                "sport": "College football",
-                "game": "BYU vs Georgia (Peach Bowl)",
-                "date": "2027-01-01",
-                "start_time": "4:00 PM ET",
-                "market": "Moneyline",
-                "odds": "-900",
-                "estimated_probability": 0.91
+                "odds": "-142",
+                "estimated_probability": 0.61
               }
             ],
             "book": "DraftKings",
             "risk": "Medium",
-            "reason": "The two big CFP favorites together at a short plus-ish price."
+            "reason": "Edmonton has the edge in Detroit."
+          },
+          {
+            "stake": 15,
+            "legs": [
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "Two heavy favorites combined for a better price."
+          },
+          {
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Knicks ML",
+                "sport": "NBA",
+                "game": "Knicks at Nuggets",
+                "date": "2027-01-02",
+                "start_time": "5:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+155",
+                "estimated_probability": 0.4
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Knicks plus-money upside in Denver."
           }
         ],
-        "note": "Three value singles plus a two-favorite college football parlay."
+        "note": "A mix of favorites, a spread and a small parlay."
       },
       {
         "amount": 100,
         "mix": "Aggressive",
         "bets": [
           {
-            "stake": 32.0,
+            "stake": 30,
             "legs": [
               {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Kings +13.5",
+                "sport": "NBA",
+                "game": "Kings at Suns",
+                "date": "2027-01-02",
+                "start_time": "9:00 PM ET",
+                "market": "Spread",
+                "odds": "-116",
+                "estimated_probability": 0.57
               }
             ],
-            "book": "BetRivers",
+            "book": "DraftKings",
             "risk": "Medium",
-            "reason": "Best model edge on the board: the total projects well above 136.5."
+            "reason": "Best model value on the board."
           },
           {
-            "stake": 28.0,
+            "stake": 25,
             "legs": [
               {
-                "selection": "Wake Forest moneyline",
-                "sport": "College football",
-                "game": "Wake Forest vs Texas (Rose Bowl)",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+138",
-                "estimated_probability": 0.445
-              }
-            ],
-            "book": "FanDuel",
-            "risk": "High",
-            "reason": "A near-even game per numberFire makes +138 on Wake Forest worth a shot."
-          },
-          {
-            "stake": 24.0,
-            "legs": [
-              {
-                "selection": "Merrimack at Manhattan over 136.5 points",
-                "sport": "College basketball",
-                "game": "Merrimack at Manhattan",
-                "date": "2027-01-01",
-                "start_time": "2:00 PM ET",
-                "market": "Total",
-                "odds": "+104",
-                "estimated_probability": 0.555
+                "selection": "Timberwolves -2.5",
+                "sport": "NBA",
+                "game": "Timberwolves at Pacers",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Spread",
+                "odds": "-109",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Jazz +6.5",
+                "selection": "Hawks -6.5",
                 "sport": "NBA",
-                "game": "Celtics at Jazz",
-                "date": "2027-01-01",
-                "start_time": "9:30 PM ET",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
                 "market": "Spread",
-                "odds": "+102",
-                "estimated_probability": 0.535
+                "odds": "-115",
+                "estimated_probability": 0.55
               },
               {
-                "selection": "Bucks +10.5",
+                "selection": "Celtics -2.5",
                 "sport": "NBA",
-                "game": "76ers at Bucks",
-                "date": "2027-01-01",
-                "start_time": "8:00 PM ET",
+                "game": "Celtics at Trail Blazers",
+                "date": "2027-01-02",
+                "start_time": "10:00 PM ET",
                 "market": "Spread",
-                "odds": "-105",
-                "estimated_probability": 0.535
-              }
-            ],
-            "book": "BetRivers",
-            "risk": "High",
-            "reason": "The Home Run parlay of three model-edge sides at about +700."
-          },
-          {
-            "stake": 16.0,
-            "legs": [
-              {
-                "selection": "Iowa moneyline",
-                "sport": "College football",
-                "game": "Iowa vs Notre Dame (Cotton Bowl)",
-                "date": "2027-01-01",
-                "start_time": "12:00 PM ET",
-                "market": "Moneyline",
-                "odds": "+310",
-                "estimated_probability": 0.19
+                "odds": "-116",
+                "estimated_probability": 0.55
               }
             ],
             "book": "DraftKings",
             "risk": "High",
-            "reason": "A long shot on Iowa's defense keeping a low-total game close."
+            "reason": "The Home Run spread parlay."
+          },
+          {
+            "stake": 20,
+            "legs": [
+              {
+                "selection": "Mavericks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "+196",
+                "estimated_probability": 0.31
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Dallas plus-money upside."
+          },
+          {
+            "stake": 15,
+            "legs": [
+              {
+                "selection": "Hawks ML",
+                "sport": "NBA",
+                "game": "Mavericks at Hawks",
+                "date": "2027-01-02",
+                "start_time": "7:30 PM ET",
+                "market": "Moneyline",
+                "odds": "-237",
+                "estimated_probability": 0.73
+              },
+              {
+                "selection": "Hurricanes ML",
+                "sport": "NHL",
+                "game": "Predators at Hurricanes",
+                "date": "2027-01-02",
+                "start_time": "7:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-360",
+                "estimated_probability": 0.8
+              },
+              {
+                "selection": "Thunder ML",
+                "sport": "NBA",
+                "game": "Jazz at Thunder",
+                "date": "2027-01-02",
+                "start_time": "8:00 PM ET",
+                "market": "Moneyline",
+                "odds": "-620",
+                "estimated_probability": 0.88
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "Medium",
+            "reason": "The Lay of the Day parlay."
+          },
+          {
+            "stake": 10,
+            "legs": [
+              {
+                "selection": "Canucks ML",
+                "sport": "NHL",
+                "game": "Canucks at Mammoth",
+                "date": "2027-01-02",
+                "start_time": "10:00 PM ET",
+                "market": "Moneyline",
+                "odds": "+270",
+                "estimated_probability": 0.24
+              }
+            ],
+            "book": "DraftKings",
+            "risk": "High",
+            "reason": "Long-shot underdog in Utah."
           }
         ],
-        "note": "Bigger stake on the best edge, with a parlay and two plus-money shots."
+        "note": "Sizes the biggest stakes on the best-value bets and adds long shots."
       }
     ],
     "sources": [
       {
-        "title": "Dimers: Best bets today for all sports, 1/1/2027",
-        "url": "https://www.dimers.com/news/best-bets-01-01-2027-ac"
+        "title": "ESPN NBA odds (DraftKings lines)",
+        "url": "https://espn.com/nba/odds"
       },
       {
-        "title": "Dimers: NBA best bets 1/1/2027",
-        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"
+        "title": "ESPN NHL odds (DraftKings lines)",
+        "url": "https://espn.com/nhl/odds"
       },
       {
-        "title": "FOX Sports: 2026-27 CFP quarterfinal odds",
-        "url": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"
+        "title": "Dimers NBA best bets Jan. 2, 2027",
+        "url": "https://www.dimers.com/nba/news/nba-best-bets-01-02-2027-ac"
       },
       {
-        "title": "FanDuel Research: Texas vs Wake Forest Rose Bowl odds",
-        "url": "https://fanduel.com/research/texas-vs-wake-forest-rose-bowl-college-football-odds-picks-best-bets-1-1-2027"
+        "title": "Daily Faceoff starting goalies Jan. 2, 2027",
+        "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02"
       },
       {
-        "title": "FantasyData: NBA Vegas implied team totals 1/1/2027",
-        "url": "https://fantasydata.com/nba/vegas-implied-team-totals?date=2027-01-01"
-      },
-      {
-        "title": "BangTheBook: Celtics vs Jazz 1/1/2027 (injuries)",
-        "url": "https://bangthebook.com/boston-celtics-vs-utah-jazz-prediction-2027-01-01/"
-      },
-      {
-        "title": "Bleacher Nation: 76ers vs Bucks 1/1/2027",
-        "url": "https://www.bleachernation.com/picks/2027/01/01/76ers-vs-bucks-prediction-expert-picks-odds-stats-and-best-bets-friday-january-1-2027/"
-      },
-      {
-        "title": "Picks and Parlays: Magic vs Pistons 1/1/2027",
-        "url": "https://picksandparlays.net/free-picks/nba/orlando-magic-vs-detroit-pistons-predictions-and-picks-for-friday-january-1-2027"
+        "title": "NBA injury report",
+        "url": "https://www.nba.com/players/injury-report?hidenav=true"
       }
     ]
   }

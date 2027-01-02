@@ -116,6 +116,20 @@
   "locks": {
     "locks": [
       {
+        "player": "Darius Acuff Jr.",
+        "team": "Sacramento Kings",
+        "sport": "NBA",
+        "prop": "Over 4.5 assists",
+        "game": "Kings at Suns",
+        "date": "2027-01-02",
+        "start_time": "9:00 PM ET",
+        "odds": "-455",
+        "book": "bet365",
+        "hit": "10/10",
+        "hit_rate": 1.0,
+        "games": 10
+      },
+      {
         "player": "James Harden",
         "team": "Cleveland Cavaliers",
         "sport": "NBA",
@@ -142,9 +156,13 @@
       {
         "title": "statz.ai NBA hit rates",
         "url": "https://statz.ai/nba/hit-rates"
+      },
+      {
+        "title": "RealGM Darius Acuff Jr. game log",
+        "url": "https://basketball.realgm.com/player/Darius-Acuff-Jr/GameLogs/216187"
       }
     ],
-    "note": "Only one lock verified this morning: most 90%+ milestone lines were priced shorter than -600 or only at books we can't use, and the rest couldn't be checked against game logs before the 9 AM deadline."
+    "note": "Only two locks verified this morning: most 90%+ milestone lines were priced shorter than -600 or only at books we can't use (Midnite, Paddy Power, Bally Bet, BoyleSports), and no others could be checked against game logs before the 9 AM deadline."
   },
   "edges": {
     "edges": [
